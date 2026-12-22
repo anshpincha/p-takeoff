@@ -1,0 +1,5 @@
+.env
+pipeline/.lock
+__pycache__/
+*.tmp
+.DS_Store

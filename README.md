@@ -1,6 +1,6 @@
 # p(takeoff)
 
-Tracks how AI is advancing in software, research, engineering, robotics, law, finance, science and biology, how it is made safe and governed, and what is happening in cybersecurity.
+Bloomberg Terminal's NEWS but for AI. Tracks how AI is advancing in software, research, engineering, robotics, law, finance, science and biology, how it is made safe and governed, and what is happening in cybersecurity.
 
 **[Open the site](https://anshpincha.github.io/p-takeoff/)**
 

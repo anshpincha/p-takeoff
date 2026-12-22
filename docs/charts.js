@@ -15,62 +15,44 @@ function showTip(x, y, rows) {
 const hideTip = () => { tip.hidden = true; };
 function ticks(max, n = 4) { const p = 10 ** Math.floor(Math.log10(max / n)), s = [1, 2, 2.5, 5, 10].map(k => k * p).find(k => max / k <= n) || 10 * p; const out = []; for (let v = 0; v <= max * 1.001; v += s) out.push(+v.toFixed(6)); return out; }
 
-// Lines over time. One series fills the card; several share one axis and are named at their ends.
-function lineChart(list, { w = 260, h = 150, names = false } = {}) {
-  const L = 34, R = names ? 158 : 10, T = 8, B = 20, dates = [...new Set(list.flatMap(s => s.pts.map(p => p[0])))].sort();
-  const max = Math.max(...list.flatMap(s => s.pts.map(p => p[1]))) || 1, tk = ticks(max), top = Math.max(max, tk.at(-1));
-  const x = d => L + (w - L - R) * dates.indexOf(d) / Math.max(1, dates.length - 1), y = v => T + (h - T - B) * (1 - v / top);
-  const svg = el("svg", { viewBox: `0 0 ${w} ${h}`, tabindex: 0, role: "img", "aria-label": list.map(s => `${s.title}: ${fmt(s.pts.at(-1)[1])} in ${label(s.pts.at(-1)[0], s)}`).join(". ") });
+// One series over time. An unfinished last period is dashed with an open circle.
+function lineChart(s, { w = 420, h = 210 } = {}) {
+  const L = 40, R = 12, T = 10, B = 22, pts = s.pts, max = Math.max(...pts.map(p => p[1])) || 1, tk = ticks(max), top = Math.max(max, tk.at(-1));
+  const x = i => L + (w - L - R) * i / Math.max(1, pts.length - 1), y = v => T + (h - T - B) * (1 - v / top), P = pts.map((p, i) => [x(i), y(p[1])]), e = P.at(-1), id = "dots-" + s.id;
+  const svg = el("svg", { viewBox: `0 0 ${w} ${h}`, tabindex: 0, role: "img", "aria-label": `${s.title}: ${fmt(pts.at(-1)[1])} in ${label(pts.at(-1)[0], s)}` });
   for (const v of tk) svg.append(el("line", { x1: L, x2: w - R, y1: y(v), y2: y(v), stroke: "var(--line)" }), Object.assign(el("text", { x: L - 6, y: y(v) + 4, "text-anchor": "end" }), { textContent: fmt(v) }));
-  const yrs = dates.filter((d, i) => i === 0 || d.slice(0, 4) !== dates[i - 1].slice(0, 4)), step = Math.ceil(yrs.length / (names ? 8 : 4));
-  yrs.filter((_, i) => i % step === 0).forEach(d => svg.append(Object.assign(el("text", { x: x(d), y: h - 4, "text-anchor": d === dates[0] ? "start" : "middle" }), { textContent: d.slice(0, 4) })));
-  const ends = [];
-  list.forEach((s, i) => {
-    const strong = i === 0, P = s.pts.map(p => [x(p[0]), y(p[1])]), solid = s.partial ? P.slice(0, -1) : P, e = P.at(-1);
-    if (list.length === 1) {
-      const id = "dots-" + s.id;
-      svg.append(el("defs", {}, el("pattern", { id, width: 4, height: 4, patternUnits: "userSpaceOnUse" }, el("circle", { cx: 1, cy: 1, r: .55, fill: "var(--mute)" }))),
-        el("path", { d: `M${P.map(p => p.join()).join("L")}L${e[0]},${y(0)}L${P[0][0]},${y(0)}Z`, fill: `url(#${id})`, opacity: .5 }));
-    }
-    const st = { fill: "none", stroke: strong ? "var(--ink)" : "#9A9284", "stroke-width": strong && names ? 2.6 : 2, "stroke-linejoin": "round", "stroke-linecap": "round" };
-    svg.append(el("path", { d: "M" + solid.map(p => p.join()).join("L"), ...st }));
-    if (s.partial) svg.append(el("path", { d: `M${P.at(-2).join()}L${e.join()}`, ...st, "stroke-dasharray": "2 4" }));
-    ends.push({ s, e, strong });
-  });
-  let last = -99;
-  ends.sort((a, b) => a.e[1] - b.e[1]).forEach(({ s, e, strong }) => {
-    const hot = strong ? "var(--vio)" : "#9A9284";
-    if (strong) svg.append(el("circle", { cx: e[0], cy: e[1], r: 9, fill: "var(--glow)", style: "filter:blur(3px)" }));
-    svg.append(el("circle", { cx: e[0], cy: e[1], r: 4, fill: s.partial ? "var(--bg)" : hot, stroke: s.partial ? hot : "var(--bg)", "stroke-width": 2 }));
-    if (names) {
-      const ly = last = Math.max(e[1], last + 17);
-      svg.append(el("path", { d: `M${e[0] + 6},${e[1]}L${e[0] + 14},${ly}`, stroke: "var(--line)", fill: "none" }), Object.assign(el("text", { x: e[0] + 18, y: ly + 4, class: strong ? "lab" : "" }), { textContent: s.short || s.title }));
-    }
-  });
+  const yrs = pts.map((p, i) => i).filter(i => i === 0 || pts[i][0].slice(0, 4) !== pts[i - 1][0].slice(0, 4)), step = Math.ceil(yrs.length / 6);
+  yrs.filter((_, i) => i % step === 0).forEach(i => svg.append(Object.assign(el("text", { x: x(i), y: h - 4, "text-anchor": i ? "middle" : "start" }), { textContent: pts[i][0].slice(0, 4) })));
+  const st = { fill: "none", stroke: "var(--ink)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" };
+  svg.append(el("defs", {}, el("pattern", { id, width: 4, height: 4, patternUnits: "userSpaceOnUse" }, el("circle", { cx: 1, cy: 1, r: .6, fill: "var(--vio)" }))),
+    el("path", { d: `M${P.map(p => p.join()).join("L")}L${e[0]},${y(0)}L${P[0][0]},${y(0)}Z`, fill: `url(#${id})`, opacity: .55 }), el("path", { d: "M" + (s.partial ? P.slice(0, -1) : P).map(p => p.join()).join("L"), ...st }));
+  if (s.partial) svg.append(el("path", { d: `M${P.at(-2).join()}L${e.join()}`, ...st, "stroke-dasharray": "2 4" }));
+  svg.append(el("circle", { cx: e[0], cy: e[1], r: 10, fill: "var(--glow)", style: "filter:blur(3px)" }), el("circle", { cx: e[0], cy: e[1], r: 4, fill: s.partial ? "var(--bg)" : "var(--vio)", stroke: s.partial ? "var(--vio)" : "var(--bg)", "stroke-width": 2 }));
   const hair = el("line", { y1: T, y2: h - B, stroke: "var(--mute)", visibility: "hidden" }); svg.append(hair);
-  let at = dates.length - 1;
+  let at = pts.length - 1;
   const show = i => {
-    at = Math.max(0, Math.min(dates.length - 1, i)); const d = dates[at], r = svg.getBoundingClientRect();
-    hair.setAttribute("x1", x(d)); hair.setAttribute("x2", x(d)); hair.setAttribute("visibility", "visible");
-    showTip(r.left + x(d) * r.width / w, r.top + r.height * .45, list.map(s => [s, s.pts.find(p => p[0] === d)]).filter(a => a[1]).map(([s, p]) => [fmt(p[1]), (names ? s.short + ", " : "") + label(d, s) + (s.partial && p === s.pts.at(-1) ? " so far" : "")]));
+    at = Math.max(0, Math.min(pts.length - 1, i)); const r = svg.getBoundingClientRect();
+    hair.setAttribute("x1", x(at)); hair.setAttribute("x2", x(at)); hair.setAttribute("visibility", "visible");
+    showTip(r.left + x(at) * r.width / w, r.top + r.height * .45, [[fmt(pts[at][1]), label(pts[at][0], s) + (s.partial && at === pts.length - 1 ? " so far" : "")]]);
   };
   const off = () => { hair.setAttribute("visibility", "hidden"); hideTip(); };
-  svg.addEventListener("pointermove", e => { const r = svg.getBoundingClientRect(); show(Math.round(((e.clientX - r.left) * w / r.width - L) / (w - L - R) * (dates.length - 1))); });
+  svg.addEventListener("pointermove", e => { const r = svg.getBoundingClientRect(); show(Math.round(((e.clientX - r.left) * w / r.width - L) / (w - L - R) * (pts.length - 1))); });
   svg.addEventListener("pointerleave", off); svg.addEventListener("blur", off); svg.addEventListener("focus", () => show(at));
   svg.addEventListener("keydown", e => { const k = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (k) { e.preventDefault(); show(at + k); } });
   return svg;
 }
 
-// Ranked horizontal bars: [{name, v, text, tip}]
-function barChart(rows, { w = 260, max } = {}) {
-  const rh = 27, h = rows.length * rh + 2, m = max || Math.max(...rows.map(r => r.v)) || 1, svg = el("svg", { viewBox: `0 0 ${w} ${h}`, role: "img", "aria-label": rows.map(r => `${r.name} ${r.text}`).join(", ") });
+// Ranked horizontal bars: [{name, v, text, tip, go}]
+function barChart(rows, { w = 420, max } = {}) {
+  const rh = 30, h = rows.length * rh + 2, m = max || Math.max(...rows.map(r => r.v)) || 1, svg = el("svg", { viewBox: `0 0 ${w} ${h}`, role: "img", "aria-label": rows.map(r => `${r.name} ${r.text}`).join(", ") });
   rows.forEach((r, i) => {
-    const y = i * rh, bw = Math.max(3, (w - 62) * r.v / m), g = el("g", { tabindex: 0 });
-    const name = Object.assign(el("text", { x: 0, y: y + 10 }), { textContent: r.name.length > 40 ? r.name.slice(0, 39) + "…" : r.name });
+    const y = i * rh, bw = Math.max(3, (w - 62) * r.v / m), g = el("g", { tabindex: 0, ...(r.go ? { style: "cursor:pointer", role: "button" } : {}) });
+    const name = Object.assign(el("text", { x: 0, y: y + 10 }), { textContent: r.name.length > 58 ? r.name.slice(0, 57) + "…" : r.name });
     const bar = el("path", { d: `M0,${y + 14}h${bw - 3}a3,3 0 0 1 3,3v2a3,3 0 0 1 -3,3h-${bw - 3}z`, fill: "var(--ink)", opacity: .82 });
     g.append(el("rect", { x: 0, y, width: w, height: rh, fill: "transparent" }), name, bar, Object.assign(el("text", { x: bw + 6, y: y + 22, class: "lab" }), { textContent: r.text }));
     const on = () => { const b = g.getBoundingClientRect(); bar.setAttribute("opacity", 1); showTip(b.left + 40, b.top, [[r.text, r.tip || r.name]]); }, off = () => { bar.setAttribute("opacity", .82); hideTip(); };
     g.addEventListener("pointerenter", on); g.addEventListener("focus", on); g.addEventListener("pointerleave", off); g.addEventListener("blur", off);
+    if (r.go) { g.addEventListener("click", r.go); g.addEventListener("keydown", e => { if (e.key === "Enter") r.go(); }); }
     svg.append(g);
   });
   return svg;

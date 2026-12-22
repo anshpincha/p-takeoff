@@ -60,6 +60,33 @@ class Checks(unittest.TestCase):
             R.ask = ask
         self.assertEqual([(k["src"], k["tier"]) for k in kept], [("hn", "main"), ("metr", "main")])
 
+    def test_lists_and_roundups_are_dropped_but_news_is_not(self):
+        for bad in ("17 AI manufacturing startups to watch, according to VCs", "Top 10: Europe’s biggest funding rounds of 2026", "VIDEO YEAR IN REVIEW: AI Transforms Manufacturing Operations", "Five predictions for physical AI in 2027",
+                    "Oliver (@o): Here are 9 GitHub projects for CAD your agent can drive", "Startup Funding News Today, December 15, 2026: assemblean", "2026 In Review: Faster Design, Harder To Trust", "2027 Predictions and Outlook: 3D Printing Software"):
+            self.assertFalse(R.passes(c(bad), "none"), bad)
+        for good in ("Vertical raises $15m to develop autonomous AI engineer", "Two robots weld a bridge in Oslo", "PTC announces Orion AI platform and 10+ AI agents", "Siemens adds three tools to NX", "Hexagon study reveals gap between industrial autonomy ambitions and adoption"):
+            self.assertTrue(R.passes(c(good), "none"), good)
+        self.assertTrue(R.passes(c("Top 10 failure modes of LLM agents", kind="paper"), "none"))
+
+    def test_minor_item_keeps_its_title_and_gets_a_checked_description(self):
+        it, cut = R.finish([c("Narrow paper", "It is 3 times faster.", tier="also")], dict(g=0, facts="It is 3 times faster. It costs 9 dollars.", companies=["Acme"], topics=["CFD"]))
+        self.assertEqual((it["head"], it["facts"], it["cos"], it["topics"], cut), ("Narrow paper", "It is 3 times faster.", ["Acme"], ["CFD"], 1))
+
+    def test_remarks_about_the_source_are_removed(self):
+        text = "Acme launched a CAD agent. The source gives no further detail."
+        self.assertEqual(R.checked(text, set()), ("Acme launched a CAD agent.", 0))
+        self.assertEqual(R.checked("The open-source tool does not need a licence.", set())[0], "The open-source tool does not need a licence.")
+
+    def test_filler_is_left_out_but_papers_and_accelerator_companies_stay(self):
+        gs = [[c("Trend piece", "x" * 600, tier="also", type="article")], [c("A paper", "x" * 600, tier="also", type="paper")], [c("Acme", "x" * 600, tier="also", type="company", acc="YC Fall 2026")]]
+        for n, g in enumerate(gs):
+            g[0]["url"] += str(n)
+        old, R.describe = R.describe, lambda groups: {i: dict(facts="A fact.", filler=True, companies=[], topics=[]) for i in range(len(groups))}
+        try:
+            self.assertEqual([i["head"] for i in R.write_items(gs)[0]], ["A paper", "Acme"])
+        finally:
+            R.describe = old
+
     def test_x_api_reply_is_read(self):
         j = {"data": [{"id": "2057203608207466982", "author_id": "7", "text": "New CAD agent", "created_at": "2026-12-20T10:00:00.000Z", "public_metrics": {"like_count": 42}}], "includes": {"users": [{"id": "7", "username": "maker", "name": "Maker"}]}}
         p = R.parse_x_api(j)[0]

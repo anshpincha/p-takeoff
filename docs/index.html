@@ -1,24 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Engineering Index</title>
+<script>try { document.documentElement.dataset.theme = localStorage.getItem("theme") === "light" ? "light" : "dark"; } catch {}</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%232A2927'/><path d='M7 23 13 15l5 4 7-11' fill='none' stroke='%23F4EFE4' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/><circle cx='25' cy='8' r='3' fill='%23A996FF'/></svg>">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header id="top">
   <h1>Engineering Index</h1>
-  <nav id="views" aria-label="Versions"></nav>
+  <input id="q" type="search" placeholder="Search  /" aria-label="Search">
   <div id="status"></div>
+  <button id="theme" type="button"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>
 </header>
 <div id="filters" role="group" aria-label="Filters"></div>
-<main id="view"></main>
-<footer id="foot"></footer>
+<main>
+  <div id="rows">
+    <div id="cols" aria-hidden="true"><span class="n">No.</span><span class="d">Date</span><span class="c">Source</span><span class="k">Type</span><span class="t">Headline</span><span class="s">Stage</span></div>
+    <div id="list" role="listbox" aria-label="Headlines" tabindex="0"></div>
+  </div>
+  <section id="pane" aria-label="Details" tabindex="-1"></section>
+</main>
+<div id="tick" role="group" aria-label="Charts"></div>
 <div id="tip" role="status" hidden></div>
-<dialog id="sheet"></dialog>
 <script src="charts.js"></script>
 <script src="app.js"></script>
 </body>

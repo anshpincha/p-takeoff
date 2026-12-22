@@ -104,6 +104,15 @@ SOURCES = [
                "hexagon.com", "joinhandshake.com", "epoch.ai", "neuralconcept.com", "hadrian.co", "nominal.io", "cadence.com"]),
 ]
 
+# Every item gets one to three of these. They drive Related and the topic filter, so keep them specific.
+TOPICS = ["text-to-CAD", "CAD agents", "B-rep and geometry", "CAD assemblies", "engineering drawings", "scan-to-CAD", "image-to-3D", "generative design", "topology optimisation",
+          "design optimisation", "CFD", "finite element analysis", "physics surrogates", "digital twins", "requirements and systems engineering", "PLM and engineering data",
+          "PCB design", "analog and RF design", "RTL and Verilog", "chip verification", "chip layout", "semiconductor manufacturing", "photonics",
+          "materials discovery", "crystal structure", "metals and alloys", "chemical and process engineering", "additive manufacturing", "CNC and CAM", "sheet metal and forming", "welding",
+          "manufacturability and quoting", "robotic assembly", "robot manipulation", "robot training data", "robot simulation", "robot programming", "humanoid robots", "factory automation",
+          "autonomous factory", "predictive maintenance", "quality inspection", "metrology", "construction robotics", "BIM and building design", "structural engineering", "energy and utilities",
+          "aerospace", "automotive", "defence", "autonomous engineer", "engineering benchmarks", "tool integrations and MCP", "world models", "AI progress and forecasting"]
+
 SITE_NAMES = {"physicsx.ai": "PhysicsX", "ansys.com": "Ansys", "synopsys.com": "Synopsys", "ptc.com": "PTC", "onshape.com": "Onshape",
               "autodesk.com": "Autodesk", "press.siemens.com": "Siemens", "hexagon.com": "Hexagon", "joinhandshake.com": "Handshake AI",
               "epoch.ai": "Epoch AI", "neuralconcept.com": "Neural Concept", "hadrian.co": "Hadrian", "nominal.io": "Nominal", "cadence.com": "Cadence"}

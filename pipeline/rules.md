@@ -4,7 +4,7 @@ IN SCOPE: AI applied to any physical engineering discipline: CAD and geometry, s
 
 OUT OF SCOPE: software engineering, warehouse and delivery logistics, self-driving, humanoid demos with no manufacturing task, consumer gadgets, medical and drug discovery, AI data-centre buildout, chips sold for AI computing (as opposed to AI used to design chips), general AI business news.
 
-DROP even if in scope: market-size reports, stock and investor promotion, event, webinar and award notices, tutorials, support questions, job posts, year-ahead predictions.
+DROP even if in scope: market-size reports, stock and investor promotion, event, webinar and award notices, tutorials, support questions, job posts, year-ahead predictions. Also drop lists, rankings and roundups of many companies, tools or stories: "17 startups to watch", "top 10", "9 projects for", weekly or yearly reviews, link collections.
 
 type:
 - benchmark: a new benchmark, or a new result on one, for engineering work
@@ -22,7 +22,6 @@ type:
 tier:
 - main: benchmark; funding with a stated amount; stealth exit; accelerator company in scope; launch of a new product or major version; deployment with a real result or scale; opinion that passes the bar; paper that shows a new capability, a large jump, a test on real hardware, or progress toward an autonomous engineer or factory
 - also: everything else in scope, including narrow or incremental papers, minor feature updates, pilots, partnerships, undisclosed rounds, ordinary posts
-- also includes: surveys and studies with data on AI in engineering or manufacturing, and lists of startups in this field
 Do not drop an in-scope item for being minor, and when unsure whether an item is in scope, keep it as "also". The reader wants to see everything relevant.
 
 stage, the part of the engineering process it concerns most:

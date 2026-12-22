@@ -6,3 +6,4 @@ __pycache__/
 
 # Private notes, kept on this computer only
 README.local.md
+pipeline/rules.md

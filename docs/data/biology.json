@@ -1,0 +1,2730 @@
+{
+ "refreshes": [
+  {
+   "at": "2026-12-22T15:43:15Z",
+   "since": "2026-11-22T00:00:00Z",
+   "added": 100,
+   "merged": 0,
+   "headlines": 258,
+   "secs": 411,
+   "cut": 3,
+   "failed": []
+  }
+ ],
+ "items": [
+  {
+   "id": "4837f3cbc568",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "cells",
+   "mat": "research",
+   "head": "FLARE model reports 22.66% formula-based accuracy on MassSpecGym metabolite annotation",
+   "facts": "Researchers present FLARE, a contrastive learning model that aligns spectral peaks with molecular substructures for metabolite annotation. It reports 22.66% (formula based) and 43.15% rank@1 (mass based, known formula) on MassSpecGym.",
+   "ev": "",
+   "cos": [],
+   "topics": [],
+   "src": [
+    {
+     "n": "Nature Machine Intelligence",
+     "u": "https://www.nature.com/articles/s42256-026-01366-x"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6e1bea135231",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "drugs",
+   "mat": "research",
+   "head": "DynaHelix steers diffusion models to sample diverse protein binding modes",
+   "facts": "Researchers present DynaHelix, which steers a diffusion structure model using geometric constraints from intermediate pairwise features to sample alternative binding modes. The team says it outperforms Protenix, Chai-1 and Boltz-1 and cuts sampling budget by an order of magnitude.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "protein structure",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "Nature Machine Intelligence",
+     "u": "https://www.nature.com/articles/s42256-026-01352-3"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b6c4bbfed26f",
+   "d": "2026-12-21",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "genomes",
+   "mat": "research",
+   "head": "Kaggle RNA structure contest: template-based pipeline without deep learning ranked top",
+   "facts": "Over 1,700 teams predicted 43 unreleased RNA structures; the top three scored within statistical error of CASP16 winners. The authors' combined model, RNAPro, retrospectively outperformed individual Kaggle models on the same test set.",
+   "ev": "peer reviewed",
+   "cos": [
+    "Kaggle"
+   ],
+   "topics": [
+    "protein structure"
+   ],
+   "src": [
+    {
+     "n": "Nature Methods",
+     "u": "https://www.nature.com/articles/s41592-026-03293-6"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ff392b58767d",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "main",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Preprint finds protein function benchmarks may overstate protein language model robustness",
+   "facts": "In a controlled reevaluation, a ProteinBERT similarity model underperformed the alignment tool DIAMOND on low-identity proteins. The authors also report that language model classifiers lose performance on short proteins, and urge leakage-aware evaluation.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein design"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.18.775253v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8c2c51f3f945",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "main",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Preprint finds all-atom biomolecular models silently flip drug molecules' 3D chirality",
+   "facts": "Across six open-weight models, authors report disfavored stereoisomers are rewritten into pocket-preferred forms. Their MirrorBind method includes a training-free sampler restoring stereochemistry, with 88-96% PoseBusters validity across Boltz-2 and Protenix-v1.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein structure",
+    "drug discovery",
+    "protein design"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.14.773885v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "eb0f046b7e88",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Generative AI models imprint signatures on protein sequences",
+   "facts": "Uses protein language model representations to detect AI-generated protein sequences and attribute them to source generators across 30 tools. Detection reaches mean AUROC 0.968 on held-out generators, and source attribution reaches 78.96% balanced accuracy.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein design"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.18.774794v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6b0c859bfce0",
+   "d": "2026-12-21",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "genomes",
+   "mat": "research",
+   "head": "Benchmarking Agentic AI for Clinico-Genomic Data Analysis",
+   "facts": "ChatBPC is a benchmark of 205 clinico-genomic research questions built on AACR Project GENIE BPC data, testing agentic coding systems. Gemini 4 Neon scored highest, at 90.2% on assessment and 100.0% on analysis.",
+   "ev": "preprint",
+   "cos": [
+    "Google",
+    "AACR"
+   ],
+   "topics": [
+    "medical benchmarks",
+    "genomics"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370761v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "070c105bdfaa",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "drugs",
+   "mat": "research",
+   "head": "Large language model priors guide patient selection and phase III trial decisions",
+   "facts": "Researchers present PRIMER, which uses large language models to read trial protocols and phase II data to guide Bayesian phase III design. In a 13-program benchmark, the company's PRIMER-Ref approach reached 39.9% confirmatory success versus 28.0% for standard gating.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "clinical trials",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.17.26370786v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a658776f981b",
+   "d": "2026-12-21",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "A Complexity-Aware and Multidimensional Benchmark for Evaluating Large Language Models in Clinical Decision-Making and Hospital Operations",
+   "facts": "Researchers built a benchmark of nine clinical and hospital-operations task families across P, NP-complete and NP-hard classes, testing eight LLMs. GPT-5.6 Sol had the highest weighted accuracy in all three classes; accuracy was lowest on NP-hard tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "medical benchmarks",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.34210"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8de93b81129b",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Automated Clinical Summary Generation from interRAI Assessments Using Large Language Models: A Multi-Method Evaluation of Quality, Safety, and Equity",
+   "facts": "Researchers used GPT-4.1 to generate interRAI aged-care assessment summaries with three data preparation approaches. Codebook enrichment improved mean quality by about 9% and reduced major hallucinations by 35-39%; RAG gave no consistent additional benefit.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "health records",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.34436"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "695c5c34c3c0",
+   "d": "2026-12-18",
+   "type": "article",
+   "tier": "main",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "Meta introduces Universal Brain Model spanning five brain recording modalities",
+   "facts": "Meta's preprint says the model decodes EEG, MEG, iEEG, fMRI and fNIRS data and tops its own NeuralBench benchmark. Outside researchers call it an advance, though one says it is not yet useful for practical applications.",
+   "ev": "reported",
+   "cos": [
+    "Meta"
+   ],
+   "topics": [
+    "neuroscience",
+    "brain-computer interfaces"
+   ],
+   "src": [
+    {
+     "n": "The Transmitter",
+     "u": "https://www.thetransmitter.org/systems-neuroscience/brain-foundation-model-cuts-across-multiple-modalities/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b05b999c2ae8",
+   "d": "2026-12-18",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+   "facts": "MedCOBE is a simulation sandbox that tests LLMs in deployment-like clinician-AI interactions. The authors report that standalone accuracy drops in interaction, with Claude-Opus-5 showing an 11.4% drop, and that MedCOBE correlates more strongly with collaboration outcomes (rho = 0.820 vs. 0.409).",
+   "ev": "preprint",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "medical benchmarks",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.30989"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9ec853e26237",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions",
+   "facts": "PRIMA is a family of protein-protein interaction foundation models differing in sequence mixer: state-space, attention, or hybrid. At 150M parameters the hybrid PRIMA-H matches or outperforms larger models, reaching Pearson 0.451 on SKEMPI-R.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein design",
+    "protein structure"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.31051"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9a315d6958f0",
+   "d": "2026-12-17",
+   "type": "policy",
+   "tier": "main",
+   "stage": "drugs",
+   "mat": "",
+   "head": "UK to invest 34.5 million in AI drug discovery under Mission One",
+   "facts": "The government aims to cut pre-clinical drug discovery to 100 days by 2030. A new Mission One Council will advise, with first members from Wellcome, EMBL-EBI, Boltz, Recursion and the MHRA.",
+   "ev": "reported",
+   "cos": [
+    "Boltz",
+    "Recursion",
+    "Wellcome",
+    "EMBL-EBI",
+    "MHRA"
+   ],
+   "topics": [
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "GOV.UK",
+     "u": "https://www.gov.uk/government/news/new-medicines-could-reach-patients-faster-as-prime-minister-puts-ai-to-work-on-drug-discovery"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0552bdf75b65",
+   "d": "2026-12-17",
+   "type": "paper",
+   "tier": "main",
+   "stage": "care",
+   "mat": "research",
+   "head": "AI guideline assistant beat manual search for doctors in 156-person randomised study",
+   "facts": "On written vignettes, fully correct answers were 58% with the assistant versus 46% by manual search, and unsafe answers 3.3% versus 7.6%. Median time was 121 versus 158 seconds, though time data were missing for 46% of answers.",
+   "ev": "preprint",
+   "cos": [
+    "Clinical Arena"
+   ],
+   "topics": [
+    "clinical decision support",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.29127"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "fddcf68d54ef",
+   "d": "2026-12-17",
+   "type": "launch",
+   "tier": "main",
+   "stage": "cells",
+   "mat": "product",
+   "head": "Google releases EmbeddingGemma for Biomedicine, an open multimodal embedding model",
+   "facts": "The lightweight model maps medical images, clinical text and single-cell gene expression into a shared space for search, classification and retrieval. Google says it can run offline or on hospital servers, keeping sensitive records local.",
+   "ev": "company claim",
+   "cos": [
+    "Google",
+    "Google DeepMind"
+   ],
+   "topics": [
+    "medical imaging",
+    "health records",
+    "single-cell biology"
+   ],
+   "src": [
+    {
+     "n": "Google",
+     "u": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "99aa230d0c2f",
+   "d": "2026-12-17",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Investigating the dynamics of trust in a radiology AI assistant under a challenging AI drift scenario",
+   "facts": "A study of 120 chest x-ray cases read by radiologists and residents with a sham AI assistant whose performance was set to drop mid-study. It investigates how radiologist trust in the AI changes during this AI drift scenario.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370092v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b33234d0c409",
+   "d": "2026-12-17",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Integrating Large Language Models and Machine Learning for Venous Thromboembolism Phenotyping Using Notes and Claims",
+   "facts": "Evaluates LLMs for generating training labels and classifying venous thromboembolism from claims and EHR data. LLM-generated labels gave logistic regression 78.38% PPV at an 80% threshold, while direct LLM classification reached PPVs below 45%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "health records",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.15.26370566v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "20aab81c59ae",
+   "d": "2026-12-17",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+   "facts": "PACE-Bench tests LLMs on exercise-science reasoning and clinical exercise prescription safety across 100 consultations. Stripping answer choices cut matched-concept accuracy by up to 30.1 points. Two models attached unauthorized exercise plans in high-risk scenarios.",
+   "ev": "preprint",
+   "cos": [
+    "Google",
+    "OpenAI",
+    "DeepSeek"
+   ],
+   "topics": [
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.28470"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8ebcc933747f",
+   "d": "2026-12-17",
+   "type": "company",
+   "tier": "also",
+   "stage": "cells",
+   "mat": "production",
+   "head": "Immunai and Crohn's & Colitis Foundation partner to map IBD intestinal cells single-nucleus",
+   "facts": "Immunai and the Crohn's & Colitis Foundation will profile intestinal tissue from the IBD Plexus registry using single-nucleus gene-expression profiling. They will link the profiles to de-identified patient treatment outcomes to study differences in treatment response.",
+   "ev": "",
+   "cos": [
+    "Immunai",
+    "Crohn's & Colitis Foundation"
+   ],
+   "topics": [
+    "single-cell biology",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "GEN",
+     "u": "https://www.genengnews.com/topics/omics/immunai-crohns-colitis-foundation-partner-to-create-single-cell-ibd-map/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "85e550e390d7",
+   "d": "2026-12-16",
+   "type": "paper",
+   "tier": "main",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "Researchers use LLMs to generate and test explanations of brain language selectivity",
+   "facts": "Generative causal testing turns predictive fMRI models into short natural-language explanations, then tests them with LLM-generated stimuli. The authors report it explains selectivity in individual voxels and cortical regions, including newly identified prefrontal micro-regions.",
+   "ev": "peer reviewed",
+   "cos": [],
+   "topics": [
+    "neuroscience"
+   ],
+   "src": [
+    {
+     "n": "Nature Neuroscience",
+     "u": "https://www.nature.com/articles/s41593-026-02526-3"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "325d9dc39e83",
+   "d": "2026-12-16",
+   "type": "funding",
+   "tier": "main",
+   "stage": "drugs",
+   "mat": "product",
+   "head": "Terray Therapeutics raises $157 million Series C for AI drug discovery",
+   "facts": "Terray Therapeutics says it will use the funds to scale its AI platform and push new drugs through development. The report describes the company as Nvidia-backed.",
+   "ev": "reported",
+   "cos": [
+    "Terray Therapeutics"
+   ],
+   "topics": [
+    "drug discovery",
+    "biotech funding"
+   ],
+   "src": [
+    {
+     "n": "Fierce Biotech",
+     "u": "https://www.fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts"
+    }
+   ],
+   "scores": [],
+   "amt": 157,
+   "round": "Series C",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "99cbdd7ca436",
+   "d": "2026-12-16",
+   "type": "company",
+   "tier": "main",
+   "stage": "drugs",
+   "mat": "product",
+   "head": "GSK licenses Onyx Bio immune-system data to train AI models",
+   "facts": "Onyx Bio, a Bay Area startup, tracks immune responses in healthy people and autoimmune patients over time, including DNA, protein and epigenetic data. GSK plans to use it, plus jointly generated data, to model immune changes and disease.",
+   "ev": "reported",
+   "cos": [
+    "GSK",
+    "Onyx Bio"
+   ],
+   "topics": [
+    "pharma deals",
+    "drug discovery",
+    "genomics"
+   ],
+   "src": [
+    {
+     "n": "STAT",
+     "u": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "34cbc54fa1b8",
+   "d": "2026-12-16",
+   "type": "paper",
+   "tier": "also",
+   "stage": "cells",
+   "mat": "research",
+   "head": "Beyond Observational Pretraining: Predicting Single-Cell Genetic Perturbations Across Contexts, Unseen Genes, and Combinations with Theorema-Cell-1",
+   "facts": "Theorema-Cell-1, a CPU-based framework, predicts single-cell transcriptional responses to genetic perturbations without observational pretraining. It reports a mean Pearson Delta of 0.546 versus 0.377 for rescored Arc Institute State on 1,657 held-out responses.",
+   "ev": "preprint",
+   "cos": [
+    "Arc Institute"
+   ],
+   "topics": [
+    "single-cell biology",
+    "virtual cells"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.29454"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4097d62c78c0",
+   "d": "2026-12-15",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "care",
+   "mat": "production",
+   "head": "BAIBYS reports first baby born after autonomous robot selected sperm for IVF",
+   "facts": "The system selects and isolates sperm; an embryologist performed the injection. The world-first claim is not independently confirmed. It has a European CE mark, and a randomized trial comparing it with standard ICSI began in November 2026.",
+   "ev": "company claim",
+   "cos": [
+    "BAIBYS Fertility"
+   ],
+   "topics": [
+    "clinical trials"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/15/baby-born-after-sperm-selected-by-autonomous-robot-for-ivf/108699/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "93668714737e",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Enhanced prediction and understanding of genetic and electrophysiological factors of heart failure using a self-supervised-encoder-based single-lead…",
+   "facts": "A self-supervised-encoder single-lead AI-ECG model predicts heart failure, reaching 0.829 eight-year discrimination in the test set and 0.724 externally. A GWAS on the model output found 36 independent signals across 30 loci.",
+   "ev": "preprint",
+   "cos": [
+    "UK Biobank",
+    "Beth Israel Deaconess Medical Center"
+   ],
+   "topics": [
+    "genomics",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370412v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7f915ff77be0",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "AI assistance increases selection of suggested ICD-10 codes without demonstrating improved recovery of omitted codes: a within-chart randomized study…",
+   "facts": "A within-chart randomized study of seven coders reviewing home health charts with or without an AI candidate list. AI assistance raised selection of supported in-list ICD-10 codes from 67.1% to 78.1%, but recovery of omitted codes was imprecise.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "health insurance and billing",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.14.26370446v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e34cd82b7d37",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "drugs",
+   "mat": "research",
+   "head": "OncoITE: Machine learning to predict personalized treatment outcomes in advanced non-small cell lung cancer",
+   "facts": "OncoITE is a machine learning framework using treatment-specific random survival forests to predict individual treatment effects in advanced NSCLC.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "cancer",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.14.26369855v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e541b765eb28",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "MIND-EEG: Scaling EEG Foundation Models with 800k Hours of Heterogeneous Data",
+   "facts": "Introduces MIND-EEG, an EEG foundation model pretrained on about 800,000 hours of data from 353 datasets. The authors report gains from more data and more parameters, with cross-subject balanced accuracy up 3.5% and 5.1% respectively.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "brain-computer interfaces",
+    "neuroscience"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.24072"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3dbbb8d27359",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context",
+   "facts": "Presents CPGLM, an agentic prototype that drafts clinical practice guidelines from PICO-guided search and structured trial evidence. Rules set recommendation strength; the language model handles extraction and prose. Benchmark reports 100% evidence-to-recommendation consistency and 28.2% MID use.",
+   "ev": "preprint",
+   "cos": [
+    "CPGLM"
+   ],
+   "topics": [
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.25099"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1611bb84116a",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "care",
+   "mat": "product",
+   "head": "Waystar says its AI targets insurer payment takebacks from healthcare providers",
+   "facts": "Waystar, a healthcare software company, says its AI addresses insurers reclaiming payments from providers months or years after reimbursement. The press release describes the problem; the article gives no product details.",
+   "ev": "",
+   "cos": [
+    "Waystar"
+   ],
+   "topics": [
+    "health insurance and billing"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/waystar-ai-targets-40-billion-dollars-insurer-takebacks/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4ddd564ef661",
+   "d": "2026-12-14",
+   "type": "paper",
+   "tier": "main",
+   "stage": "cells",
+   "mat": "research",
+   "head": "Arc Institute releases Devo, a world model simulating cell-state transitions",
+   "facts": "Described in a bioRxiv preprint, Devo learns from time-series atlases of embryonic development and organoid differentiation. It runs forward on its own predictions to simulate how cells change across stages, spatial niches and perturbations.",
+   "ev": "preprint",
+   "cos": [
+    "Arc Institute"
+   ],
+   "topics": [
+    "virtual cells",
+    "single-cell biology"
+   ],
+   "src": [
+    {
+     "n": "Arc Institute",
+     "u": "https://arcinstitute.org/news/devo"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f1348b012f44",
+   "d": "2026-12-14",
+   "type": "company",
+   "tier": "also",
+   "stage": "cells",
+   "mat": "product",
+   "head": "Sculpta claims 50-fold RNA capture gain over Novartis DRUG-seq with BOB-seq",
+   "facts": "Sculpta, a Y Combinator Winter 2027 company, says its proprietary BOB-seq method replaces enzymatic barcoding to improve RNA capture sensitivity 50-fold over DRUG-seq. It aims to build training data for virtual cell models.",
+   "ev": "",
+   "cos": [
+    "Sculpta",
+    "Novartis"
+   ],
+   "topics": [
+    "virtual cells",
+    "single-cell biology"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/sculpta"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "51dd476ece6a",
+   "d": "2026-12-14",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "care",
+   "mat": "production",
+   "head": "Parkland Health tracks generative AI usage patterns as it tests LLM clinical tools",
+   "facts": "A STAT article on how safety-net hospitals such as Parkland Health in Dallas are monitoring and testing large language model clinical tools. Parkland's chief health officer Brett Moran describes tracking usage patterns of these tools.",
+   "ev": "",
+   "cos": [
+    "Parkland Health"
+   ],
+   "topics": [
+    "clinical decision support",
+    "health records"
+   ],
+   "src": [
+    {
+     "n": "STAT",
+     "u": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5198d19de73b",
+   "d": "2026-12-14",
+   "type": "article",
+   "tier": "also",
+   "stage": "care",
+   "mat": "production",
+   "head": "Startups pay doctors up to $3,000 to build AI clones for pharma market research",
+   "facts": "MIT Technology Review reports that startups pay physicians up to $3,000 to train AI clones that drug companies poll on prescribing habits. The article notes accuracy concerns about whether clones predict individual answers.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "pharma deals",
+    "clinical trials"
+   ],
+   "src": [
+    {
+     "n": "MIT Technology Review",
+     "u": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "57ed89b46bb2",
+   "d": "2026-12-14",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Fewer Flags, More Silent Failures: Verifier-Guided Repair Shifts Risk onto the Human Reviewer of SLM-Written Clinical Workflows",
+   "facts": "A study of 9 small language models that draft clinical imaging workflows for the Kaapana platform. A knowledge-graph verifier cut silent failures by 66% versus a cheap validity check, but feedback-driven repair increased silent failures.",
+   "ev": "preprint",
+   "cos": [
+    "Kaapana"
+   ],
+   "topics": [
+    "clinical decision support",
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.23323"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "31d3f4204114",
+   "d": "2026-12-14",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials",
+   "facts": "An agentic AI framework applied to Alzheimer's trial NCT00428389 and Mayo Clinic data to find eligibility subgroups with different adverse-event risk. Overall associations were nonsignificant, while subgroup hazard ratios ranged from 0.434 to 2.608.",
+   "ev": "preprint",
+   "cos": [
+    "Mayo Clinic"
+   ],
+   "topics": [
+    "clinical trials",
+    "neuroscience"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.23428"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ff2f772ec4f3",
+   "d": "2026-12-12",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "NeuroWave: A Hybrid Foundation Model and Wavelet Framework for EEG-Based Parkinson's Disease Detection",
+   "facts": "NeuroWave combines frozen EEG foundation-model features with wavelet features to classify Parkinson's disease versus healthy controls from resting EEG. Hybrid LEAD reached 80.96% subject-disjoint accuracy on the UNM dataset, and hybrid NeuroGPT reached 68.82% on OpenNeuro ds004584.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "neuroscience",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.19523"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "68dd60220ade",
+   "d": "2026-12-11",
+   "type": "article",
+   "tier": "main",
+   "stage": "care",
+   "mat": "production",
+   "head": "MIT Technology Review: little hard evidence that AI improves IVF outcomes",
+   "facts": "The article argues that AI is spreading through fertility clinics without proof it improves pregnancy outcomes and might even worsen them. It notes one embryo-selection tool that tested well but underperformed human embryologists in a clinical trial.",
+   "ev": "opinion",
+   "cos": [],
+   "topics": [
+    "clinical trials",
+    "patient-facing chatbots"
+   ],
+   "src": [
+    {
+     "n": "MIT Technology Review",
+     "u": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "988f5d234f13",
+   "d": "2026-12-11",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "diagnosis",
+   "mat": "production",
+   "head": "Google says partners passed one million AI diabetic retinopathy screenings",
+   "facts": "Third-party partners license Google's research model to screen retinal photos for diabetic retinopathy. Google says screenings span hundreds of clinics in India, Thailand and Australia, ten years after its 2016 JAMA study.",
+   "ev": "company claim",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "Google Research",
+     "u": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "33432a7cd9ea",
+   "d": "2026-12-11",
+   "type": "paper",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics",
+   "facts": "ProtWorld is an action-conditioned world model that predicts protein structures at set physical time lags, trained on unlabeled MD trajectories. On tetrapeptides, a single call reached rarely visited target states in 47.3% of requests versus 31.2% for tuned classifier guidance.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein structure",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.18259"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c628b2119d2c",
+   "d": "2026-12-10",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "OpenAI introduces CryoAnalysisBench, says GPT-6.2 Astra reconstructs molecular structures",
+   "facts": "The 100-task cryo-electron microscopy benchmark was built with Ligo Biosciences. OpenAI says GPT-6.2 Astra approached or matched expert performance without specialized software such as RELION or Coot, completing analyses of some datasets in a few hours.",
+   "ev": "company claim",
+   "cos": [
+    "OpenAI",
+    "Ligo Biosciences"
+   ],
+   "topics": [
+    "protein structure",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "060a6a1da5cc",
+   "d": "2026-12-10",
+   "type": "article",
+   "tier": "main",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Google DeepMind presents AlphaFold Kinome, mapping cell signalling across six species",
+   "facts": "AlphaFold Kinome uses 3D protein structure to map how cells send signals.",
+   "ev": "company claim",
+   "cos": [
+    "Google DeepMind"
+   ],
+   "topics": [
+    "protein structure"
+   ],
+   "src": [
+    {
+     "n": "Google DeepMind",
+     "u": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6c2c542e74c0",
+   "d": "2026-12-10",
+   "type": "launch",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "product",
+   "head": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+   "facts": "An open-weight mixture-of-experts medical model with 560B total and 25B activated parameters, trained in staged pipelines and distilled with a new multi-teacher method. The paper reports strong performance on complex reasoning tasks.",
+   "ev": "preprint",
+   "cos": [
+    "LingSante"
+   ],
+   "topics": [
+    "clinical decision support",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.16318"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 114
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c9aa2aa9edc2",
+   "d": "2026-12-10",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
+   "facts": "A pathology benchmark of 5,662 images and 8,386 questions across 11 modalities and 15 tasks, plus an agentic QA-construction framework. The paper says Gemini-3.1-Pro scored highest overall at 58.20%, and all systems did better on Perception than Diagnosis.",
+   "ev": "preprint",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "medical benchmarks",
+    "cancer"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.16976"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2ac239fda4f0",
+   "d": "2026-12-09",
+   "type": "funding",
+   "tier": "main",
+   "stage": "drugs",
+   "mat": "research",
+   "head": "Valkai raises Series B led by Index at $1.5 billion valuation",
+   "facts": "Valkai's AI system helps drugmakers design trials and prepare regulatory filings. The round size was not disclosed; the company says it has raised more than $250 million in total and counts AbbVie and Bausch + Lomb as customers.",
+   "ev": "reported",
+   "cos": [
+    "Valkai"
+   ],
+   "topics": [
+    "biotech funding",
+    "clinical trials"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ee4f3b039db6",
+   "d": "2026-12-09",
+   "type": "article",
+   "tier": "main",
+   "stage": "care",
+   "mat": "research",
+   "head": "Oracle denies using veterans' health record data to train AI",
+   "facts": "In a letter to Representative Mark Takano, Oracle says it cannot and does not separately train on or monetize veterans' protected health or identifiable information. Takano had accused Oracle of buying Cerner's VA contract to access the data.",
+   "ev": "reported",
+   "cos": [
+    "Oracle"
+   ],
+   "topics": [
+    "health records"
+   ],
+   "src": [
+    {
+     "n": "FedScoop",
+     "u": "https://fedscoop.com/oracle-rejects-claims-it-monetizes-uses-veteran-ehr-data-for-ai/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a944fdddd848",
+   "d": "2026-12-09",
+   "type": "company",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "product",
+   "head": "Oura joins ARPA-H's ADVOCATE heart failure AI program backed by $60 million",
+   "facts": "Reports that smart ring maker Oura has joined ARPA-H's ADVOCATE program, which aims to develop an FDA-authorized AI tool for heart failure care. ARPA-H committed more than $60 million to the program earlier this year.",
+   "ev": "",
+   "cos": [
+    "Oura",
+    "ARPA-H",
+    "FDA"
+   ],
+   "topics": [
+    "clinical decision support",
+    "medical device approval",
+    "biotech funding"
+   ],
+   "src": [
+    {
+     "n": "STAT",
+     "u": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d3f641401482",
+   "d": "2026-12-09",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "The Bonn EEG dataset was never designed for epilepsy diagnosis",
+   "facts": "Tests ten open-source models trained on the Bonn EEG dataset against routine scalp recordings from people with epilepsy and healthy controls. Accuracy fell to 36.0-43.5% externally, and the authors conclude the Bonn dataset does not support epilepsy diagnosis.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "neuroscience",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.15061"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "28db14388f32",
+   "d": "2026-12-09",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "MIT CSAIL model detects antidepressant use from sleep breathing via wireless sensor",
+   "facts": "MIT CSAIL researchers report an AI model that detects signs of antidepressant use from breathing during sleep, sensed by a contactless bedroom sensor using wireless signals. The paper appeared in Nature Biomedical Engineering on Dec. 1.",
+   "ev": "",
+   "cos": [
+    "MIT CSAIL"
+   ],
+   "topics": [
+    "mental health",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "MIT News",
+     "u": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0d98d1cac0fa",
+   "d": "2026-12-08",
+   "type": "article",
+   "tier": "main",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "Neuralink details improved brain-implant control of a robotic arm",
+   "facts": "A motor cortex implant translates intended reaching and grasping into arm movements. Neuralink says it received the first FDA approval to investigate independent robotic arm use with an implant, and one participant fed himself at Thanksgiving.",
+   "ev": "company claim",
+   "cos": [
+    "Neuralink"
+   ],
+   "topics": [
+    "brain-computer interfaces",
+    "clinical trials"
+   ],
+   "src": [
+    {
+     "n": "Neuralink",
+     "u": "https://neuralink.com/updates/robotic-arm-embodiment/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "57e8c81c22e2",
+   "d": "2026-12-08",
+   "type": "paper",
+   "tier": "also",
+   "stage": "genomes",
+   "mat": "research",
+   "head": "PM1: A Multimodal Foundation Model for Genomes, Phenotypes, and Images at Biobank Scale",
+   "facts": "Describes PM1, a multimodal foundation model trained on genetic, clinical and imaging data from 337,129 UK Biobank individuals, with a focus on ocular and systemic traits. It uses a contrastive loss robust to missing modalities.",
+   "ev": "preprint",
+   "cos": [
+    "UK Biobank"
+   ],
+   "topics": [
+    "genomics",
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.12226"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "15bb1d490278",
+   "d": "2026-12-08",
+   "type": "paper",
+   "tier": "also",
+   "stage": "genomes",
+   "mat": "research",
+   "head": "Scaling Genomic Language Modeling with Unified Corpus and Evaluation in Bacteria",
+   "facts": "Introduces BacCorpus, a bacterial genome pretraining resource of 20B proteins from 6.2M genomes, and BacBench, a 10-dataset benchmark. The authors also present BacLM, a 350M-parameter model, and report that performance depends on biological scale.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "genomics",
+    "synthetic biology"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.13125"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a5de050ae61f",
+   "d": "2026-12-08",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Ambient Scribing as a Contrast Agent for Clinical Documentation",
+   "facts": "Interviews and usage logs show the scribe changed how physicians documented care and redistributed work.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "ambient scribes",
+    "health records"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.13360"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ec2d8569f872",
+   "d": "2026-12-07",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "NeuroSync-Bench: A Leakage-Aware Benchmark for Simultaneous EEG-fMRI Representation Learning",
+   "facts": "Releases NeuroSync-Bench, a leakage-aware retrieval benchmark built from eight simultaneous EEG-fMRI OpenNeuro datasets, with a harmonisation pipeline. A dual encoder trained from scratch reaches 0.62-0.63 AUROC, which the authors describe as clearly above chance but far from solved.",
+   "ev": "preprint",
+   "cos": [
+    "OpenNeuro"
+   ],
+   "topics": [
+    "neuroscience",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.10634"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "cd41e7f85f14",
+   "d": "2026-12-06",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "NanoFold: Designing Reproducible Protein Structure Benchmarks through Principled Sampling",
+   "facts": "Introduces NanoFold, a compact fixed-data benchmark for AlphaFold-style protein structure training studies, with three tracks and a training codebase. It provides 10,000 training, 1,000 public-validation and 1,000 sealed-hidden chains.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein structure"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.09436"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "08cc51a8e4bb",
+   "d": "2026-12-06",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Simulating the Patient, Not Just the Population: Aligning Autoregressive Patient Simulators for Clinical Faithfulness",
+   "facts": "Presents CLiPS, a generator-level framework for autoregressive patient simulators that adds clinical grounding, knowledge-guided fine-tuning and demographic masking. On MIMIC-IV, the authors report better diagnosis-treatment coherence and fewer demographic conflicts.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "clinical decision support",
+    "health records"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.09457"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b5401bde009d",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "cells",
+   "mat": "research",
+   "head": "KQE-FM: a training-free quantum foundation model for reproducible single-cell discovery",
+   "facts": "The authors report identical neighbours across reruns, versus 87.5% of brain nuclei losing all 15 nearest neighbours with UCE.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "single-cell biology",
+    "virtual cells"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08567"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0c6d9cc64155",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "drugs",
+   "mat": "research",
+   "head": "Automated assessment of outcome reporting bias and safety signals across clinical trials using a domain-adapted language model",
+   "facts": "CTLlama, a domain-adapted open-weight language model, is evaluated on detecting outcome reporting changes and serious adverse event differences across ClinicalTrials.gov records. It scored micro-F1 0.78 on registration version changes, comparable to GPT-4o's 0.73.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "clinical trials",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08747"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b723b6f51a44",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Federated Learning vs TabPFN: Does Data Federation Still Add Value for Rare Clinical Outcomes?",
+   "facts": "Compares local TabPFN, trained on each hospital's own data, with local and federated logistic regression and XGBoost on four clinical datasets with artificially reduced prevalence. TabPFN handles low prevalence better, but federation becomes more beneficial as positive cases get rarer.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "clinical trials",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08752"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "77fface09412",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Clinically grounded large language models for personalized diabetes management with continuous glucose monitoring",
+   "facts": "Introduces GlucoReason-Bench, with 15,866 clinician-annotated concept entries, and GlucoMind, an LLM for individualized diabetes management from CGM data. The authors say GlucoMind beats GPT-5.4 by 25.7 percentage points in nDCG@5 and cuts report preparation time by 76.4%.",
+   "ev": "preprint",
+   "cos": [
+    "GPT-5.4"
+   ],
+   "topics": [
+    "clinical decision support",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08854"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e538ae8edd58",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "An EHR foundation model for clinical decision-making in intensive care",
+   "facts": "Presents DeepEHR, an intensive care foundation model pretrained on HarmoICU, a harmonised dataset of 420,830 ICU stays and over 348 million clinical events. The authors report it achieves the strongest overall performance across 47 clinical tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "health records",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.09222"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d8321157ac19",
+   "d": "2026-12-04",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "drugs",
+   "mat": "research",
+   "head": "FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development",
+   "facts": "FrontierDrugBench is a benchmark of 1,154 expert-designed tasks across five drug discovery domains, evaluated on 12 frontier LLMs without tools. The highest-scoring LLM reached 52.4 on pharmacokinetic tasks versus 43.9 for the best specialised model.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "drug discovery",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.06918"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "455e3bc32d98",
+   "d": "2026-12-04",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Generative AI Synthesizes Pathology-Preserving Cerebral Angiography Sequences for Downstream Clinical Applications",
+   "facts": "Presents a flow-aware latent diffusion model trained on 9,642 DSA sequences that generates fully synthetic cerebral angiography sequences. The authors report that synthetic sequences can closely substitute real unlabeled data for semi-supervised vessel segmentation on a public benchmark.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08180"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9290851f8d25",
+   "d": "2026-12-04",
+   "type": "paper",
+   "tier": "also",
+   "stage": "genomes",
+   "mat": "research",
+   "head": "Scale-Resolved Diagnostics Reveal the Operational Boundaries of Plant Genomic Language Models",
+   "facts": "Evaluates three plant genomic language models on codon, molecular consequence and trait scales in rice, Arabidopsis and maize. Scores separated stop-gain from synonymous variants (AUC 0.70-0.82) but barely separated missense or splice-site variants, and were nearly uncorrelated with GWAS statistics.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "genomics"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.07703"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a67c9ac31b0d",
+   "d": "2026-12-03",
+   "type": "article",
+   "tier": "main",
+   "stage": "care",
+   "mat": "production",
+   "head": "STAT reports sharp rise in hospital use of generative AI",
+   "facts": "STAT's Health Tech newsletter reports that scribes and billing tools are driving hospitals' adoption of generative AI.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "ambient scribes",
+    "health insurance and billing"
+   ],
+   "src": [
+    {
+     "n": "STAT",
+     "u": "https://www.statnews.com/2026/12/03/hospital-use-of-generative-ai-explosive-growth-health-tech/?utm_campaign=rss"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8e07f0072087",
+   "d": "2026-12-03",
+   "type": "launch",
+   "tier": "main",
+   "stage": "diagnosis",
+   "mat": "product",
+   "head": "Google releases MedGemma 2, an open model for health AI developers",
+   "facts": "Built on Gemma 4, it adds native medical tool calling and grounding, in 26B mixture-of-experts and E4B sizes. Google says the original MedGemma has been downloaded over 10 million times.",
+   "ev": "company claim",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "clinical decision support",
+    "health records",
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "Google Research",
+     "u": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "40e060486a64",
+   "d": "2026-12-03",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "HiDRA tool tracks 33 social behaviours in mice from videos across different labs",
+   "facts": "Researchers released HiDRA, a self-supervised machine learning tool based on a social behaviour competition winner, that tracks 33 behaviours in mouse videos across different labs. The tool is described in a bioRxiv preprint.",
+   "ev": "",
+   "cos": [
+    "Scripps Research"
+   ],
+   "topics": [
+    "neuroscience"
+   ],
+   "src": [
+    {
+     "n": "The Transmitter",
+     "u": "https://www.thetransmitter.org/spectrum/machine-learning-tool-decodes-social-behaviors-in-mice/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7def8d9e5b71",
+   "d": "2026-12-03",
+   "type": "paper",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
+   "facts": "Introduces GROVE, a diagnostic that scores function-conditioned protein designs on target specificity and reference overlap, separately from structural and annotation evidence. Under the PDFBench setting, the authors report that InterPro conditioning improves both audits together.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein design",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.05134"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a27a30c0b32a",
+   "d": "2026-12-03",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+   "facts": "Introduces Dream-Folding-Bench, which asks coding agents to predict all-atom protein structures on CASP16 targets without auxiliary neural networks. The best agent, Fable 5.2, reached a mean GDT_TS of 56.9 open-book and 24.1 closed-book.",
+   "ev": "preprint",
+   "cos": [
+    "Google",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "topics": [
+    "protein structure",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.05675"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "72a5ab8062a6",
+   "d": "2026-12-03",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Same Diagnosis, Different Evidence Maps: A \"Rashomon Effect\" in Clinical Evidence Appraisal",
+   "facts": "Study of eight large language models on MedQA and MedMCQA diagnosis questions, comparing their evidence maps for answers both models got right. Models agreed on the correct diagnosis but differed in how they rated the relevance and strength of individual findings.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "clinical decision support",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.06563"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1fe3563d6540",
+   "d": "2026-12-02",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "Strong EEG Decoding without EEG-Specific Pretraining: A Simple Reversible Interface for Vision Backbones",
+   "facts": "Introduces a parameter-free, exactly invertible way to fold EEG into a 2D image-like tensor so ImageNet- or DINOv3-initialised vision models can decode it. The authors report that a ConvNeXt-Tiny beats the strongest published EEG foundation-model reference on both primary metrics for 8 of 12 datasets.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "brain-computer interfaces",
+    "neuroscience"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.03068"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d93552faed0f",
+   "d": "2026-12-02",
+   "type": "paper",
+   "tier": "also",
+   "stage": "cells",
+   "mat": "research",
+   "head": "Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction",
+   "facts": "The authors present Zo-1, a single-cell perturbation-response model with 0.52M parameters fitted in closed form on a CPU, with no pretraining corpus. The company says it leads 14 of 16 benchmark columns on unseen single-gene perturbations and that the model is released publicly.",
+   "ev": "preprint",
+   "cos": [
+    "Zo-1"
+   ],
+   "topics": [
+    "single-cell biology",
+    "virtual cells"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.04139"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "854f585f23d9",
+   "d": "2026-12-01",
+   "type": "launch",
+   "tier": "main",
+   "stage": "cells",
+   "mat": "product",
+   "head": "Google DeepMind releases CellGemma, an open model predicting cell responses to treatments",
+   "facts": "Built on Gemma 4 E4B and trained on more than 564 million cell states, it runs on one workstation GPU. Google says its predictions identified drugs, verified in the lab, that sensitize resistant tumor cells to CAR T therapy.",
+   "ev": "company claim",
+   "cos": [
+    "Google DeepMind"
+   ],
+   "topics": [
+    "virtual cells",
+    "drug discovery",
+    "cancer"
+   ],
+   "src": [
+    {
+     "n": "Google DeepMind",
+     "u": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "be3d77381791",
+   "d": "2026-12-01",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+   "facts": "Sage-Med-Harness is an open framework that assembles medical agents from a standardized ecosystem of over 10,000 components. The authors report its agents reached 85.8% Macro-F1 on ViroBench and 0.930 intraclass correlation with pathologist PD-L1 scores.",
+   "ev": "preprint",
+   "cos": [
+    "Sage-Med"
+   ],
+   "topics": [
+    "clinical decision support",
+    "genomics"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.02356"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 58
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "cf074a93c79c",
+   "d": "2026-12-01",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "DACE-Bench: Evaluating Vision-Language Models in Dentistry from Atomic Capabilities to Composite Clinical Tasks",
+   "facts": "DACE-Bench is a dental benchmark with 903 atomic cases and 200 composite clinical cases built by dentists. The authors report that across 17 VLMs, performance remains substantially below the human expert baseline.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "medical benchmarks",
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.00768"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c5b78a624394",
+   "d": "2026-12-01",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "DiagRare-Bench: Separating Disease Priors from Patient Evidence in Language Models for Clinical Diagnosis",
+   "facts": "DiagRare-Bench estimates how LLMs weigh disease prevalence against patient evidence in ranked diagnoses, across 25 open-weight models and 984 cases. The authors report the evidence coefficient correlates with top-1 accuracy at r=0.843.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "medical benchmarks",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.01020"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6d6512be9c6b",
+   "d": "2026-11-30",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "MedSceneBench: Evaluating Clinical Issue Discovery in Full-Length Medical Drama Episodes",
+   "facts": "MedSceneBench is a clinician-annotated benchmark of 306 clips and 795 clinical issues from 151 medical drama episodes. The highest detection Macro-F1 reported for 10 open-source models was 1.07% with caption memory.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.41591"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d7db13c29e4d",
+   "d": "2026-11-30",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+   "facts": "INTERACT-Med is a controllable patient simulation framework built on a taxonomy of 107 patient behaviours from 339 publications. The authors report mean key-fact coverage falls from 78.1% with cooperative patients to 49.3% with distortion.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "medical benchmarks",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.00262"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4f8cceb39ac8",
+   "d": "2026-11-29",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "The Beyond Transcription Challenge: End-to-End Long Clinical Audio Summarization",
+   "facts": "The Beyond Transcription Challenge asks teams to generate SOAP notes directly from long doctor-patient conversation audio without intermediate transcription. Post-competition evaluation reports strong transfer from synthetic to real data.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "ambient scribes",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.39970"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b6c0a4541522",
+   "d": "2026-11-27",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis",
+   "facts": "EvidenceAgentBench scores LLM agents on 65 clinical PICO questions from 50 Cochrane reviews, with an LLM judge grading each answer against a rubric. Mean Open scores were 0.839 to 0.895 for four open-weight agents.",
+   "ev": "preprint",
+   "cos": [
+    "Cochrane"
+   ],
+   "topics": [
+    "medical benchmarks",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.37125"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ee0aca521438",
+   "d": "2026-11-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "ETH Zurich's InvisiSpeech recognizes around 90% of 50 silent commands in trial",
+   "facts": "ETH Zurich researchers developed InvisiSpeech, a wearable sensor worn between a back molar and the cheek that detects tongue-formed words. In 15 participants it recognised around 90 percent of 50 predefined English commands.",
+   "ev": "",
+   "cos": [
+    "ETH Zurich"
+   ],
+   "topics": [
+    "brain-computer interfaces"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/27/eth-zurich-develops-tiny-sensor-that-enables-silent-communication-with-ai/107773/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "84b75d0cbe0d",
+   "d": "2026-11-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "Promises & Perils of EEG Foundation Models: On the Role of Pretraining",
+   "facts": "Across 23 published encoder configurations and 34 datasets, the authors report EEG pretraining gains are substantial for sleep staging and clinical EEG but small or absent for motor imagery and event-related potentials.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "neuroscience"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.37346"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "63b790414b1f",
+   "d": "2026-11-26",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Patient Journey Insight Benchmark: Synthetic Longitudinal Records for Cross-Note Clinical Reasoning",
+   "facts": "The Patient Journey Insight Benchmark pairs synthetic longitudinal clinical records with queries that need evidence from multiple encounters, including one-to-one and one-to-many cohort queries, and sets retrieval baselines.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "health records"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.36337"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "08d073837339",
+   "d": "2026-11-25",
+   "type": "policy",
+   "tier": "main",
+   "stage": "neuro",
+   "mat": "",
+   "head": "FDA approves Neuralink pivotal trial of brain implant for ALS paralysis",
+   "facts": "The study will test safety and effectiveness of controlling digital devices by thought; enrollment is open. Neuralink says it is the first US pivotal trial for an implantable brain-computer interface and builds on over 30 implanted participants.",
+   "ev": "company claim",
+   "cos": [
+    "Neuralink"
+   ],
+   "topics": [
+    "brain-computer interfaces",
+    "clinical trials",
+    "medical device approval"
+   ],
+   "src": [
+    {
+     "n": "Neuralink",
+     "u": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f87f76a8fc54",
+   "d": "2026-11-25",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Sage-Med: Scaling Medical Multimodal Intelligence",
+   "facts": "Sage-Med-Preview, a 35B-parameter medical multimodal model with 3B activated parameters, is reported to average 58.26% on 31 public multimodal benchmarks, ahead of Hulu-Med-235B-A22B (50.99%) and Intern-S2-Preview (52.24%).",
+   "ev": "preprint",
+   "cos": [
+    "Sage-Med",
+    "Hulu-Med",
+    "Intern-S2"
+   ],
+   "topics": [
+    "medical benchmarks",
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2611.34575"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 89
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7dfbb75b6c25",
+   "d": "2026-11-25",
+   "type": "paper",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Generative reasoning emulating expert curation moves protein functional annotation beyond pattern matching at scale",
+   "facts": "SeqStudio, an LLM reasoning system combining sequence, domain, structure and membrane evidence, reportedly reaches over 91% annotation consistency with expert-curated Swiss-Prot records and was applied to over 20 million UniProtKB proteins.",
+   "ev": "preprint",
+   "cos": [
+    "UniProt"
+   ],
+   "topics": [
+    "genomics",
+    "protein structure"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.35048"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "631389301d67",
+   "d": "2026-11-24",
+   "type": "article",
+   "tier": "main",
+   "stage": "diagnosis",
+   "mat": "production",
+   "head": "STAT examines AI that drafts radiology reports from X-rays and CT scans",
+   "facts": "Vision-language models that read an image and draft a report of clinical findings are drawing acquisitions and debate in radiology. The article asks whether they will make care better or safer.",
+   "ev": "reported",
+   "cos": [
+    "Aidoc"
+   ],
+   "topics": [
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "STAT",
+     "u": "https://www.statnews.com/2026/11/24/does-radiology-ai-draft-reports-make-care-better-safer-rsna/?utm_campaign=rss"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e32ed061be72",
+   "d": "2026-11-24",
+   "type": "article",
+   "tier": "main",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "OpenAI says GPT-6 models design proteins without specialized biology models",
+   "facts": "OpenAI says GPT-6 models design protein structures and sequences using reasoning and code. In lab tests with Onava, GPT-6.2-based designs showed evidence of binding across five targets; specialized models helped supply sequences and select candidates.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI",
+    "Onava"
+   ],
+   "topics": [
+    "protein design",
+    "antibodies"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "11d3ffdfe619",
+   "d": "2026-11-24",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "EEGJev: A System One Decision Model and Benchmark for Multi-Task EEG Question Answering",
+   "facts": "EEGJev is a decision model that scores candidate answers to EEG questions in one pass, with the EEGJev-Bench benchmark covering six question types across 19 public EEG sources. The authors report 99.70% accuracy on the requested attribute across 13 test sources.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "neuroscience",
+    "brain-computer interfaces"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.32100"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "09bdde9c5ac4",
+   "d": "2026-11-24",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Benchmarking Protein Structure Tokenizers as Generation Targets for Language Models",
+   "facts": "The authors train the same 9B model to emit structure tokens from eight protein structure tokenizers and measure how well each can be written. At 2B tokens, writability ranges from TM 0.662 down to 0.378 across tokenizers.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein structure",
+    "protein design"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.32168"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2b267f6778dd",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Refining and Aligning Clinical Reasoning with Health Guidelines via Formal Constraints",
+   "facts": "VerClin extracts health guideline conditions and exclusions into executable knowledge and uses a deterministic four-valued reasoner with specialty agents to synthesise guidance. The authors say it outperforms direct generation and Top-5 RAG on HealthBench Hard and HealthBench Professional.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "clinical decision support",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.32247"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b4279c7af77d",
+   "d": "2026-11-24",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "ASCENT: A Benchmark for Evaluating and Advancing Stepwise Diagnostic Reasoning in Large Language Models on Common Clinical Scenarios",
+   "facts": "ASCENT is a clinician-annotated benchmark of 3,078 stepwise diagnostic problems derived from MedQA-USMLE, with findings, impressions and rationales per step. The authors report F1 gains when fine-tuning Qwen2.5-7B and 32B on ASCENT.",
+   "ev": "preprint",
+   "cos": [
+    "Alibaba"
+   ],
+   "topics": [
+    "medical benchmarks",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.32734"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4380a32a6687",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Can LLM Judges Catch Unsafe Clinical Actions? A Fault-Injection Study",
+   "facts": "The authors inject controlled clinical errors into 416 verified MedAgentBench agent trajectories and test six open-weight LLM judges on detecting them. They report that access to clinical evidence improves judge reliability, and that MedGemma performed worse than the general-purpose model.",
+   "ev": "preprint",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "clinical decision support",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.33012"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "fc929a05e504",
+   "d": "2026-11-23",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "drugs",
+   "mat": "research",
+   "head": "TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions",
+   "facts": "TrialAgentBench is a benchmark of nearly 3,500 tasks using simulated trials where the true effect is known. The authors report that the strongest agents analyse trial records to within 6% of a process-aware analysis, but are overly careful in correcting.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "clinical trials",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.30916"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "019380ae0f49",
+   "d": "2026-11-23",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "MedUIGym: Evaluating and Training GUI Agents for Clinical Workflows",
+   "facts": "MedUIGym is an interactive environment of 15,739 tasks for training and evaluating vision-language agents on clinical GUI workflows in EHRs. The authors say twelve models struggle, and training improves Qwen3.5 models on in-domain tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "health records",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.30983"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "27c9f6a9f8c5",
+   "d": "2026-11-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "genomes",
+   "mat": "research",
+   "head": "Genome-to-Image Translation: Reconstructing Escherichia coli Morphology from Genomic Sequences",
+   "facts": "The authors formulate colony image generation from a bacterium's genome, using a frozen genomic language model and a conditional Wasserstein GAN trained on 167,356 single-cell images from 22 clinical E. coli isolates. Synthetic images improved resistance classification when added to a reduced real training set.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "genomics",
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.31132"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "85017d9555c9",
+   "d": "2026-11-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Seeing Is Not Acting: WARD Diagnoses the Evidence-to-State-to-Action Gap in Longitudinal Clinical Agents",
+   "facts": "WARD is a benchmark of 4,560 clinical tasks across seven output domains, with a Longitudinal Track and an Interactive Track. The authors report that evidence recognition outpaces state and action decisions, and only 11.46% of executed actions advance a reference transition.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "medical benchmarks",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29243"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c0a82bd6d071",
+   "d": "2026-11-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "SAE-Audit: Clinical-Trial Prediction via Inference-Time Optimization of Black-Box LLMs Audited by Sparse Autoencoder Evidence",
+   "facts": "SAE-Audit optimizes a black-box LLM at inference time using evidence from sparse autoencoder probes on an open Llama-3.1-8B-Instruct model. The authors say it raises balanced accuracy of deepseek-v4-flash by 9.6 to 12.0 points on five clinical-trial prediction tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "clinical trials",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29368"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "409924ac1e5e",
+   "d": "2026-11-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "RumiFold: Teaching an LLM to Natively Fold Proteins and Reason About Their Function",
+   "facts": "RumiFold is a pretrained chat model that predicts protein structures from its hidden states and answers questions about them. The authors say it matches SimpleFold on folding accuracy and reaches state-of-the-art on Gene Ontology function prediction.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein structure",
+    "protein design"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29444"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  }
+ ],
+ "sources": [
+  {
+   "name": "STAT",
+   "code": "STAT"
+  },
+  {
+   "name": "Fierce Biotech",
+   "code": "FRCB"
+  },
+  {
+   "name": "BioPharma Dive",
+   "code": "BIOD"
+  },
+  {
+   "name": "MedTech Dive",
+   "code": "MEDD"
+  },
+  {
+   "name": "Healthcare Dive",
+   "code": "HLTD"
+  },
+  {
+   "name": "Endpoints News",
+   "code": "ENDP"
+  },
+  {
+   "name": "GEN",
+   "code": "GENN"
+  },
+  {
+   "name": "Nature Biotechnology",
+   "code": "NTBT"
+  },
+  {
+   "name": "Nature Medicine",
+   "code": "NTMD"
+  },
+  {
+   "name": "Nature Methods",
+   "code": "NTMT"
+  },
+  {
+   "name": "npj Digital Medicine",
+   "code": "NPJD"
+  },
+  {
+   "name": "Nature Neuroscience",
+   "code": "NTNS"
+  },
+  {
+   "name": "The Transmitter",
+   "code": "TRMT"
+  },
+  {
+   "name": "Decoding Bio",
+   "code": "DCBI"
+  },
+  {
+   "name": "Neuralink",
+   "code": "NRLK"
+  },
+  {
+   "name": "Arc Institute",
+   "code": "ARCI"
+  },
+  {
+   "name": "bioRxiv",
+   "code": "BRXV"
+  },
+  {
+   "name": "medRxiv",
+   "code": "MRXV"
+  },
+  {
+   "name": "arXiv",
+   "code": "ARXV"
+  }
+ ]
+}

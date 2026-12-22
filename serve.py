@@ -63,7 +63,7 @@ if __name__ == "__main__":
     a = a.parse_args()
     s = ThreadingHTTPServer(("127.0.0.1", a.port), partial(Site, directory=str(ROOT / "docs")))
     url = f"http://localhost:{a.port}"
-    print(f"Engineering Index is open at {url}  (close this window to stop)", flush=True)
+    print(f"p(takeoff) is open at {url}  (close this window to stop)", flush=True)
     if not a.no_open:
         webbrowser.open(url)
     s.serve_forever()

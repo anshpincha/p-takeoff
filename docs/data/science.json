@@ -1,0 +1,1531 @@
+{
+ "refreshes": [
+  {
+   "at": "2026-12-22T15:43:15Z",
+   "since": "2026-11-22T00:00:00Z",
+   "added": 52,
+   "merged": 0,
+   "headlines": 58,
+   "secs": 363,
+   "cut": 0,
+   "failed": []
+  }
+ ],
+ "items": [
+  {
+   "id": "8adfbc898aa9",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Physics-inspired neural solver colours graphs up to 20 times larger than training",
+   "facts": "A physics-inspired neural framework combines graph neural networks with statistical-mechanics principles to solve large graph colouring instances. The model generalizes from small training graphs to instances up to 20 times larger, according to the paper.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "physics",
+    "maths benchmarks"
+   ],
+   "src": [
+    {
+     "n": "Nature Machine Intelligence",
+     "u": "https://www.nature.com/articles/s42256-026-01360-3"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1ecce1ff6190",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "chemistry",
+   "mat": "research",
+   "head": "SimMOF agent automates metal-organic framework simulation workflows from plain-language queries",
+   "facts": "SimMOF is a large language model-based multi-agent framework that automates end-to-end metal-organic framework simulation workflows from natural-language queries. The authors show it through representative case studies.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "chemistry",
+    "materials",
+    "scientific software"
+   ],
+   "src": [
+    {
+     "n": "Nature Communications",
+     "u": "https://www.nature.com/articles/s41467-026-80768-2"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "81cd59fbdc0d",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "chemistry",
+   "mat": "research",
+   "head": "MIT engineers use AI to cut electrolyzer degradation by about 60 percent",
+   "facts": "MIT researchers describe an AI approach that optimises electrolyzer operation to limit wear from frequent ramping. In a Nature Chemical Engineering paper, it reduced material degradation by about 60 percent versus a cost-only model.",
+   "ev": "",
+   "cos": [
+    "MIT"
+   ],
+   "topics": [
+    "materials",
+    "chemistry",
+    "autonomous labs"
+   ],
+   "src": [
+    {
+     "n": "MIT News",
+     "u": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5b1c7656bf21",
+   "d": "2026-12-22",
+   "type": "launch",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "product",
+   "head": "Mistral AI launches Mistral Discovery research team for open science",
+   "facts": "Mistral AI has launched Mistral Discovery, a research team and partnership focused on open, sovereign AI models for scientific discovery. It works with CNRS, INRIA and CERN. The announcement is a statement of intent and does not report a specific result.",
+   "ev": "",
+   "cos": [
+    "Mistral AI",
+    "CNRS",
+    "INRIA",
+    "CERN"
+   ],
+   "topics": [
+    "scientific foundation models",
+    "research funding"
+   ],
+   "src": [
+    {
+     "n": "Mistral",
+     "u": "https://mistral.ai/news/mistral-discovery/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a9a0830cd796",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "main",
+   "stage": "physics",
+   "mat": "research",
+   "head": "Physicists report using OpenAI's GPT-Ada on two long-standing physics problems",
+   "facts": "Two preprints describe a simpler M-theory model of an accelerating universe and a method for simulating fundamental particles over time without unwanted particles distorting results. GPT-Ada is available through the OpenAI Voyager program.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "physics",
+    "astronomy"
+   ],
+   "src": [
+    {
+     "n": "openai.com",
+     "u": "https://openai.com/index/gpt-ada-physics/"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50990663"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 358
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "dca1a497d115",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "physics",
+   "mat": "research",
+   "head": "Parallel neural decoder for real-time quantum error correction benchmarked on Zuchongzhi 3.2",
+   "facts": "Researchers train a recurrent transformer neural network for parallel window decoding in quantum error correction. The model overcomes the throughput bottleneck of AlphaQubit-type decoders and is benchmarked on the Zuchongzhi 3.2 processor.",
+   "ev": "",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "quantum computing"
+   ],
+   "src": [
+    {
+     "n": "Nature Machine Intelligence",
+     "u": "https://www.nature.com/articles/s42256-026-01337-2"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5b66e208020e",
+   "d": "2026-12-21",
+   "type": "article",
+   "tier": "also",
+   "stage": "method",
+   "mat": "product",
+   "head": "Anthropic releases 250 AI-generated biology conjectures and pays scientists to test them",
+   "facts": "MIT Technology Review reports that Anthropic released over 250 AI-generated scientific conjectures and is paying scientists up to $120,000 to test them. Biologists are divided, and some labs are reportedly abandoning Anthropic's tools.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "AI scientists",
+    "research funding"
+   ],
+   "src": [
+    {
+     "n": "MIT Technology Review",
+     "u": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "bf3d7a4c2342",
+   "d": "2026-12-20",
+   "type": "article",
+   "tier": "main",
+   "stage": "maths",
+   "mat": "research",
+   "head": "OpenAI claims internal model proved the Birch and Swinnerton-Dyer conjecture",
+   "facts": "OpenAI says it published a Lean formalization and a natural-language proof of the weak form, the Millennium Prize version, on GitHub. The proof has not been peer-reviewed, and whether it survives independent scrutiny is unclear.",
+   "ev": "company claim",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "open maths problems",
+    "theorem proving"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b2744d65ad31",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "main",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Preprint argues AI-proved speed breakthroughs in four fields are impractical galactic algorithms",
+   "facts": "The IACR ePrint paper says late-2026 AI systems with Lean 4 broke theoretical speed barriers only asymptotically. Its authors compile eight textbook problems into subexponential but impractical algorithms and offer an open-source lower-bound registry, the Galactic Discriminant.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "theorem proving",
+    "open maths problems"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3447"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0c520b9cf80d",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "also",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Google Cogentic system reports progress on open problems across several fields",
+   "facts": "Google Research reports that its multi-agent Cogentic system, built with Gemini, has made progress on open problems in number theory, game theory, learning theory and combinatorics. Examples include improving the Erdős–Hajnal result from P5 to all Pk.",
+   "ev": "",
+   "cos": [
+    "Google Research"
+   ],
+   "topics": [
+    "open maths problems",
+    "theorem proving"
+   ],
+   "src": [
+    {
+     "n": "Google Research",
+     "u": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e12caac4d93c",
+   "d": "2026-12-17",
+   "type": "launch",
+   "tier": "main",
+   "stage": "labs",
+   "mat": "research",
+   "head": "Anthropic releases Claude Conjectures in biology, offering up to $100 million for testing",
+   "facts": "The catalog's study covers 270 conjectures curated from 2.3 million AI-generated leads. Anthropic reports experimental evidence for four early examples and acknowledges some will prove false or already be known.",
+   "ev": "company claim",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "AI scientists",
+    "research funding"
+   ],
+   "src": [
+    {
+     "n": "Latent Space",
+     "u": "https://latent.space/p/ainews-claude-conjectures/"
+    },
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779"
+    },
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+    },
+    {
+     "n": "Nature",
+     "u": "https://www.nature.com/articles/d41586-026-04156-y"
+    },
+    {
+     "n": "Fierce Biotech",
+     "u": "https://www.fiercebiotech.com/research/anthropic-lilly-doubling-down-ai-powered-scientific-discovery"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b037f5c98372",
+   "d": "2026-12-16",
+   "type": "policy",
+   "tier": "main",
+   "stage": "labs",
+   "mat": "",
+   "head": "Energy Department's $293 million Genesis Mission funding call drew thousands of proposals",
+   "facts": "FedScoop reports that the DOE-led effort aims to double the productivity of US research spending using AI. Scientists described a surge of partnership requests and tight turnarounds.",
+   "ev": "reported",
+   "cos": [
+    "US Department of Energy"
+   ],
+   "topics": [
+    "research funding",
+    "scientific foundation models"
+   ],
+   "src": [
+    {
+     "n": "FedScoop",
+     "u": "https://fedscoop.com/energy-department-rfa-funding-round-genesis-mission-project-lead/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "57620f2ab134",
+   "d": "2026-12-16",
+   "type": "article",
+   "tier": "also",
+   "stage": "maths",
+   "mat": "research",
+   "head": "math.mit.edu page covers further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "facts": "A math.mit.edu page covers further theorems beyond the 41 that were dropped in work by Alpöge, Anon and Claude.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "theorem proving"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50924467"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 179
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "97bb600185bc",
+   "d": "2026-12-15",
+   "type": "article",
+   "tier": "main",
+   "stage": "method",
+   "mat": "production",
+   "head": "AI audit flags 500 papers for allegedly fake data, including Nobel laureate's",
+   "facts": "Startup Blacklight Science used Claude and other AI tools to find data apparently made with random number generators. One flagged scientist disputes his listing, saying the data was illustrative simulation irrelevant to the conclusions.",
+   "ev": "reported",
+   "cos": [
+    "Blacklight Science",
+    "The Metascience Observatory"
+   ],
+   "topics": [
+    "research integrity",
+    "peer review"
+   ],
+   "src": [
+    {
+     "n": "STAT",
+     "u": "https://www.statnews.com/2026/12/17/ai-sleuths-academic-fraud-scientists-push-back-blacklight-metascience-observatory/?utm_campaign=rss"
+    },
+    {
+     "n": "STAT",
+     "u": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss"
+    },
+    {
+     "n": "STAT",
+     "u": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss"
+    },
+    {
+     "n": "Nature",
+     "u": "https://www.nature.com/articles/d41586-026-04116-6"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6a0a2ad4b0c6",
+   "d": "2026-12-15",
+   "type": "article",
+   "tier": "main",
+   "stage": "method",
+   "mat": "production",
+   "head": "Google study: scientists using AI report saving an average 8 hours weekly",
+   "facts": "Google, Google DeepMind and MIT FutureTech analysed over 1 million Gemini science interactions and surveyed more than 1,600 scientists. Two-thirds say they can now pursue questions previously considered impractical or impossible.",
+   "ev": "company claim",
+   "cos": [
+    "Google",
+    "Google DeepMind",
+    "MIT FutureTech"
+   ],
+   "topics": [
+    "AI scientists",
+    "scientific software"
+   ],
+   "src": [
+    {
+     "n": "Google",
+     "u": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d973c49a712e",
+   "d": "2026-12-15",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "research",
+   "head": "FEAL: The First Exam for Agentic Laboratories",
+   "facts": "FEAL is a benchmark testing whether AI agents in laboratories select informative measurements, detect compromised data, and stop safely. Across 12 models and 90 experiment families, GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "autonomous labs",
+    "maths benchmarks",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.25628"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 54
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5b8da5e26595",
+   "d": "2026-12-15",
+   "type": "article",
+   "tier": "also",
+   "stage": "maths",
+   "mat": "research",
+   "head": "math.mit.edu page covers verification of Alpöge–Anonymous–Claude Lean proofs",
+   "facts": "A math.mit.edu page covers verification of the Lean proofs attributed to Alpöge, Anonymous and Claude.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "theorem proving"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50899093"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 156
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "dbc25fab1319",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "Do AI Reviewers Ask for More? Experiment Requests and Reviewer Follow-Up in Peer Review",
+   "facts": "A study pairing AI-generated and human-written ICLR reviews finds AI reviews request 1.12 more new experiments per review. In 2025, ratings rose less often after requested experiments were run, 27% versus 38%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "peer review",
+    "research integrity"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.23720"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6566e46a40f3",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "research",
+   "head": "An AI scientist for verifiable wireless communications research",
+   "facts": "WiScientist is a wireless AI scientist that identifies open problems, runs studies and writes manuscripts with code and verification records. Across six 6G topics it completed 40 studies, with 34 recommended for acceptance by the Stanford Agentic Reviewer.",
+   "ev": "preprint",
+   "cos": [
+    "Stanford"
+   ],
+   "topics": [
+    "AI scientists",
+    "scientific software"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.23943"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "daa32bc4bd85",
+   "d": "2026-12-15",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "chemistry",
+   "mat": "research",
+   "head": "NCC and partners build open-source benchmark for AI in composite materials",
+   "facts": "NCC, RootCause and Authentise are developing an open-source benchmark called MATRICS to evaluate frontier AI models in composite materials research. It will draw on 14 years of NCC engineering data and assess five areas including causal extraction.",
+   "ev": "",
+   "cos": [
+    "NCC",
+    "RootCause",
+    "Authentise"
+   ],
+   "topics": [
+    "materials",
+    "maths benchmarks"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/15/ncc-to-benchmark-frontier-ai-for-advanced-engineering/108741/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4e2890159efb",
+   "d": "2026-12-12",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "ChemVerse: Benchmarking Scientific Discovery within Random Worlds",
+   "facts": "ChemVerse is a benchmark where agents must find compounds meeting medicinal-value, toxicity and yield constraints in procedurally generated chemical worlds. Across nine models, runs differ in worlds solved, consistency and feasibility judgement.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "chemistry",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.19752"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2b6b23698a1a",
+   "d": "2026-12-12",
+   "type": "paper",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "ARD-Review: Generating Accurate, Reasonable, and Diverse AI Peer Reviews",
+   "facts": "ARD-Review is a split-role pipeline for AI peer review that uses a harsh critic, an adversarial merger, and retrieval-based score calibration against human-reviewed papers. The authors say it outperforms the human one-vs-one baseline on correlation and MAE with DeepSeek, and wins 85.53% of pairwise validity comparisons.",
+   "ev": "preprint",
+   "cos": [
+    "DeepSeek",
+    "Anthropic"
+   ],
+   "topics": [
+    "peer review",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.19869"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "423cb162621c",
+   "d": "2026-12-11",
+   "type": "article",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "Towards Fully Automated Peer Review? Evidence from ICLR 2026 on How LLM Use Is Reshaping the Knowledge Politics of Peer Review Processes",
+   "facts": "A mixed-methods study of ICLR 2026 combines interviews with an analysis of the full OpenReview peer review process. It finds widespread LLM use in reviewing and reports that LLM-generated reviews gave significantly higher reviewer scores.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "peer review",
+    "research integrity"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.18410"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c360f711fb4b",
+   "d": "2026-12-11",
+   "type": "article",
+   "tier": "also",
+   "stage": "maths",
+   "mat": "production",
+   "head": "Anthropic and OpenAI announce major AI-found math results in early December",
+   "facts": "Quanta reports that Anthropic found a counterexample settling the invariant subspace problem on December 2, and OpenAI disproved the smooth Poincaré conjecture in four dimensions on December 4. It also reports 4.5 million lines of Lean code proving resolution of singularities.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [
+    "open maths problems",
+    "theorem proving"
+   ],
+   "src": [
+    {
+     "n": "Quanta",
+     "u": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "420e5a39f27d",
+   "d": "2026-12-10",
+   "type": "article",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
+   "facts": "An analysis of 652,900 reviewer-question and author-response pairs from Nature Communications (2017-2025) estimates AI use. AI-generated or modified text in reviewer comments reached 14.24% in 2025, while author responses stayed below 2%.",
+   "ev": "preprint",
+   "cos": [
+    "Nature Communications"
+   ],
+   "topics": [
+    "peer review",
+    "AI-written papers"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.16885"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5567c9662b28",
+   "d": "2026-12-09",
+   "type": "article",
+   "tier": "main",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Two maths teams using OpenAI and Anthropic models construct the Yang-Mills field",
+   "facts": "Quanta reports that two groups of mathematicians announced rigorous constructions in November using internal AI models. Neither solves the full Millennium Prize Problem.",
+   "ev": "reported",
+   "cos": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "topics": [
+    "open maths problems",
+    "physics",
+    "theorem proving"
+   ],
+   "src": [
+    {
+     "n": "Quanta",
+     "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2f8b965f28c8",
+   "d": "2026-12-09",
+   "type": "paper",
+   "tier": "also",
+   "stage": "chemistry",
+   "mat": "research",
+   "head": "MIT deep-learning model identifies unknown molecules with up to 92% top-10 accuracy",
+   "facts": "MIT and collaborators developed a deep-learning model that simulates tandem mass spectrometry fragmentation to identify unknown molecules. The model ranks candidates and identified unknown molecules in its top 10 predictions with up to 92 percent accuracy.",
+   "ev": "",
+   "cos": [
+    "MIT"
+   ],
+   "topics": [
+    "chemistry"
+   ],
+   "src": [
+    {
+     "n": "MIT News",
+     "u": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "41e6a2e7ca21",
+   "d": "2026-12-09",
+   "type": "article",
+   "tier": "also",
+   "stage": "earth",
+   "mat": "research",
+   "head": "MIT study detects NOx emissions from SpaceX Colossus 2 data center via satellites",
+   "facts": "MIT aerospace engineers used satellite data from August 2025 to August 2026 to estimate nitrogen oxide emissions around SpaceX's Colossus 2 data center in Memphis. The study, published in PNAS, reports the first satellite quantification of a data center's emissions.",
+   "ev": "",
+   "cos": [
+    "MIT",
+    "SpaceX"
+   ],
+   "topics": [
+    "earth observation",
+    "climate"
+   ],
+   "src": [
+    {
+     "n": "MIT News",
+     "u": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d11cdde3b141",
+   "d": "2026-12-08",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "earth",
+   "mat": "production",
+   "head": "Google and WMO pilot global AI flood forecasts with four national agencies",
+   "facts": "Google evaluated its machine learning flood forecasts alongside national systems in Czechia, Nigeria, Uruguay and Viet Nam. It says its Flood Hub river forecasts cover 150 countries and 2 billion people.",
+   "ev": "company claim",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "weather forecasting",
+    "climate"
+   ],
+   "src": [
+    {
+     "n": "Google Research",
+     "u": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "297ea57e287a",
+   "d": "2026-12-08",
+   "type": "article",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "research",
+   "head": "DOE announces up to $20 million for Genesis Mission platform partnerships",
+   "facts": "An FedScoop opinion piece argues the Department of Energy should build a shared learning system so laboratories can transfer lessons from their AI agents. It cites DOE's October Genesis Agent Skills release and up to $20 million for Genesis Mission partnerships.",
+   "ev": "",
+   "cos": [
+    "DOE"
+   ],
+   "topics": [
+    "research funding",
+    "scientific software"
+   ],
+   "src": [
+    {
+     "n": "FedScoop",
+     "u": "https://fedscoop.com/does-ai-agents-need-a-shared-scientific-learning-system/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8e6b24ea578d",
+   "d": "2026-12-07",
+   "type": "paper",
+   "tier": "main",
+   "stage": "method",
+   "mat": "production",
+   "head": "Anthropic trial: Claude Code users started 14% more research projects, submitted no more",
+   "facts": "Anthropic randomly gave 400 social science researchers Claude Code and surveyed them over six months. It says their automated-grader quality scores matched controls, and participants named data availability and writing as key barriers.",
+   "ev": "company claim",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "AI-written papers"
+   ],
+   "src": [
+    {
+     "n": "Anthropic",
+     "u": "https://www.anthropic.com/research/social-science-rct"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5fb01a66c6ad",
+   "d": "2026-12-06",
+   "type": "paper",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "research",
+   "head": "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery",
+   "facts": "AISLE is a distributed network of automated laboratories that runs agent-proposed experiments on real instruments. Across nine models and 4,303 real experiments, optimisation success fell from 87% in simulation to 7% on physical hardware.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "autonomous labs",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.09490"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a591bcd748a1",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "research",
+   "head": "The Autonomous Research Compiler for Physics-Verified Device Design",
+   "facts": "The Autonomous Research Compiler compiles 1,388,735 papers into 5,550,692 typed device graphs and runs a physics-verified research loop. Across 25 co-design problems, it scores 94.71 against 74.38 and 70.30 for two commercial frontier models.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "materials",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08604"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2bac930cb124",
+   "d": "2026-12-04",
+   "type": "paper",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "Capable but Unreliable: Automated Scientific Peer Review with Consumer-Size LLMs",
+   "facts": "Researchers present the Review Rewrite Loop, a pipeline in which consumer-size LLMs iteratively rewrite and review human-written articles without human input. They report unreliable quality gains and recurring failure modes such as premature termination and endless repetition.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "peer review",
+    "AI-written papers"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.07120"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "269b4bd0fe6d",
+   "d": "2026-12-03",
+   "type": "paper",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages",
+   "facts": "Study of 1,404 submissions to six machine learning conferences finds eight LLM reviewers score papers about as well as 2.4-3.0 human reviewers. The LLMs miss 33-47% of human-raised weaknesses and share correlated errors; six tested remedies did not fix this.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "peer review",
+    "research integrity"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.05742"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "865891dc8a04",
+   "d": "2026-12-02",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?",
+   "facts": "A benchmark of 47 AI paper-reproduction tasks for coding agents. Across 423 long-horizon runs, 23.9% met the execution success criteria, and safety violations were confirmed in 16.9% of assessable runs.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI scientists",
+    "scientific software"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.03381"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4dd0f8e95bc7",
+   "d": "2026-11-30",
+   "type": "paper",
+   "tier": "main",
+   "stage": "chemistry",
+   "mat": "research",
+   "head": "Molecule.one and Google DeepMind's AI and autonomous lab explore new chemistry",
+   "facts": "In one month, the system helped identify a promising research area, outlined experiments, ran them on automated equipment and analyzed results. TechCrunch reports it would not have succeeded without humans.",
+   "ev": "reported",
+   "cos": [
+    "Molecule.one",
+    "Google DeepMind"
+   ],
+   "topics": [
+    "autonomous labs",
+    "chemistry",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7cf150f6692f",
+   "d": "2026-11-30",
+   "type": "company",
+   "tier": "also",
+   "stage": "earth",
+   "mat": "product",
+   "head": "Caelus Space raises $3 million to predict building and bridge instability from satellite images",
+   "facts": "Caelus Space, an Israeli startup co-founded by two former military imagery analysts, uses AI on satellite images to flag early instability in buildings, bridges and roads. It has raised $3 million in pre-seed funding from Verdict Capital and says it measures movement to two millimetres.",
+   "ev": "",
+   "cos": [
+    "Caelus Space",
+    "Verdict Capital"
+   ],
+   "topics": [
+    "earth observation",
+    "research funding"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "bc7b2dd121ab",
+   "d": "2026-11-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "earth",
+   "mat": "research",
+   "head": "VistaCast: Global Subseasonal-to-Seasonal Weather Forecasting with One-Step Generative Ensembles",
+   "facts": "VistaCast is a global model coupling a Spherical Fourier Neural Operator with a one-step flow-matching generator to produce 44-day ensemble weather forecasts. The authors say it matches or exceeds numerical and data-driven baselines on ERA5 at a fraction of the cost.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "weather forecasting",
+    "scientific foundation models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.41660"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d126f6003b7b",
+   "d": "2026-11-30",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+   "facts": "Proposes a formal measure of the AI-difficulty of mathematical conjectures and studies how it is distributed across pure and applied mathematics. It also distinguishes problems needing a stronger model from those needing more compute.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "open maths problems",
+    "maths benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.00126"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a9d270f19bee",
+   "d": "2026-11-30",
+   "type": "launch",
+   "tier": "also",
+   "stage": "earth",
+   "mat": "product",
+   "head": "Google Research open-sources GenFocal to downscale climate projections to local extremes",
+   "facts": "Google Research says its GenFocal model, published in Nature Machine Intelligence, maps coarse climate projections onto fine-scale weather data for regional risk assessment, and has been open-sourced on GitHub.",
+   "ev": "",
+   "cos": [
+    "Google Research",
+    "Google"
+   ],
+   "topics": [
+    "climate",
+    "weather forecasting"
+   ],
+   "src": [
+    {
+     "n": "Google Research",
+     "u": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9743cd4e5e89",
+   "d": "2026-11-29",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "physics",
+   "mat": "production",
+   "head": "Anthropic describes using Claude to find a dwarf planet candidate",
+   "facts": "The search used public telescope data to look for bodies orbiting the Sun. The object is a candidate; Anthropic notes that only five dwarf planets are officially recognized.",
+   "ev": "company claim",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "astronomy",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "Anthropic",
+     "u": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50693649"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 537
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b753846e0163",
+   "d": "2026-11-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "research",
+   "head": "Human-Steered Recursive Improvement in a Month-Long Virtual Cell Research Campaign",
+   "facts": "Describes Praxist-RA, a research assistant that ran a month-long autoresearch campaign on the Virtual Cell Challenge 2026. The resulting VenusCell model raised the official validation score from 0.1041 to 0.2342.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI scientists",
+    "scientific software"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.37759"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4ed2d3bc7b1b",
+   "d": "2026-11-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research",
+   "facts": "Presents VeriLoop, a governance harness for autonomous research agents combining deterministic gates with cross-model auditing. Mechanical gates block 71.4% of defective workspaces before paid review, and auditing reaches 100.0% recall on remaining logic defects.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "research integrity",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.38363"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c69421c8ccd0",
+   "d": "2026-11-26",
+   "type": "paper",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "research",
+   "head": "An AI scientist for autonomous quantum microscopy of magnetic minerals",
+   "facts": "Researchers report an AI agent that operates a quantum diamond microscope, calibrating it and planning measurements on rare-earth mine tailings. It found nearly ten-fold variation in remanent magnetic moment among grains with similar electron image contrast.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "autonomous labs",
+    "materials"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.36672"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6c759040fd7a",
+   "d": "2026-11-25",
+   "type": "paper",
+   "tier": "main",
+   "stage": "maths",
+   "mat": "research",
+   "head": "OpenAI claims matrix multiplication exponent is exactly 2.25, settling 1969 question",
+   "facts": "A 111-page preprint gives a lower bound matching the 2.25 upper bound OpenAI reported in October. LMU Munich researchers separately reached the same upper bound; the lower-bound claim is new.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "open maths problems",
+    "theorem proving"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/openai-matrix-multiplication-exponent/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "df4f1cc1c035",
+   "d": "2026-11-25",
+   "type": "paper",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "PeerReveal: Learning to Generalize in AI Peer Review Detection",
+   "facts": "Introduces PeerReveal, a detector for AI-written peer reviews, tested on a 5,430-review benchmark. Pooled Macro-F1 rises from 70.52% to 82.40% with adversarial training.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "peer review",
+    "research integrity"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.33555"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "dec8b8f6b9ba",
+   "d": "2026-11-25",
+   "type": "paper",
+   "tier": "also",
+   "stage": "physics",
+   "mat": "research",
+   "head": "AI Buckingham: Agentic Discovery of Dimensionless Scaling Laws Across Physical Regimes",
+   "facts": "AI Buckingham is an LLM-driven agentic framework that discovers dimensionless scaling laws from problem descriptions and data. Across ten physical systems it recovers known similarity representations and improves rough-surface drag estimates.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "physics",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.33961"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b47f1938aec6",
+   "d": "2026-11-25",
+   "type": "article",
+   "tier": "also",
+   "stage": "physics",
+   "mat": "research",
+   "head": "Suvrat Raju builds theoretical physics benchmark after AI model fails his unpublished problem",
+   "facts": "Ars Technica reports that physicist Suvrat Raju tested a frontier AI model on an unpublished physics problem it did not answer correctly, and is building a theoretical physics benchmark with a colleague.",
+   "ev": "",
+   "cos": [
+    "Ars Technica"
+   ],
+   "topics": [
+    "physics",
+    "maths benchmarks"
+   ],
+   "src": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "18bf23693a71",
+   "d": "2026-11-24",
+   "type": "article",
+   "tier": "main",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Anthropic mathematician uses Claude to help crack the Riemann hypothesis",
+   "facts": "Levent Alpöge used Claude on the proof of the long-unsolved problem about prime numbers. Fields Medal winner Timothy Gowers called it an amazing moment; Ars Technica reports mathematicians are still digesting the proof.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "open maths problems",
+    "theorem proving"
+   ],
+   "src": [
+    {
+     "n": "MIT Technology Review",
+     "u": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+    },
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/ai/2026/11/whats-going-on-with-the-riemann-hypothesis/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4812d6e15334",
+   "d": "2026-11-24",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "physics",
+   "mat": "production",
+   "head": "Amateur astronomers use OpenAI's Codex and Astra to search for distant planets",
+   "facts": "OpenAI describes two amateur astronomers who used Codex and Astra to search public telescope data for planet signals, and gave professional astronomers candidate places to examine more closely.",
+   "ev": "",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "astronomy",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/index/searching-for-distant-planets-with-astra"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "bdfe516ecee3",
+   "d": "2026-11-24",
+   "type": "launch",
+   "tier": "also",
+   "stage": "chemistry",
+   "mat": "product",
+   "head": "Google DeepMind releases Mass Spec Skills for molecule identification in Antigravity",
+   "facts": "Google DeepMind announces Mass Spec Skills, a tool for scientists using Google Antigravity to interpret tandem mass spectra and identify molecules.",
+   "ev": "",
+   "cos": [
+    "Google DeepMind",
+    "Google"
+   ],
+   "topics": [
+    "chemistry",
+    "scientific software"
+   ],
+   "src": [
+    {
+     "n": "Google DeepMind",
+     "u": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "875060338ff1",
+   "d": "2026-11-23",
+   "type": "paper",
+   "tier": "main",
+   "stage": "physics",
+   "mat": "research",
+   "head": "Google DeepMind open-sources Lean framework for checking AI-discovered quantum algorithms",
+   "facts": "The Lean 4 repository holds definitions, specifications and verified solutions from Gemini 4 agents, including one cutting estimated computational cost 290 times. The system coordinating the agents remains internal.",
+   "ev": "preprint",
+   "cos": [
+    "Google DeepMind"
+   ],
+   "topics": [
+    "quantum computing",
+    "theorem proving",
+    "scientific software"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/deepmind-lean-quantum-verification/"
+    },
+    {
+     "n": "Google DeepMind",
+     "u": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Nature",
+   "code": "NATR"
+  },
+  {
+   "name": "Science",
+   "code": "SCIE"
+  },
+  {
+   "name": "Quanta",
+   "code": "QNTA"
+  },
+  {
+   "name": "Phys.org",
+   "code": "PHYS"
+  },
+  {
+   "name": "Nature Computational Science",
+   "code": "NTCS"
+  },
+  {
+   "name": "Nature Communications",
+   "code": "NCOM"
+  },
+  {
+   "name": "Retraction Watch",
+   "code": "RTRW"
+  },
+  {
+   "name": "arXiv",
+   "code": "ARXV"
+  }
+ ]
+}

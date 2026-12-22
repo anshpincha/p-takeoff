@@ -24,10 +24,10 @@ function lineChart(s, { w = 420, h = 210 } = {}) {
   const yrs = pts.map((p, i) => i).filter(i => i === 0 || pts[i][0].slice(0, 4) !== pts[i - 1][0].slice(0, 4)), step = Math.ceil(yrs.length / 6);
   yrs.filter((_, i) => i % step === 0).forEach(i => svg.append(Object.assign(el("text", { x: x(i), y: h - 4, "text-anchor": i ? "middle" : "start" }), { textContent: pts[i][0].slice(0, 4) })));
   const st = { fill: "none", stroke: "var(--ink)", "stroke-width": 2, "stroke-linejoin": "round", "stroke-linecap": "round" };
-  svg.append(el("defs", {}, el("pattern", { id, width: 4, height: 4, patternUnits: "userSpaceOnUse" }, el("circle", { cx: 1, cy: 1, r: .6, fill: "var(--vio)" }))),
+  svg.append(el("defs", {}, el("pattern", { id, width: 4, height: 4, patternUnits: "userSpaceOnUse" }, el("circle", { cx: 1, cy: 1, r: .6, fill: "var(--acc)" }))),
     el("path", { d: `M${P.map(p => p.join()).join("L")}L${e[0]},${y(0)}L${P[0][0]},${y(0)}Z`, fill: `url(#${id})`, opacity: .55 }), el("path", { d: "M" + (s.partial ? P.slice(0, -1) : P).map(p => p.join()).join("L"), ...st }));
   if (s.partial) svg.append(el("path", { d: `M${P.at(-2).join()}L${e.join()}`, ...st, "stroke-dasharray": "2 4" }));
-  svg.append(el("circle", { cx: e[0], cy: e[1], r: 10, fill: "var(--glow)", style: "filter:blur(3px)" }), el("circle", { cx: e[0], cy: e[1], r: 4, fill: s.partial ? "var(--bg)" : "var(--vio)", stroke: s.partial ? "var(--vio)" : "var(--bg)", "stroke-width": 2 }));
+  svg.append(el("circle", { cx: e[0], cy: e[1], r: 10, fill: "var(--glow)", style: "filter:blur(3px)" }), el("circle", { cx: e[0], cy: e[1], r: 4, fill: s.partial ? "var(--bg)" : "var(--acc)", stroke: s.partial ? "var(--acc)" : "var(--bg)", "stroke-width": 2 }));
   const hair = el("line", { y1: T, y2: h - B, stroke: "var(--mute)", visibility: "hidden" }); svg.append(hair);
   let at = pts.length - 1;
   const show = i => {

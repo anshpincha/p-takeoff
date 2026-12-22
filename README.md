@@ -1,7 +1,7 @@
-# Engineering Index
+# p(takeoff)
 
-Tracks how AI is advancing in physical engineering and manufacturing, from CAD, simulation and chip design to materials, robotics and the factory floor.
+Tracks how AI is advancing in software, research, engineering, robotics, law, finance, science and biology, how it is made safe and governed, and what is happening in cybersecurity.
 
-**[Open the site](https://anshpincha.github.io/engineering-index/)**
+**[Open the site](https://anshpincha.github.io/p-takeoff/)**
 
-It collects new benchmarks, launches, funding rounds, companies, papers and real-world deployments from a fixed list of sources.
+It collects news, papers, launches, funding rounds, incidents and laws from a fixed list of sources. Every entry links to where it came from.

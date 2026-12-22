@@ -1,0 +1,2349 @@
+{
+ "refreshes": [
+  {
+   "at": "2026-12-22T15:43:15Z",
+   "since": "2026-11-22T00:00:00Z",
+   "added": 90,
+   "merged": 0,
+   "headlines": 421,
+   "secs": 423,
+   "cut": 0,
+   "failed": []
+  }
+ ],
+ "items": [
+  {
+   "id": "8441a0efcdef",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "PYMNTS survey: 63% of millennial Black Friday 2025 shoppers used generative AI",
+   "facts": "PYMNTS Intelligence's August 2026 Millennial Playbook reports 63% of millennial Black Friday 2025 shoppers used generative AI, and half are very or extremely interested in AI agents handling purchases.",
+   "ev": "",
+   "cos": [
+    "PYMNTS Intelligence"
+   ],
+   "topics": [
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/consumer-insights/2026/millennials-bypass-traditional-search-as-ai-reshapes-checkout/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "29315e0a637b",
+   "d": "2026-12-22",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "production",
+   "head": "Community Bank NA integrates Taktile agentic decision platform for business lending",
+   "facts": "Community Bank NA has integrated Taktile's agentic decision platform to streamline business lending. The vendor says its AI agents will reduce repetitive steps and support more timely application reviews.",
+   "ev": "",
+   "cos": [
+    "Community Bank NA",
+    "Taktile"
+   ],
+   "topics": [
+    "credit and lending",
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "FinTech Futures",
+     "u": "https://www.fintechfutures.com/ai-in-fintech/community-bank-na-partners-taktile"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6e0edc7d6817",
+   "d": "2026-12-22",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "accounting",
+   "mat": "production",
+   "head": "Phyvant says its agents automate a three-week M&A workflow at a large private company",
+   "facts": "Phyvant, a speedrun startup, says its autonomous agents own business outcomes and are already automating a three-week M&A workflow at America's largest private company.",
+   "ev": "",
+   "cos": [
+    "Phyvant"
+   ],
+   "topics": [
+    "agentic payments",
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "a16z speedrun",
+     "u": "https://speedrun.a16z.com/companies/phyvant"
+    }
+   ],
+   "scores": [],
+   "acc": "speedrun",
+   "undated": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e9ecbd99268a",
+   "d": "2026-12-21",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "production",
+   "head": "CIBC says its AI personalization engine has driven 130,000 account openings",
+   "facts": "CRTeX, which chooses which product to show each client, has enabled more than 21 million interactions and doubled sales conversion rates, CIBC says. More than 37,000 employees use its internal AI platform monthly.",
+   "ev": "company claim",
+   "cos": [
+    "CIBC"
+   ],
+   "topics": [
+    "bank deployments",
+    "customer service"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/cibcs-ai-engine-drives-130000-new-accounts/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "325c7e101d8b",
+   "d": "2026-12-21",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "production",
+   "head": "Amazon partners with Instinct AI assistant to surface marketplace products",
+   "facts": "Amazon and personal AI assistant Instinct say Instinct users can get shopping recommendations from Alexa for Shopping and complete purchases on Amazon. The partnership uses Amazon's Shopping Model Context Protocol.",
+   "ev": "",
+   "cos": [
+    "Amazon",
+    "Instinct"
+   ],
+   "topics": [
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/retail/2026/amazon-targets-shopping-decisions-while-walmart-eyes-the-household-budget/"
+    },
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-opens-product-discovery-instinct-after-blocking-meta/"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "78ec2cd8552b",
+   "d": "2026-12-21",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "production",
+   "head": "Hebbia says GPT-6.3 Astra cut financial analysis steps from nine to five",
+   "facts": "An OpenAI case study reports that Hebbia, which builds AI agents for M&A, says GPT-6.3 Astra reached verifiable answers in about five steps versus nine for earlier models in its tests.",
+   "ev": "",
+   "cos": [
+    "Hebbia",
+    "OpenAI"
+   ],
+   "topics": [
+    "investment research",
+    "credit and lending"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0a9d738e9a72",
+   "d": "2026-12-21",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "production",
+   "head": "Grubhub now takes orders inside Meta's AI agent Muse",
+   "facts": "Grubhub, now available in Meta's Muse, lets diners find restaurants and place orders within an AI conversation using a linked Grubhub account, the company says.",
+   "ev": "",
+   "cos": [
+    "Grubhub",
+    "Meta"
+   ],
+   "topics": [
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/grubhub-lets-diners-order-by-asking-metas-muse/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f05c7e2240ad",
+   "d": "2026-12-18",
+   "type": "article",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "production",
+   "head": "BofA CEO says bank spends about $1 in every three defending against AI",
+   "facts": "Brian Moynihan says Bank of America counts about 150 AI uses and sees real value, but defence costs are high. He said in September the bank plans to double its AI budget next year.",
+   "ev": "reported",
+   "cos": [
+    "Bank of America"
+   ],
+   "topics": [
+    "bank deployments",
+    "AI spending and bubble risk"
+   ],
+   "src": [
+    {
+     "n": "Banking Dive",
+     "u": "https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d6a570c1e724",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice",
+   "facts": "Authors audit LLM portfolio advice on 16 synthetic household tasks, finding gpt-5.6-luna has a mean certainty-equivalent gap of 88 basis points. They propose enforcing hard portfolio constraints outside the model before sign-off.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "asset management"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.29821"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c61a06158059",
+   "d": "2026-12-18",
+   "type": "article",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "production",
+   "head": "PYMNTS Intelligence: 49% of AI-curious consumers would let agents make big purchases",
+   "facts": "PYMNTS Intelligence found nearly half of consumers interested in agentic AI would let agents make purchases, including larger ones involving more extensive product research.",
+   "ev": "",
+   "cos": [
+    "PYMNTS Intelligence"
+   ],
+   "topics": [
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/49-percent-of-ai-curious-consumers-would-let-agents-make-big-purchases/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "cbf0f1099135",
+   "d": "2026-12-18",
+   "type": "launch",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "Stripe tests letting AI shopping agents collect retailer referral fees up to 50%",
+   "facts": "Stripe is testing shared payment tokens that let AI developers set retailer referral fees of up to 50% of purchase price, according to The Information.",
+   "ev": "",
+   "cos": [
+    "Stripe",
+    "Meta",
+    "Daydream",
+    "Instinct"
+   ],
+   "topics": [
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "aa817d188458",
+   "d": "2026-12-18",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "accounting",
+   "mat": "production",
+   "head": "Warner Bros. Discovery's seven AI agents process invoice errors, 95% approved",
+   "facts": "According to an AWS case study, Warner Bros. Discovery deployed seven AI agents to investigate invoice exceptions. Since July 31 it has processed 563 invoices, with employees approving 95% of recommendations.",
+   "ev": "",
+   "cos": [
+    "Warner Bros. Discovery",
+    "AWS"
+   ],
+   "topics": [
+    "accounting"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/warner-bros-discovery-hands-invoice-errors-seven-ai-agents/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2a6960f26b72",
+   "d": "2026-12-17",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "production",
+   "head": "Cognizant to move Rabobank's Dutch mortgages to AI platform in 10-year deal",
+   "facts": "The platform is powered by Ohpen, a banking technology vendor Cognizant recently acquired. Rabobank is also taking a minority stake in the Mortgage Utility offering.",
+   "ev": "reported",
+   "cos": [
+    "Cognizant",
+    "Rabobank",
+    "Ohpen"
+   ],
+   "topics": [
+    "bank deployments",
+    "credit and lending"
+   ],
+   "src": [
+    {
+     "n": "FinTech Futures",
+     "u": "https://www.fintechfutures.com/personal-lending-mortgages/cognizant-rabobank-mortgage-technology-partnership-ohpen-acquisition"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5fde6479f8e5",
+   "d": "2026-12-17",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "production",
+   "head": "JPMorgan rolls out over 25 AI agents to nearly 11,000 wealth advisors",
+   "facts": "The agents assist with loan underwriting, portfolio analysis, trust administration and tax strategies, CNBC reports. A coordinator chooses which agents and models handle each task.",
+   "ev": "reported",
+   "cos": [
+    "JPMorganChase"
+   ],
+   "topics": [
+    "bank deployments",
+    "asset management"
+   ],
+   "src": [
+    {
+     "n": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "148c9bb4a0f7",
+   "d": "2026-12-17",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "production",
+   "head": "Nubank says WhatsApp AI collections outscore collection agencies by 14 NPS points",
+   "facts": "Nubank deploys AI agents on WhatsApp, voice and in-app to help customers renegotiate overdue debt. It says its broader collections strategy brought 25% more personal loan balances and 17% more credit card balances current within a year.",
+   "ev": "company claim",
+   "cos": [
+    "Nubank"
+   ],
+   "topics": [
+    "credit and lending",
+    "customer service",
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/nubanks-ai-outscores-debt-collectors-on-whatsapp/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "db4c6f97be29",
+   "d": "2026-12-17",
+   "type": "launch",
+   "tier": "also",
+   "stage": "insurance",
+   "mat": "product",
+   "head": "InfiniteWatch launches AI agent for ARAG Spain rent guarantee insurance",
+   "facts": "InfiniteWatch says its company AI agent for ARAG Alquiler lets landlords' personal AI agents find, compare and negotiate rent guarantee insurance in Spain. The agents settle unpaid-rent coverage of 6, 9, 12 or 18 months.",
+   "ev": "",
+   "cos": [
+    "InfiniteWatch",
+    "ARAG Spain"
+   ],
+   "topics": [
+    "insurance pricing"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/services/newswire/2026/12/17/896358.htm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ec36fe455f66",
+   "d": "2026-12-17",
+   "type": "article",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "production",
+   "head": "Airlines say AI pricing uses market data; Amadeus cites 3% revenue lift",
+   "facts": "Reuters, as reported by PYMNTS, says airlines use AI pricing without personal data and deny individualized pricing, amid regulatory scrutiny and class actions. Amadeus says its tool lifts average revenue by more than 3%.",
+   "ev": "",
+   "cos": [
+    "Amadeus"
+   ],
+   "topics": [
+    "financial regulation"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/transportation/travel-payments/2026/airlines-say-ai-pricing-reads-markets-not-passengers/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0a6227f9de38",
+   "d": "2026-12-17",
+   "type": "article",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "production",
+   "head": "PwC: AI drove about 35% of US megadeal volume in 2026",
+   "facts": "PwC's 2027 U.S. deals outlook says AI accounted for about 35% of U.S. megadeal volume in 2026, as buyers use M&A to secure assets that take years to build.",
+   "ev": "",
+   "cos": [
+    "PwC",
+    "Lazard"
+   ],
+   "topics": [
+    "AI spending and bubble risk"
+   ],
+   "src": [
+    {
+     "n": "CFO Dive",
+     "u": "https://www.cfodive.com/news/ai-drove-35-megadeal-volume-2026-mergersandacquisitions/886241/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "fa721d649cc8",
+   "d": "2026-12-16",
+   "type": "launch",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "Adobe launches tools for brands to engage personal AI shopping agents",
+   "facts": "Adobe announced new tools that help brands engage with personal AI agents acting on behalf of customers. The tools join Adobe CX Enterprise, according to a press release.",
+   "ev": "",
+   "cos": [
+    "Adobe"
+   ],
+   "topics": [
+    "agentic payments",
+    "customer service"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/adobe-equips-brands-to-win-personal-ai-agent-shoppers/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c3a09dfbe00b",
+   "d": "2026-12-16",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "Koliseum launches benchmark where AI models trade $10M in simulated market",
+   "facts": "Koliseum Fund Manager is described as an investment management benchmark where AI models trade $10M over three years in a simulated financial market.",
+   "ev": "",
+   "cos": [
+    "Koliseum"
+   ],
+   "topics": [
+    "asset management",
+    "trading"
+   ],
+   "src": [
+    {
+     "n": "YC Launches",
+     "u": "https://www.ycombinator.com/launches/a5H-koliseum-fund-manager-an-investment-management-benchmark-for-frontier-ai-models"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "32a2b3af145a",
+   "d": "2026-12-16",
+   "type": "company",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "AppZen and Mastercard partner on AI spend oversight for card issuers",
+   "facts": "AppZen and Mastercard will collaborate so Mastercard issuers and corporate customers can access AppZen's AI-powered spend oversight and compliance capabilities, according to AppZen's press release. The work extends Card Audit into Mastercard commercial payments.",
+   "ev": "",
+   "cos": [
+    "AppZen",
+    "Mastercard"
+   ],
+   "topics": [
+    "fraud detection",
+    "accounting"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/partnerships/2026/mastercard-and-appzen-team-on-spend-oversight-capabilities/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f0e8c6db9ccc",
+   "d": "2026-12-15",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "production",
+   "head": "Nubank lets outside AI assistants read accounts and prepare Pix payments",
+   "facts": "Nubank for Agents, launched Dec. 14, connects platforms such as ChatGPT to customer accounts; customers set limits and approve every payment in its app. PYMNTS reports JPMorgan Chase and Citi block outside agents from logging in to customer accounts.",
+   "ev": "reported",
+   "cos": [
+    "Nubank",
+    "JPMorgan Chase",
+    "Citi"
+   ],
+   "topics": [
+    "agentic payments",
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/banking/2026/nubank-lets-ai-agents-into-customer-accounts-as-us-banks-hold-back/"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50899739"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 133
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5a3cb2d8ca05",
+   "d": "2026-12-15",
+   "type": "article",
+   "tier": "also",
+   "stage": "insurance",
+   "mat": "production",
+   "head": "Coalition maps 1,677 AI incidents and 501 lawsuits to insurance lines",
+   "facts": "Cyber insurer Coalition compiled 1,677 AI incidents and 501 AI lawsuits into a 22-category loss taxonomy and mapped them to insurance lines. Intellectual property topped lawsuits at 38%, while fraud and social engineering made up 18% of incidents.",
+   "ev": "",
+   "cos": [
+    "Coalition"
+   ],
+   "topics": [
+    "AI risk insurance",
+    "insurance pricing"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/national/2026/12/15/895703.htm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "352ae94fef45",
+   "d": "2026-12-15",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "insurance",
+   "mat": "production",
+   "head": "Snapsheet says first AI claims customers exceed benchmarks, 3 million actions a year",
+   "facts": "Snapsheet says its first cohort of customers exceeded prevailing industry benchmarks for AI in claims within six months of production. It reports a run rate above 3 million agentic actions a year, with 85% running autonomously.",
+   "ev": "",
+   "cos": [
+    "Snapsheet"
+   ],
+   "topics": [
+    "insurance claims"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/services/newswire/2026/12/15/895423.htm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "506b73672d26",
+   "d": "2026-12-14",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
+   "facts": "Researchers introduce QuantModelBench, which tests whether AI agents build financial models that generalize to future periods. Across 5,325 trials and 213 cases, all five agent-model systems trail simple baselines in factor timing and stock selection.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "investment research",
+    "trading"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.22068"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b31f69bc2a74",
+   "d": "2026-12-12",
+   "type": "paper",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading",
+   "facts": "Researchers present FBPA, a multi-agent LLM trading framework that separates grounded facts, crowd belief and market pricing. It reports a +0.4591% 5-day net return with a 0.3454 Sharpe on US200 using DeepSeek.",
+   "ev": "preprint",
+   "cos": [
+    "DeepSeek",
+    "OpenAI"
+   ],
+   "topics": [
+    "trading",
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.19943"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4c3e28adfec5",
+   "d": "2026-12-11",
+   "type": "launch",
+   "tier": "main",
+   "stage": "payments",
+   "mat": "product",
+   "head": "ING plans Q1 launch of AI assistant that executes customer payments",
+   "facts": "The assistant will carry out transactions such as payments for customers, starting in the Netherlands, ING executive Pinar Abay told Bloomberg.",
+   "ev": "reported",
+   "cos": [
+    "ING"
+   ],
+   "topics": [
+    "bank deployments",
+    "agentic payments",
+    "customer service"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/ing-plans-q1-launch-for-ai-assistant-that-executes-customer-payments/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "80555bca3699",
+   "d": "2026-12-11",
+   "type": "paper",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "Writing Rules and Returns-Only Inputs for Better Evaluation of LLM Trading Agents in Financial Backtests across Three Markets",
+   "facts": "Researchers propose a backtesting method for LLM trading agents where the model writes fixed rules once and returns-only inputs hide asset identity. They report rules outperform daily decisions in 27 of 36 recent asset-framing pairs at 15 times fewer tokens.",
+   "ev": "preprint",
+   "cos": [
+    "DeepSeek"
+   ],
+   "topics": [
+    "trading",
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.17914"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1e3deef6c1c6",
+   "d": "2026-12-10",
+   "type": "funding",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "product",
+   "head": "Rogo raises $400 million Series E at $3.75 billion valuation",
+   "facts": "Rogo, an AI system for investment banking and financial services work, says it serves more than 500 financial institutions and annual recurring revenue has topped $100 million. Bessemer Venture Partners and General Catalyst co-led.",
+   "ev": "company claim",
+   "cos": [
+    "Rogo"
+   ],
+   "topics": [
+    "fintech funding",
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/investment-tracker/2026/rogo-raises-400-million-to-expand-ai-operating-system-for-investment-banks/"
+    }
+   ],
+   "scores": [],
+   "amt": 400,
+   "round": "Series E",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "956fd55b0e04",
+   "d": "2026-12-10",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "accounting",
+   "mat": "production",
+   "head": "Microsoft treasury AI lifts payment matching accuracy from 40% to 90%",
+   "facts": "Microsoft's Global Treasury team describes an AI system that predicts late payments and invoice disputes, used by more than 1,000 collectors. Payment matching accuracy rose from 40% to 90%, and unit cost per dollar collected fell 33%, according to Microsoft.",
+   "ev": "",
+   "cos": [
+    "Microsoft",
+    "PYMNTS"
+   ],
+   "topics": [
+    "credit and lending",
+    "bank deployments",
+    "accounting"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/b2b-payments/2026/microsofts-ai-cuts-collection-costs-by-a-third/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f6f4dc521bda",
+   "d": "2026-12-10",
+   "type": "article",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "Fitch warns AI debt boom could spread losses across financial markets",
+   "facts": "Fitch Ratings warns that growing debt financing for AI infrastructure, including off-balance-sheet guarantees and GPU-related financing, could spread losses across financial markets. It says systemic credit crisis risk remains limited for now.",
+   "ev": "",
+   "cos": [
+    "Fitch Ratings",
+    "Goldman Sachs",
+    "JPMorgan Chase",
+    "Apollo Global Management",
+    "Blackstone",
+    "Brookfield",
+    "Blue Owl"
+   ],
+   "topics": [
+    "AI spending and bubble risk",
+    "financial regulation"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/international/2026/12/10/895319.htm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6c5baf1fd898",
+   "d": "2026-12-10",
+   "type": "article",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "production",
+   "head": "U.S. Bank CEO says customers let AI agents shop but not move deposits",
+   "facts": "U.S. Bancorp's chairman and CEO Gunjan Kedia said at the Goldman Sachs 2026 Financial Services Conference that customers experiment with AI agents making purchases but not moving deposits. The bank can track agentic traffic.",
+   "ev": "",
+   "cos": [
+    "U.S. Bank",
+    "U.S. Bancorp",
+    "Goldman Sachs"
+   ],
+   "topics": [
+    "agentic payments",
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/banking/2026/u-s-bank-finds-ai-agents-shopping-but-not-moving-deposits/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0ab699f9ada6",
+   "d": "2026-12-09",
+   "type": "article",
+   "tier": "main",
+   "stage": "insurance",
+   "mat": "research",
+   "head": "Global insurance supervisors plan special report on AI risks to insurers",
+   "facts": "The International Association of Insurance Supervisors says frontier AI may increase cyber vulnerabilities and create unintended AI claims under existing policy wording. Its planned report will cover changing business models, AI liabilities and cyber threats.",
+   "ev": "reported",
+   "cos": [
+    "International Association of Insurance Supervisors"
+   ],
+   "topics": [
+    "financial regulation",
+    "AI risk insurance"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/international/2026/12/10/895169.htm"
+    },
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/cybersecurity/2026/global-insurance-regulators-flag-rising-ai-cyber-and-liability-risks/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "43f1f2677ffc",
+   "d": "2026-12-09",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "research",
+   "head": "FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL",
+   "facts": "Researchers introduce FINCH 2.0, a financial text-to-SQL benchmark of 13,024 conversations where models must answer, ask for clarification or refuse. On a test split, three open-weight models ask on only 34.9-57.7% of turns needing clarification.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.14463"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0a4e02372e64",
+   "d": "2026-12-09",
+   "type": "article",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "research",
+   "head": "White & Case: US bank regulators excluded generative AI from revised model-risk guidance",
+   "facts": "A White & Case analysis says the Federal Reserve, OCC and FDIC excluded generative AI and AI agents from revised model-risk guidance in April. It notes lenders must still give accurate principal reasons for adverse credit actions.",
+   "ev": "",
+   "cos": [
+    "White & Case",
+    "Federal Reserve",
+    "OCC",
+    "FDIC",
+    "CFPB"
+   ],
+   "topics": [
+    "financial regulation",
+    "credit and lending"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/legal/2026/banks-face-a-patchwork-of-ai-rules-as-washington-pushes-adoption/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a8805b66e034",
+   "d": "2026-12-09",
+   "type": "launch",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "American Express adds AI tools for hotel, trip and restaurant discovery",
+   "facts": "American Express announced AI travel and dining features across its Amex Travel app, website, Resy iOS app and Amex mobile app. Tools such as Wishlist Builder use its Amex Intelligence Platform to generate personalized recommendations.",
+   "ev": "",
+   "cos": [
+    "American Express",
+    "Resy"
+   ],
+   "topics": [
+    "customer service"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/credit-cards/2026/american-express-adds-ai-powered-travel-and-dining-discovery-tools/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f5ba97824c1e",
+   "d": "2026-12-09",
+   "type": "launch",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "Lithic launches Strata agentic payments control layer using Visa Intelligent Commerce",
+   "facts": "Lithic says Lithic Strata lets personal AI agents make purchases within customer-set limits using single-use payment credentials, without sharing card numbers. It uses Visa Intelligent Commerce for tokenization.",
+   "ev": "",
+   "cos": [
+    "Lithic",
+    "Visa"
+   ],
+   "topics": [
+    "agentic payments",
+    "fraud detection"
+   ],
+   "src": [
+    {
+     "n": "Fintech News",
+     "u": "https://www.fintechnews.org/lithic-enables-ai-agent-payments-powered-by-visa-intelligent-commerce/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c93f64d55916",
+   "d": "2026-12-08",
+   "type": "policy",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "",
+   "head": "California examines bank terms putting AI agent losses on customers",
+   "facts": "Officials are monitoring revised digital agreements that may overstate banks' authority to make customers bear losses. Reuters reported Wells Fargo now makes customers \"solely responsible\" for actions of agents they let into accounts.",
+   "ev": "reported",
+   "cos": [
+    "Wells Fargo",
+    "JPMorganChase",
+    "Bank of America",
+    "Citi"
+   ],
+   "topics": [
+    "financial regulation",
+    "agentic payments",
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/legal/2026/california-scrutinizes-bank-terms-that-put-ai-agent-losses-on-customers/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "23dbf40afbd9",
+   "d": "2026-12-08",
+   "type": "funding",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "product",
+   "head": "Obin raises $35 million for AI agents for financial institutions",
+   "facts": "The company says the money, a mix of Series A and prior funding, will deepen governance, audit and model risk management capabilities and expand its teams. It cites Google Cloud among technology partners.",
+   "ev": "company claim",
+   "cos": [
+    "Obin"
+   ],
+   "topics": [
+    "fintech funding"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/investment-tracker/2026/obin-raises-35-million-for-agentic-financial-solutions/"
+    }
+   ],
+   "scores": [],
+   "amt": 35,
+   "round": "Series A",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8392815854ba",
+   "d": "2026-12-08",
+   "type": "article",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "production",
+   "head": "Walmart reports higher conversion from AI-agent shoppers, without quantifying gain",
+   "facts": "Walmart executive Seth Dallaire told investors that shoppers arriving through AI agents convert at higher rates than Walmart has historically seen. He did not quantify the improvement.",
+   "ev": "",
+   "cos": [
+    "Walmart"
+   ],
+   "topics": [
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/retail/2026/walmart-sees-higher-conversion-rates-from-ai-shoppers-and-an-opening-to-gain-share/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8e8e07251013",
+   "d": "2026-12-08",
+   "type": "company",
+   "tier": "also",
+   "stage": "accounting",
+   "mat": "product",
+   "head": "Intuit brings QuickBooks into Anthropic's Claude for US businesses and accountants",
+   "facts": "Intuit says QuickBooks and Intuit Accountant Suite plugins are now available to all U.S. Claude users. Business owners can categorize transactions, reconcile accounts and manage bills, then review results before approval.",
+   "ev": "",
+   "cos": [
+    "Intuit",
+    "Anthropic"
+   ],
+   "topics": [
+    "accounting"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/intuit-and-anthropic-enable-businesses-to-use-quickbooks-within-claude/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "56a309e139d3",
+   "d": "2026-12-07",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "markets",
+   "mat": "research",
+   "head": "Finance Last Exam benchmark tests frontier agents on 28 long-horizon finance tasks",
+   "facts": "The benchmark, built with senior practitioners, has 1,346 checks across five verticals. Across eight frontier models, the authors report Mechanical execution at 59.3% and Judgment at 48.8% with terse briefs; detailed playbooks add +12.2 to +23.8 points.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "financial benchmarks",
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.10511"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8e88a59c417e",
+   "d": "2026-12-07",
+   "type": "company",
+   "tier": "main",
+   "stage": "payments",
+   "mat": "research",
+   "head": "JPMorgan is in talks to embed Chase cards in AI agents",
+   "facts": "The Information reports the integrations would let agents make purchases for Chase cardholders. In November, OpenAI said Chase was among companies that collaborated on its ChatGPT digital wallet. JPMorgan declined to comment.",
+   "ev": "reported",
+   "cos": [
+    "JPMorganChase",
+    "OpenAI"
+   ],
+   "topics": [
+    "agentic payments",
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/jpmorganchase-talks-with-tech-firms-to-embed-chase-cards-in-ai-agents/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b5d9b878d9f5",
+   "d": "2026-12-07",
+   "type": "article",
+   "tier": "also",
+   "stage": "insurance",
+   "mat": "product",
+   "head": "ISO introduces three generative AI exclusion endorsements for liability policies",
+   "facts": "Insurance Journal describes three ISO generative AI exclusion endorsements for commercial general liability, CG 40 47, CG 40 48 and CG 35 08. It warns the 'arising out of' wording could preclude coverage for previously covered claims.",
+   "ev": "",
+   "cos": [
+    "ISO"
+   ],
+   "topics": [
+    "AI risk insurance"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/magazines/mag-features/2026/12/07/894421.htm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7471b9d3af59",
+   "d": "2026-12-07",
+   "type": "policy",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "",
+   "head": "Regulators probe whether banks unfairly hold customers liable for AI agent losses",
+   "facts": "Reuters reports regulators are examining whether lenders unfairly make customers responsible for losses tied to users' AI agents. The California Business and Consumer Services Agency is among those investigating.",
+   "ev": "",
+   "cos": [
+    "California Business and Consumer Services Agency"
+   ],
+   "topics": [
+    "financial regulation",
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/legal/bank-regulation/2026/regulators-take-closer-look-at-banks-agentic-ai-policies/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6f13ee2741ff",
+   "d": "2026-12-07",
+   "type": "policy",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "",
+   "head": "NY regulator seeks industry input on AI agents' sponsored financial recommendations",
+   "facts": "The New York State Department of Financial Services issued a request for information on consumer-facing AI agents, covering sponsored recommendations and advertising disclosures. Comments are accepted through Feb. 16, 2027, and the inquiry carries no proposed requirements.",
+   "ev": "",
+   "cos": [
+    "NYDFS"
+   ],
+   "topics": [
+    "financial regulation"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/legal/2026/new-york-regulators-examine-the-business-behind-ai-financial-advice/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b81868b3cbe3",
+   "d": "2026-12-07",
+   "type": "company",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "Gopuff integrates with Meta's Muse AI agent for 15-minute grocery delivery",
+   "facts": "Gopuff says its direct integration lets Meta's Muse AI agent shop its 5,000 products and check out, with delivery in as little as 15 minutes. It also opened a micro-fulfillment center in Jersey City, New Jersey.",
+   "ev": "",
+   "cos": [
+    "Gopuff",
+    "Meta"
+   ],
+   "topics": [
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/commerce/ecommerce/2026/gopuff-integrates-with-metas-muse-and-adds-warehouse/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6f188b999cb8",
+   "d": "2026-12-06",
+   "type": "paper",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "TradeCraft: What Decision Processes Set Profitable Trading Agents Apart?",
+   "facts": "Researchers introduce TradeCraft, a benchmark for LLM agents as financial decision makers in agent harnesses, and CREDO, which induces process criteria from contrasting trajectories. The paper says Claude Opus 4.8 with OpenClaw achieves the best performance.",
+   "ev": "preprint",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "trading",
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.09395"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1a93e094b105",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "insurance",
+   "mat": "research",
+   "head": "Who Is Responsible When Personal Agents Buy Insurance? The Case for the Personal-Agent Broker",
+   "facts": "Researchers propose a licensed personal-agent broker that would hold errors-and-omissions risk when AI agents buy insurance. In their experiments, 80% of first quotes rested on answers the customer never gave.",
+   "ev": "preprint",
+   "cos": [
+    "Insurance Frontier Alliance"
+   ],
+   "topics": [
+    "AI risk insurance"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08470"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "20291da333a3",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "accounting",
+   "mat": "research",
+   "head": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+   "facts": "Researchers introduce FinAuditor, an agentic auditor that checks investment report recommendations using search, code and web tools. It scores higher than the tool-disabled baseline on Spearman correlation for all five LLM backbones, though based on 12 teams.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "investment research",
+    "audit"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08550"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9c299259758a",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "QuantCrew: Multi-Agent Replication and Claim Verification in Quantitative Finance",
+   "facts": "Researchers build QuantCrew, a three-role agentic system for auditable paper-to-code replication of quantitative finance studies. On their five-study QPaperBench, it reconstructs primary results and withholds verdicts when sample dates, protocols or data scopes diverge.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08834"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e7ef9755f8bf",
+   "d": "2026-12-04",
+   "type": "launch",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "product",
+   "head": "Claude offers Personal Finance feature, according to a claude.com page",
+   "facts": "A page on claude.com presents Personal Finance in Claude, a personal finance offering within Anthropic's Claude assistant.",
+   "ev": "company claim",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "customer service"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50754549"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 218
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2bd0ac40b022",
+   "d": "2026-12-04",
+   "type": "article",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "research",
+   "head": "PYMNTS survey: 79% of consumers want AI credit agents to explain choices",
+   "facts": "A PYMNTS Intelligence report with Thredd, based on a survey of 2,304 U.S. consumers, finds 79% say it is very important or essential that an AI agent explain in plain language why it chose a financial offer or action.",
+   "ev": "",
+   "cos": [
+    "PYMNTS Intelligence",
+    "Thredd"
+   ],
+   "topics": [
+    "credit and lending"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/banking/2026/79-percent-of-consumers-want-ai-credit-agents-to-explain-themselves/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c1245845d62e",
+   "d": "2026-12-04",
+   "type": "launch",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "Instacart tests Sponsored Products ads inside its AI assistant Clementine",
+   "facts": "Instacart says it is testing ads in its AI shopping assistant Clementine for the first time, starting with Sponsored Products. It expects to add other ad formats in the future.",
+   "ev": "",
+   "cos": [
+    "Instacart"
+   ],
+   "topics": [
+    "customer service"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/instacart-tests-ads-in-ai-shopping-assistant-clementine/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "653850bea79d",
+   "d": "2026-12-03",
+   "type": "policy",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "",
+   "head": "EU regulators signal AI developers could face direct financial oversight under DORA",
+   "facts": "At a Paris conference, officials said specialist AI firms could eventually be designated critical providers, like major cloud companies. DORA's joint oversight director gave no timetable; the 19 designated providers so far include no specialist AI developers.",
+   "ev": "reported",
+   "cos": [
+    "European Systemic Risk Board",
+    "Central Bank of Ireland",
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [
+    "financial regulation"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/legal/2026/ai-providers-could-face-direct-eu-financial-oversight/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "bf315c5b604b",
+   "d": "2026-12-03",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "production",
+   "head": "TD Bank estimates AI delivered C$334 million in value in fiscal 2026",
+   "facts": "TD says the value, about $234 million, surpassed its target of 200 million Canadian dollars for the year ended Oct. 31. The source describes it as revenue and cost benefits.",
+   "ev": "company claim",
+   "cos": [
+    "TD Bank"
+   ],
+   "topics": [
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/earnings/2026/td-bank-delivers-234-million-dollars-ai-value-during-fiscal-2026/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e23f203a6c19",
+   "d": "2026-12-03",
+   "type": "paper",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
+   "facts": "Researchers introduce Forma-Comps, a transformer model that finds comparable firms by financial similarity rather than industry. They report out-of-sample R² rising from below 33% to 69% for valuation multiples, and it picks same-industry comps only 11% of the time.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.05014"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "53eb9613554e",
+   "d": "2026-12-03",
+   "type": "paper",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
+   "facts": "Researchers use GPT4's public launch as a shock across 20 major digital assets. They report tighter effective bid-ask spreads but a 48.30% surge in intraday flash crash tail risk, with cross-asset algorithmic crowding mediating 47.22% of that amplification.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "trading"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.05866"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "97b8a0d66de1",
+   "d": "2026-12-03",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "production",
+   "head": "FICO adds AI fraud model to enterprise software, without dollar-value results",
+   "facts": "FICO says it integrated its AI model with its enterprise fraud software, using customer transaction history across payment channels to decide which payments need scrutiny. FICO gave no results on additional fraudulent dollars caught.",
+   "ev": "",
+   "cos": [
+    "FICO",
+    "JPMorganChase"
+   ],
+   "topics": [
+    "fraud detection",
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/banks-put-ai-fraud-detection-dollar-test/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "28f98ab1dbef",
+   "d": "2026-12-02",
+   "type": "policy",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "",
+   "head": "Colorado adopts AI decision rules expressly covering loan servicing and debt collection",
+   "facts": "Colorado's Department of Law adopted the rules Nov. 19; the underlying automated decision-making and chatbot laws take effect Jan. 1, 2027. Troutman Pepper Locke argues the statute leaves servicing and collection of existing accounts outside its scope.",
+   "ev": "reported",
+   "cos": [
+    "Colorado Department of Law"
+   ],
+   "topics": [
+    "financial regulation",
+    "credit and lending"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/legal/2026/colorados-ai-rules-reach-loan-servicing-and-debt-collection/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "02ce012d72fa",
+   "d": "2026-12-02",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "production",
+   "head": "BMO says agentic AI cut credit card call handling time by 25%",
+   "facts": "BMO CEO Darryl White said AI investments have delivered more than 10% of the value expected toward a $1 billion fiscal 2030 target. The bank also uses frontline digital assistants to help employees find information.",
+   "ev": "company claim",
+   "cos": [
+    "BMO"
+   ],
+   "topics": [
+    "customer service",
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/earnings/2026/bmo-touts-agentic-card-servicing-as-income-climbs-10percent/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8ab55d1fb662",
+   "d": "2026-12-02",
+   "type": "launch",
+   "tier": "main",
+   "stage": "insurance",
+   "mat": "product",
+   "head": "Coalition adds AI coverage endorsements to cyber and tech E&O insurance",
+   "facts": "The cyber insurer says the endorsements affirm coverage for liability from AI errors and AI-generated content, and add solutions for AI regulatory violations and LLMjacking.",
+   "ev": "company claim",
+   "cos": [
+    "Coalition"
+   ],
+   "topics": [
+    "AI risk insurance"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/national/2026/12/02/894319.htm"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2eb9b8959fee",
+   "d": "2026-12-02",
+   "type": "funding",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "product",
+   "head": "Narrative emerges from stealth with $30 million for risk and compliance AI",
+   "facts": "Its platform uses custom-trained agents for repeatable compliance work, with experts handling exceptions and approvals. The company says clients include banks and fintechs such as Rain, Happen Bank and Lead.",
+   "ev": "company claim",
+   "cos": [
+    "Narrative"
+   ],
+   "topics": [
+    "fintech funding",
+    "anti-money laundering"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/investment-tracker/2026/narrative-raises-30-million-for-risk-and-compliance-platform/"
+    }
+   ],
+   "scores": [],
+   "amt": 30,
+   "round": "",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "914042861705",
+   "d": "2026-12-02",
+   "type": "article",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "production",
+   "head": "nCino reports accelerating AI adoption among bank customers in quarter ended Oct. 31",
+   "facts": "CEO Sean Desmond said on a Dec. 1 earnings call that AI adoption accelerated among nCino's financial institution customers in the quarter ended Oct. 31.",
+   "ev": "",
+   "cos": [
+    "nCino"
+   ],
+   "topics": [
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/earnings/2026/ncino-reports-surging-bank-demand-for-ai-tools-as-adoption-more-than-doubles/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a1c21535f079",
+   "d": "2026-12-02",
+   "type": "article",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "production",
+   "head": "FINMA lists AI-driven cyberattacks among top threats to Swiss finance over three years",
+   "facts": "FINMA's 2026 Risk Monitor says cyberattacks and AI risks are among the biggest threats to Swiss finance over the next three years. It says criminals use AI to make more convincing documents hiding fund origins.",
+   "ev": "",
+   "cos": [
+    "FINMA"
+   ],
+   "topics": [
+    "financial regulation",
+    "anti-money laundering"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/international/2026/12/02/894207.htm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4ad79fb42722",
+   "d": "2026-12-02",
+   "type": "article",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "production",
+   "head": "ING CTO says frontier AI models are speeding attacks on banks",
+   "facts": "ING's chief technology officer, Daniele Tonella, told Bloomberg TV that frontier AI models are accelerating attacks on institutions. He says ING is segregating systems and turning them down at the first sign of a problem.",
+   "ev": "",
+   "cos": [
+    "ING"
+   ],
+   "topics": [
+    "financial regulation"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/cybersecurity/2026/ing-warns-of-massive-acceleration-in-ai-attacks-on-banks/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f8f1c4f17a80",
+   "d": "2026-12-02",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "research",
+   "head": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+   "facts": "Researchers introduce BankGateBench, a benchmark of 558 synthetic banking scenarios testing whether an agent flags actions that need human review. The best of three tested models solves 46.6% of sets, averaged across three runs.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "financial regulation",
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.04538"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1f7b8adc6836",
+   "d": "2026-12-02",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "production",
+   "head": "Lenders use AI for loan workouts; study finds 45% of subprime consumers fell behind",
+   "facts": "PYMNTS says AI is starting to handle parts of loan workouts, such as arranging payments under lender rules. Its PYMNTS Intelligence study found 45% of subprime consumers fell behind after a financial shock.",
+   "ev": "",
+   "cos": [
+    "PYMNTS Intelligence"
+   ],
+   "topics": [
+    "credit and lending"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/loans/2026/what-happens-when-a-borrower-tells-ai-still-too-much/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "371b7eb7fd63",
+   "d": "2026-12-02",
+   "type": "policy",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "",
+   "head": "FCA CEO Nikhil Rathi warns UK finance not ready for cyber crisis",
+   "facts": "The UK Financial Conduct Authority's CEO, Nikhil Rathi, warned at the Defence Investment Summit that the UK financial sector is not yet ready for a cyber-driven crisis. He cited insufficient joint planning among regulators, firms and government.",
+   "ev": "",
+   "cos": [
+    "FCA"
+   ],
+   "topics": [
+    "financial regulation",
+    "fraud detection"
+   ],
+   "src": [
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/fca-dont-wait-crisis-before/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "68b5257e5c95",
+   "d": "2026-12-01",
+   "type": "company",
+   "tier": "also",
+   "stage": "accounting",
+   "mat": "product",
+   "head": "Melso launches accounting, tax and payroll engines with API for AI agents",
+   "facts": "Melso, a YC Winter 2027 company, offers an API for bookkeeping, tax and payroll. It says its ledger, tax and payroll engines are live.",
+   "ev": "",
+   "cos": [
+    "Melso"
+   ],
+   "topics": [
+    "accounting",
+    "tax"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/melso"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3971db5f823c",
+   "d": "2026-12-01",
+   "type": "policy",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "",
+   "head": "Four financial regulators tell House panel they protect IT systems amid AI attacks",
+   "facts": "Officials from four federal financial regulators told a House Financial Services hearing their agencies are doing everything they can to protect IT systems. The OCC said it is focusing on its public-facing portals.",
+   "ev": "",
+   "cos": [
+    "OCC",
+    "FinCEN",
+    "Treasury Department"
+   ],
+   "topics": [
+    "financial regulation"
+   ],
+   "src": [
+    {
+     "n": "FedScoop",
+     "u": "https://fedscoop.com/federal-financial-regulators-cybersecurity-ai-threats/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "230fb4d80b40",
+   "d": "2026-11-30",
+   "type": "policy",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "",
+   "head": "FDIC seeks feedback on refocusing IT exams on significant technology risks",
+   "facts": "The FDIC published a request for information asking how its IT examinations could focus more clearly on significant technology-related risks. It cites agentic AI and frontier models among emerging threats.",
+   "ev": "",
+   "cos": [
+    "FDIC"
+   ],
+   "topics": [
+    "financial regulation"
+   ],
+   "src": [
+    {
+     "n": "FedScoop",
+     "u": "https://fedscoop.com/fdic-it-examinations-request-for-information/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "84c48d540b63",
+   "d": "2026-11-28",
+   "type": "paper",
+   "tier": "main",
+   "stage": "markets",
+   "mat": "research",
+   "head": "Study finds Claude, Gemini and DeepSeek stock calls have highly correlated errors",
+   "facts": "On a live ledger of US large-cap calls, error correlation was 0.96, making three models act like 1.03 independent voters. The authors caution that all results are in sample, since trading rules were developed on the same data.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "trading",
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.38503"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6517fb438024",
+   "d": "2026-11-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "Accounting for News",
+   "facts": "Paper proposes defining a text's meaning as the revision it induces in expected outcomes. In a decade of 8-K filings, the text accounts for 5.5% of event-day return variance.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.36771"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "17bdbf888b33",
+   "d": "2026-11-27",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "LLM Agent Performance on Obfuscated Financial Data",
+   "facts": "Researchers say no LLM agent beat the benchmark model in controlled tests or the New York hackathon. Opus 5.5 agents averaged a 20.2% return versus 2.2% for GPT-5.6 Sol agents.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "trading",
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.37177"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d7dbd96feae2",
+   "d": "2026-11-25",
+   "type": "article",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "research",
+   "head": "Survey: 13% of UK adults likely to let AI assistant make payments",
+   "facts": "A YouGov survey for GoCardless found 13% of UK adults are likely to let AI make a payment for them in the next 12 months. Fraud and unclear responsibility were common concerns.",
+   "ev": "",
+   "cos": [
+    "GoCardless",
+    "YouGov"
+   ],
+   "topics": [
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "Fintech News",
+     "u": "https://www.fintechnews.org/black-friday-nearly-one-in-five-uk-adults-have-used-ai-to-find-a-deal-but-only-13-are-likely-to-try-letting-it-pay/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "523bd4441b86",
+   "d": "2026-11-25",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "production",
+   "head": "Aplazo launches AI underwriting that approves more than 70% of new users",
+   "facts": "Aplazo says its AI-native underwriting engine approves more than 70% of new users in Mexico. The company says its latest risk model cut early delinquency among new customers by 15%.",
+   "ev": "",
+   "cos": [
+    "Aplazo"
+   ],
+   "topics": [
+    "credit and lending"
+   ],
+   "src": [
+    {
+     "n": "Fintech News",
+     "u": "https://www.fintechnews.org/aplazo-launches-ai-underwriting-to-lift-merchant-sales-and-credit-access-in-mexico/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f67f97eb8f6d",
+   "d": "2026-11-24",
+   "type": "policy",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "",
+   "head": "UK's FCA warns firms AI agents offering financial services may face regulation",
+   "facts": "The Financial Conduct Authority says calling a business a technology provider does not exempt regulated services such as advice or payments. The statement coincided with Meta's UK launch of its Muse agent, which initially cannot access bank account statements.",
+   "ev": "reported",
+   "cos": [
+    "Financial Conduct Authority",
+    "Meta"
+   ],
+   "topics": [
+    "financial regulation",
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/international/2026/11/25/893757.htm"
+    },
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/international/2026/11/24/893589.htm"
+    },
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/ai-agent-risks-face-action-fca/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0d767d2db3bb",
+   "d": "2026-11-24",
+   "type": "company",
+   "tier": "also",
+   "stage": "insurance",
+   "mat": "product",
+   "head": "Applied Systems acquires Tailwind to automate insurance carrier document intake",
+   "facts": "Applied Systems says it acquired Tailwind, whose AI technology retrieves carrier documents and normalises policy data for agency systems. Terms of the deal were not disclosed.",
+   "ev": "",
+   "cos": [
+    "Applied Systems",
+    "Tailwind"
+   ],
+   "topics": [
+    "accounting"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/national/2026/11/24/893608.htm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "49ed90d2409f",
+   "d": "2026-11-24",
+   "type": "company",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "Walmart partners with Meta so shoppers can buy Black Friday deals via Muse",
+   "facts": "Walmart and Meta announced a partnership letting customers find, compare and buy Walmart deals through Meta's Muse AI agent. Walmart says Muse cannot access shopping history.",
+   "ev": "",
+   "cos": [
+    "Walmart",
+    "Meta"
+   ],
+   "topics": [
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3e01df8ff414",
+   "d": "2026-11-23",
+   "type": "funding",
+   "tier": "main",
+   "stage": "markets",
+   "mat": "product",
+   "head": "Supertake raises $20 million seed to turn market views into AI-managed portfolios",
+   "facts": "Supertake uses frontier AI models and trading agents to turn users' natural-language market beliefs into investment portfolios. Adjacent led the round, with Coinbase Ventures and Union Square Ventures; it currently works with Coinbase and Robinhood.",
+   "ev": "reported",
+   "cos": [
+    "Supertake"
+   ],
+   "topics": [
+    "fintech funding",
+    "asset management",
+    "trading"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/"
+    }
+   ],
+   "scores": [],
+   "amt": 20,
+   "round": "Seed",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c960e648aae7",
+   "d": "2026-11-19",
+   "type": "paper",
+   "tier": "main",
+   "stage": "payments",
+   "mat": "research",
+   "head": "Ant International reports payment foundation model cut loss rate 37.88%",
+   "facts": "Antom 3-in-1 Transformer, about 7B parameters, combines sequence, tabular and graph data for payment risk detection. The authors report the 37.88% reduction relative to XGB-Online in a four-month online experiment on Ant International's payment platform.",
+   "ev": "preprint",
+   "cos": [
+    "Ant International"
+   ],
+   "topics": [
+    "fraud detection"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2611.25403"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "up": 65
+   },
+   "r": "2026-12-22T15:43:15Z"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Banking Dive",
+   "code": "BNKD"
+  },
+  {
+   "name": "Payments Dive",
+   "code": "PAYD"
+  },
+  {
+   "name": "CFO Dive",
+   "code": "CFOD"
+  },
+  {
+   "name": "PYMNTS",
+   "code": "PYMT"
+  },
+  {
+   "name": "CNBC",
+   "code": "CNBC"
+  },
+  {
+   "name": "Bloomberg",
+   "code": "BLMB"
+  },
+  {
+   "name": "SEC",
+   "code": "SECG"
+  },
+  {
+   "name": "FCA",
+   "code": "FCAU"
+  },
+  {
+   "name": "BIS",
+   "code": "BISO"
+  },
+  {
+   "name": "Fintech News",
+   "code": "FTNW"
+  },
+  {
+   "name": "FinTech Futures",
+   "code": "FTFT"
+  },
+  {
+   "name": "Insurance Journal",
+   "code": "INSJ"
+  },
+  {
+   "name": "arXiv",
+   "code": "ARXV"
+  }
+ ]
+}

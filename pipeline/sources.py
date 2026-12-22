@@ -67,7 +67,7 @@ SOURCES = [
     f("nvidia", "NVIDIA Blog", "NVDA", "https://blogs.nvidia.com/feed/", "eng", paged=True),
     f("nvidia-dev", "NVIDIA Developer", "NVDV", "https://developer.nvidia.com/blog/feed/", "eng"),
     f("siemens", "Siemens", "SIEM", "https://blogs.sw.siemens.com/feed/", "ai"),
-    f("anthropic", "Anthropic", "ANTH", "https://www.anthropic.com/news", "eng", type="html", link=r"^https://www\.anthropic\.com/news/[\w-]+$"),
+    f("anthropic", "Anthropic", "ANTH", "https://www.anthropic.com/news", "eng", type="html", link=r"^https://www\.anthropic\.com/news/(?!(?:announcements|economics|features|partnerships|policy|product|research|safeguards|security|societal-impacts)$)[\w-]+$"),
     f("zoo", "Zoo", "ZOOD", "https://zoo.dev/blog", "none", type="html", link=r"^https://zoo\.dev/blog/[\w-]+$"),
     f("dassault", "Dassault Systèmes", "DSYS", "https://www.3ds.com/newsroom/press-releases", "ai", type="html", link=r"^https://www\.3ds\.com/newsroom/press-releases/(?!(?:ap-south|euronorth|india|[a-z]+)$)[\w-]+$"),
     # Papers, benchmarks and measurement
@@ -130,3 +130,8 @@ ARXIV_ENG = ['"computer-aided design"', "CAD", '"finite element"', "CFD", '"engi
              '"topology optimization"', '"circuit board"', '"analog circuit"', '"chip design"', "Verilog", '"B-rep"', "CNC", '"robotic assembly"',
              '"surrogate model"', '"digital twin"', '"materials discovery"', '"structural design"', '"physics simulation"', '"aerodynamic"']
 ARXIV_AI = ["LLM", '"language model"', '"language models"', "agentic", '"foundation model"', '"neural operator"', '"generative model"', '"vision-language"', '"AI agents"', '"text-to-CAD"']
+ARXIV = {"arxiv": f"(abs:{' OR abs:'.join(ARXIV_ENG)}) AND (abs:{' OR abs:'.join(ARXIV_AI)})"}
+
+RULES, STATE = "rules.md", "state.json"
+FIELDS = {"engineering": dict(about="AI in physical engineering", topics=TOPICS,
+                              areas=["concept", "cad", "sim", "electronics", "materials", "process", "production", "inspect", "endtoend", "build"])}

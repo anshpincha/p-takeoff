@@ -1,0 +1,4506 @@
+{
+ "refreshes": [
+  {
+   "at": "2026-12-22T15:43:15Z",
+   "since": "2026-11-22T00:00:00Z",
+   "added": 159,
+   "merged": 0,
+   "headlines": 535,
+   "secs": 516,
+   "cut": 3,
+   "failed": []
+  }
+ ],
+ "items": [
+  {
+   "id": "3e1099d34c06",
+   "d": "2026-12-21",
+   "type": "policy",
+   "tier": "main",
+   "stage": "drones",
+   "mat": "",
+   "head": "FAA waiver lets Cyberhawk fly up to four inspection drones per pilot",
+   "facts": "The nationwide waiver covers beyond-visual-line-of-sight flights of autonomous inspection drones, launched from fixed docks or in the field. Cyberhawk says trained pilots can manage them from remote operations centers to inspect energy, utility and construction sites.",
+   "ev": "reported",
+   "cos": [
+    "Cyberhawk"
+   ],
+   "topics": [
+    "drones"
+   ],
+   "src": [
+    {
+     "n": "DroneDJ",
+     "u": "https://dronedj.com/2026/12/21/cyberhawk-drone-inspection-faa-waiver/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "79280dfc77bc",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+   "facts": "Researchers test vision-language models as judges that flag reward hacking by vision-language-action robot policies during RL. Oracle judges show small penalties suppress hacking nearly as well as strong ones. Small task-specific judges match frontier judges at over 100x lower cost.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot safety",
+    "robot learning",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.33811"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a43dc2a6c2c0",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "PianoSpline: Hardware-Grounded Receding-Horizon Spline Optimization for Bimanual Piano Playing with Dexterous Hands",
+   "facts": "PianoSpline is a receding-horizon spline optimizer for bimanual piano playing with dexterous hands. A 56-DOF robot played ten pieces on an 88-key digital piano in open loop, with mean note-level F1 of 89.45% on hardware.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "robot hands"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.34442"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4d8193779103",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
+   "facts": "A single agent using GPT-6.3 Astra coordinates locomotion and manipulation on simulated bipedal humanoids and wheeled robots. It passed 72 of 145 tasks (49.66%) across 10 simulation benchmarks, with one seed per task.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.35138"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f486bc9adb74",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery",
+   "facts": "A goalkeeping system for the Booster K1 humanoid dives for hand-thrown balls, gets up, and resumes walking, using LiDAR ball tracking and no motion capture. In simulation with calibrated arm lag, it concedes one goal in 400 shots.",
+   "ev": "preprint",
+   "cos": [
+    "Booster"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.35238"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a67ee2be0dc8",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+   "facts": "DexWLA is an embodied foundation model for dexterous manipulation, paired with a general VLM for reasoning. Scaling egocentric video pre-training to 32k hours gave dexterous hand tasks success rate gains 2.4x as large as parallel-jaw gripper tasks under matched supervision.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot hands"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.35449"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "aa782a933a28",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "facts": "SIMON is a coding-agent system that writes 50 Hz whole-body humanoid motion programs, checks them with a physical verifier, and distills skills. It solves 98.4% of 1,856 simulated scenes in one session per group.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.35514"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "74bb77c36473",
+   "d": "2026-12-20",
+   "type": "company",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "LG and Seoul National University plan two physical AI labs for home robots",
+   "facts": "LG Electronics and Seoul National University signed a memorandum of understanding to plan two physical AI research facilities, using LG's CLOiD humanoid as a shared platform.",
+   "ev": "",
+   "cos": [
+    "LG Electronics",
+    "Seoul National University"
+   ],
+   "topics": [
+    "home robots",
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/20/lg-and-seoul-national-university-to-establish-physical-ai-research-laboratories/109097/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d3e5737566b1",
+   "d": "2026-12-20",
+   "type": "launch",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "product",
+   "head": "X-Humanoid unveils wheeled TianYi 3.0 humanoid for factory and warehouse work",
+   "facts": "X-Humanoid unveiled its TianYi 3.0 wheeled humanoid at its Global Ecosystem Partner Conference in Beijing, aimed at factory work, warehousing, electrical infrastructure inspection and research labs.",
+   "ev": "",
+   "cos": [
+    "X-Humanoid"
+   ],
+   "topics": [
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4083dfa45027",
+   "d": "2026-12-19",
+   "type": "launch",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "product",
+   "head": "WeRide starts mass production of right-hand-drive GXR robotaxi for Singapore, Hong Kong",
+   "facts": "WeRide says its first factory-integrated right-hand-drive GXR robotaxi has rolled off the production line, built with Geely Farizon Research Institute. Initial markets are expected to be Singapore and Hong Kong, and the line can produce one GXR every five minutes.",
+   "ev": "",
+   "cos": [
+    "WeRide",
+    "Geely Farizon Research Institute"
+   ],
+   "topics": [
+    "robotaxis"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/19/weride-introduces-mass-produced-right-hand-drive-robotaxi/109001/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4b87b330d493",
+   "d": "2026-12-19",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "service",
+   "mat": "production",
+   "head": "GXO installs 38 Locus Robotics robots at Roermond site for Reebok operations",
+   "facts": "GXO Logistics has installed 38 Locus Robotics autonomous mobile robots at its Roermond site in the Netherlands to support Reebok's European operations. Of the robots, 30 handle picking and eight handle put-away and replenishment.",
+   "ev": "",
+   "cos": [
+    "GXO Logistics",
+    "Locus Robotics",
+    "GB Brands",
+    "Reebok"
+   ],
+   "topics": [
+    "warehouse robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/19/gxo-installs-38-locus-robotics-robots-to-support-reeboks-european-operations/109083/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3577b91510ce",
+   "d": "2026-12-18",
+   "type": "company",
+   "tier": "main",
+   "stage": "drones",
+   "mat": "product",
+   "head": "Amazon signs Zipline to deliver customer orders by drone starting 2027",
+   "facts": "The service will run from selected US sites, mainly Amazon Now quick-commerce locations, under Zipline's FAA Part 135 certification. Financial terms and the number of locations were not disclosed; Amazon's own Prime Air program continues.",
+   "ev": "reported",
+   "cos": [
+    "Amazon",
+    "Zipline"
+   ],
+   "topics": [
+    "drones",
+    "delivery robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/18/amazon-partners-with-zipline-to-launch-drone-delivery-services-in-2027/108989/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1d464d00fcda",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "also",
+   "stage": "service",
+   "mat": "research",
+   "head": "From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids",
+   "facts": "This study is a critical literature review and two constructed scenarios assessing humanoid robots for mobility assistance with older adults. It concludes that indoor accompaniment may justify a supervised study, while wheelchair pushing lacks evidence for unsupervised outdoor operation.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot safety"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.29852"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5af0151fc80a",
+   "d": "2026-12-18",
+   "type": "company",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "product",
+   "head": "Volvo and Vanguard Truck Centers build US service network for autonomous trucks",
+   "facts": "Volvo Autonomous Solutions and Vanguard Truck Centers will set up a maintenance and support network for Volvo autonomous trucks, starting at Vanguard's Houston facility. Volvo says it expects to move to fully driverless freight operations in early 2027.",
+   "ev": "",
+   "cos": [
+    "Volvo Autonomous Solutions",
+    "Vanguard Truck Centers",
+    "Waabi"
+   ],
+   "topics": [
+    "self-driving trucks"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/18/volvo-expands-service-network-ahead-of-driverless-truck-launch/108905/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2d0bcda09bf5",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "also",
+   "stage": "drones",
+   "mat": "research",
+   "head": "Euroatlas and EvoLogics Greyshark underwater drones to patrol near Europe in 2027",
+   "facts": "Euroatlas and EvoLogics developed the Greyshark underwater drone, which uses dolphin-like communication for stealthy swarm operations. The company says first customers, two unnamed European governments, expect deliveries before the end of 2026.",
+   "ev": "",
+   "cos": [
+    "Euroatlas",
+    "EvoLogics"
+   ],
+   "topics": [
+    "military robots",
+    "drones"
+   ],
+   "src": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e0bccdb8f334",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+   "facts": "ResetBot is an agentic approach that uses a coding agent to generate forceful reset states for learning goal-conditioned humanoid loco-manipulation without motion references. The authors report sim-to-real transfer tests on a physical humanoid.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.31359"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "86df4870d845",
+   "d": "2026-12-17",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
+   "facts": "PianoDream is a differentiable world-model reinforcement learning method that learns one score-independent model of hand and key dynamics for bimanual piano playing. On the 12 ETUDE-12 pieces it reaches mean F1 0.785, versus 0.561 for DroQ.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot learning",
+    "robot manipulation",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.28310"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "cdc722f37928",
+   "d": "2026-12-17",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
+   "facts": "URA is a method that adapts existing humanoid motion trackers using minutes of real-robot rollouts and a pretrained world-action-value transformer. The authors say it cuts global tracking error on held-out motions by 5-21% across 12 settings.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot learning",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.29055"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "556aec517344",
+   "d": "2026-12-17",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "PEAR-Go: Learning to Use Robots Efficiently",
+   "facts": "PEAR-Go is a post-training method for robot-use agents that uses atomic-task training and a thinking-allowance reward. On LIBERO it reduces training costs by over 80% and raises success from 73.4% to 76.5%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot learning",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.29072"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 49
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ef754495a809",
+   "d": "2026-12-17",
+   "type": "paper",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+   "facts": "WISP is a method in which a vision-language model writes the weights of a small neural network that controls a dexterous hand. In simulation it came within 2.5 percentage points of PPO success using at most 32 rollouts per task.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot hands",
+    "robot manipulation",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.29333"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "eafb8f8a42a0",
+   "d": "2026-12-16",
+   "type": "article",
+   "tier": "main",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "HKU and Kinetix humanoid plays table tennis using only onboard cameras",
+   "facts": "The SMASH system needs no external motion capture, runs its perception-to-action loop with sub-20-millisecond latency and uses a camera setup costing less than $2,500. The project lead says it is the first work to achieve this.",
+   "ev": "reported",
+   "cos": [
+    "Kinetix",
+    "University of Hong Kong"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot learning",
+    "locomotion"
+   ],
+   "src": [
+    {
+     "n": "IEEE Spectrum",
+     "u": "https://spectrum.ieee.org/ping-pong-humanoid-robot"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6c063a0783ff",
+   "d": "2026-12-16",
+   "type": "company",
+   "tier": "main",
+   "stage": "humanoids",
+   "mat": "production",
+   "head": "Agility Robotics expects $183M in 2026 expenses and \"negligible\" revenue",
+   "facts": "The humanoid robot maker signed eight new customer facility deployments in 2026, five of them since its Investor Day in October.",
+   "ev": "reported",
+   "cos": [
+    "Agility Robotics"
+   ],
+   "topics": [
+    "humanoid robots",
+    "warehouse robots"
+   ],
+   "src": [
+    {
+     "n": "The Robot Report",
+     "u": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6ce2696b3aa9",
+   "d": "2026-12-16",
+   "type": "funding",
+   "tier": "main",
+   "stage": "service",
+   "mat": "product",
+   "head": "Slip Robotics raises $60 million Series C for autonomous freight-handling robots",
+   "facts": "Event Horizon Capital led the round, bringing total funding to $105 million. The Atlanta company says it has moved more than 1.7 billion pounds of freight since 2023; customers include John Deere, GE Appliances, Nissan and Valeo.",
+   "ev": "company claim",
+   "cos": [
+    "Slip Robotics"
+   ],
+   "topics": [
+    "warehouse robots",
+    "robot funding"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/16/slip-robotics-raises-60-million-to-expand-autonomous-freight-handling-platform/108765/"
+    }
+   ],
+   "scores": [],
+   "amt": 60,
+   "round": "Series C",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c7c0a6a5cbaa",
+   "d": "2026-12-16",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "drones",
+   "mat": "production",
+   "head": "Quantum Systems to supply Vector AI drones to Polish Armed Forces",
+   "facts": "Quantum Systems says it will supply Vector AI unmanned aircraft and MOSAIC UXS mission software to the Polish Armed Forces. The company did not disclose the number of aircraft, contract value or delivery schedule.",
+   "ev": "",
+   "cos": [
+    "Quantum Systems"
+   ],
+   "topics": [
+    "drones",
+    "military robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/16/quantum-systems-enters-polish-defence-market-with-vector-ai/108705/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3eaff944a3cb",
+   "d": "2026-12-16",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "FreeStrike: Learning Humanoid Badminton with Compatible Task Objectives",
+   "facts": "FreeStrike is a reinforcement learning system for humanoid badminton. Across 27 hardware sessions, 54 of 84 identified feeds (64.3%) met outgoing speed and direction criteria, with a median outgoing speed of 12.48 m/s.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning",
+    "locomotion"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.26546"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "758d34d1afa1",
+   "d": "2026-12-16",
+   "type": "company",
+   "tier": "also",
+   "stage": "drones",
+   "mat": "product",
+   "head": "Global Ordnance Holdings acquires drone swarm maker AG3 Labs",
+   "facts": "Global Ordnance Holdings says it acquired AG3 Labs, a maker of low-cost attritable drone swarms used by the U.S. Army and SOCOM. Financial terms were not disclosed.",
+   "ev": "",
+   "cos": [
+    "Global Ordnance Holdings",
+    "AG3 Labs"
+   ],
+   "topics": [
+    "drones",
+    "military robots"
+   ],
+   "src": [
+    {
+     "n": "DroneLife",
+     "u": "https://dronelife.com/2026/12/16/global-ordnance-holdings-acquires-ag3-labs/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9e1963d5970f",
+   "d": "2026-12-16",
+   "type": "paper",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "MonoCatch: Learning to Intercept and Secure Thrown Objects with a Dexterous Hand",
+   "facts": "MonoCatch is a system that uses one RGB camera and multi-agent reinforcement learning to catch thrown objects with a dexterous hand. The authors report a 79.55% mean catch rate on ten unseen objects, and the real robot caught 88 of 120 throws.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot hands",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.26945"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2d4c6bc11efc",
+   "d": "2026-12-16",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "facts": "COOK-E is a human-robot collaboration benchmark with five long-horizon kitchen tasks and an adaptive VLM-based human partner. The authors report that human-robot teams performed worse than humans working alone in simulation and in the real world.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot benchmarks",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.27404"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 51
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "29be72371cac",
+   "d": "2026-12-16",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "research",
+   "head": "Yaak says rmind scores 73.2 versus 71.5 for Nvidia Alpamayo 2 Edge reproduction",
+   "facts": "Yaak says its rmind model scored 73.2 in a closed-loop AlpaSim driving test, against 71.5 for its reproduction of Nvidia's Alpamayo 2 Edge. The company says rmind is about 50 times smaller and trained on 200 times less data.",
+   "ev": "",
+   "cos": [
+    "Yaak",
+    "Nvidia"
+   ],
+   "topics": [
+    "self-driving trucks",
+    "robot benchmarks",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/16/yaak-smaller-ai-model-matched-nvidia-model-reproduction-driving-benchmark/108819/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9888f517c6a6",
+   "d": "2026-12-16",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "service",
+   "mat": "product",
+   "head": "Spot robot collects contamination swabs at JET fusion facility in trials",
+   "facts": "RAICo and the UK Atomic Energy Authority tested a remotely operated Spot robot with a swabbing tool to collect contamination samples at the JET fusion facility. The team says the robot's samples met laboratory testing requirements.",
+   "ev": "",
+   "cos": [
+    "RAICo",
+    "UK Atomic Energy Authority",
+    "Boston Dynamics"
+   ],
+   "topics": [
+    "robot manipulation",
+    "robot parts and sensors"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/16/spot-robot-trials-contamination-swabbing-at-jet-fusion-facility/108825/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d40af7d4d11f",
+   "d": "2026-12-16",
+   "type": "launch",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "product",
+   "head": "ABB launches OmniCore RobotDriver software library for physical AI developers",
+   "facts": "ABB Robotics launched OmniCore RobotDriver, a software library with C++, Python and ROS 2 interfaces for connecting AI tools to its OmniCore-controlled robots. The library also records high-frequency feedback that can produce motion data for training AI models.",
+   "ev": "",
+   "cos": [
+    "ABB Robotics"
+   ],
+   "topics": [
+    "robot foundation models",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/16/abb-launches-omnicore-robotdriver-for-physical-ai-developers/108826/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "109f28b503a0",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Super Visual Mimic: Learning Perceptive Humanoid Control in Hours",
+   "facts": "Super Visual Mimic is a model-based framework that trains image-conditioned humanoid controllers over rough terrain in a single stage. The authors report it outperforms the PHP baseline on parkour tasks using under 2 GPU-hours versus 41 GPU-hours.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "locomotion"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.23596"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "25930a375b89",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "$Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation",
+   "facts": "Σ0 is a vision-language-action framework that learns interaction and coordination priors from egocentric human videos for humanoid loco-manipulation. The authors report 92.8% success across six SIMPLE tasks, 8.1 points above the strongest baseline.",
+   "ev": "preprint",
+   "cos": [
+    "UnifoLM"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.23701"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "758699f3e98f",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "product",
+   "head": "SurgForge: A Multi-Physics Simulation and Synthetic Data Platform for Surgical Robot Learning",
+   "facts": "SurgForge is a GPU-accelerated simulation and synthetic-data platform for surgical robot learning, built on the Newton physics engine. It provides over 20 tasks, mainly for the Sentire Surgical System C1000 from Cornerstone Robotics and also supports the dVRK.",
+   "ev": "preprint",
+   "cos": [
+    "Cornerstone Robotics"
+   ],
+   "topics": [
+    "surgical robots",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.23756"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "be1821e48311",
+   "d": "2026-12-15",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "service",
+   "mat": "production",
+   "head": "Saddle Creek deploys Pixmo mobile manipulators for trailer unloading and palletizing",
+   "facts": "Saddle Creek uses identical Pixmo mobile manipulators at its facility to handle both trailer unloading and palletization. The Robot Report describes the robots as a flexible robotic labor pool.",
+   "ev": "",
+   "cos": [
+    "Saddle Creek",
+    "Pixmo"
+   ],
+   "topics": [
+    "warehouse robots",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "The Robot Report",
+     "u": "https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8a422922def2",
+   "d": "2026-12-15",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "service",
+   "mat": "production",
+   "head": "Boston Dynamics works with Veho on Spot for last-mile delivery",
+   "facts": "Boston Dynamics says it is working with Veho on last-mile delivery, with human delivery drivers working alongside its Spot robot. The article describes the collaboration but gives no figures.",
+   "ev": "",
+   "cos": [
+    "Boston Dynamics",
+    "Veho"
+   ],
+   "topics": [
+    "delivery robots",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "The Robot Report",
+     "u": "https://www.therobotreport.com/human-delivery-drivers-are-showing-spot-the-way/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "26f40c66d8e3",
+   "d": "2026-12-15",
+   "type": "article",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Hugging Face runs 1.51B-parameter Ash-Droid arm model on 8 GB Jetson",
+   "facts": "Hugging Face says its Ash-Droid model, at 1.51B parameters, runs on-board a Jetson Orin Nano Super (8 GB) to control a real SO-101 arm. The arm performed two tasks learned in simulation, with no real teleoperation.",
+   "ev": "",
+   "cos": [
+    "Hugging Face"
+   ],
+   "topics": [
+    "robot foundation models",
+    "robot learning",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face",
+     "u": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a1ddfe735fb2",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
+   "facts": "HWM-0 is a unified world model that jointly models embodied understanding, world prediction and action prediction. Its technical report says a single checkpoint performs competitively across five robot benchmarks without benchmark-specific post-training.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot benchmarks",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.24933"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "929ac98d46dc",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations",
+   "facts": "EgoTrack is a framework for learning humanoid loco-manipulation from egocentric human demonstrations, pretraining a 6B-parameter world action model on 308K rendered episodes. On three Unitree G1 tasks it reached a 63.2% mean process success rate versus 32.9% for teleoperation alone.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot learning",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.25410"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1879731d7b2f",
+   "d": "2026-12-14",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "vehicles",
+   "mat": "production",
+   "head": "Kodiak starts daily driverless truck freight for IKEA on Texas highway",
+   "facts": "The company says one truck runs without a human aboard between Dallas and Houston, a 219-mile route first driven driverless December 5. It plans five driverless highway trucks by the end of 2026.",
+   "ev": "company claim",
+   "cos": [
+    "Kodiak",
+    "IKEA"
+   ],
+   "topics": [
+    "self-driving trucks"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"
+    },
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/15/kodiak-begins-daily-driverless-trucking-service-for-ikea-in-texas/108697/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "25004450e36d",
+   "d": "2026-12-14",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "service",
+   "mat": "production",
+   "head": "FedEx uses AI-powered robots to load and unload packages during holidays",
+   "facts": "The Robot Report says FedEx is using AI-powered robots to load and unload packages in its facilities during the holiday season.",
+   "ev": "",
+   "cos": [
+    "FedEx"
+   ],
+   "topics": [
+    "warehouse robots"
+   ],
+   "src": [
+    {
+     "n": "The Robot Report",
+     "u": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0ed62e2ccbf2",
+   "d": "2026-12-12",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "research",
+   "head": "CurrentDojo benchmark tests eight frontier LLMs on real humanoids and dexterous hands",
+   "facts": "The benchmark spans 18 tasks on four robot platforms with over 1,000 scored trials. Gemini 4 Neon led the fixed-base bimanual robot at 64.4% mean progress; Astra ranked first on every humanoid and dexterous-hand task.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot benchmarks",
+    "robot hands",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.19531"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "CurrentDojo",
+     "system": "Gemini 4 Neon",
+     "value": 64.4,
+     "unit": "% mean progress (fixed-base bimanual robot)"
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "be666fe1a65f",
+   "d": "2026-12-12",
+   "type": "company",
+   "tier": "also",
+   "stage": "service",
+   "mat": "product",
+   "head": "Hyprlabs shows Roobot delivery robot, says each delivery costs about 20 cents",
+   "facts": "Hyprlabs unveiled Roobot, a sidewalk delivery robot with large tires that carried a salad to a table at a San Francisco event. The company says each delivery costs it about 20 cents and that it charges no customer delivery fee.",
+   "ev": "",
+   "cos": [
+    "Hyprlabs"
+   ],
+   "topics": [
+    "delivery robots"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "87fab846f764",
+   "d": "2026-12-11",
+   "type": "funding",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "product",
+   "head": "LatentWorlds raises $31 million seed round for robotics data infrastructure",
+   "facts": "The Delft and Zurich company builds a platform for data collection, dataset creation, model training and evaluation for robotics. Northzone led the oversubscribed round; funds go to international expansion, products, hiring and a San Francisco office in 2027.",
+   "ev": "reported",
+   "cos": [
+    "LatentWorlds"
+   ],
+   "topics": [
+    "robot training data",
+    "robot funding"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/11/latentworlds-raises-31-million-to-build-data-infrastructure-for-physical-ai/108546/"
+    }
+   ],
+   "scores": [],
+   "amt": 31,
+   "round": "Seed",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "dfa3f59d343f",
+   "d": "2026-12-11",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+   "facts": "OpenSauce is a framework and sharing platform in which coding agents distill robot experience into task skills that another agent adapts to new robots without new data or retraining. The authors report higher test success and lower adaptation time and token use than developing from scratch.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot learning",
+    "robot benchmarks"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.17072"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 80
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9fa2bf872725",
+   "d": "2026-12-11",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+   "facts": "Lento 1.0 is an open-weight robot-use agent built on Qwen3.8-27B, trained by closed-loop supervised fine-tuning on 6.6k simulation trajectories without RL or real-robot data. The paper reports it runs at a minimal-complete interface regime for real-time control.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.18627"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 60
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a9cc907e119b",
+   "d": "2026-12-11",
+   "type": "company",
+   "tier": "also",
+   "stage": "drones",
+   "mat": "production",
+   "head": "Texas A&M and Near Earth Autonomy to field two autonomous Black Hawks for firefighting",
+   "facts": "Texas A&M University System and Near Earth Autonomy plan to develop and field two optionally piloted Black Hawk helicopters for wildfire response. The work is part of the university system's SAFER Texas program, announced December 11, 2026.",
+   "ev": "",
+   "cos": [
+    "Texas A&M University System",
+    "Near Earth Autonomy"
+   ],
+   "topics": [
+    "drones",
+    "military robots"
+   ],
+   "src": [
+    {
+     "n": "DroneLife",
+     "u": "https://dronelife.com/2026/12/11/autonomous-firefighting-helicopters-texas-am-near-earth/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "17a4f1f7b3b9",
+   "d": "2026-12-11",
+   "type": "launch",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Helm.ai launches Open Box physical AI software for vehicles and industrial robots",
+   "facts": "Helm.ai has launched Open Box, a physical AI software offering that lets companies adapt its perception, driving and simulation software to their own vehicles, machines and robots using their own data. Customers retain ownership of their data, the company says.",
+   "ev": "",
+   "cos": [
+    "Helm.ai"
+   ],
+   "topics": [
+    "robot foundation models",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/11/helm-ai-launches-open-box-physical-ai-software-platform/108474/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ae5912178a99",
+   "d": "2026-12-11",
+   "type": "launch",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Memories.ai launches five video labeling models for robot training data",
+   "facts": "Memories.ai has introduced Memories Replay, five vision models that label first-person video for robot training. The company says its action-labeling model matches GPT-6 Astra accuracy on its long-video benchmark at approximately 270 times lower cost and 100 times faster on a single Nvidia H200.",
+   "ev": "",
+   "cos": [
+    "Memories.ai",
+    "1X"
+   ],
+   "topics": [
+    "robot training data",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/11/memories-ai-launches-video-labeling-models-for-robot-training/108531/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8cdb5b8bf896",
+   "d": "2026-12-11",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "service",
+   "mat": "production",
+   "head": "DHL, Oxa and Applied EV validate autonomous baggage robots at Heathrow Airport",
+   "facts": "DHL Supply Chain, Oxa and Applied EV announced the next phase of an autonomous logistics program at Heathrow, validating Applied EV's electric Blanc Robot with Oxa driving technology in live airside conditions. The companies say this is further validation, not a full commercial rollout.",
+   "ev": "",
+   "cos": [
+    "DHL Supply Chain",
+    "Oxa",
+    "Applied EV"
+   ],
+   "topics": [
+    "delivery robots",
+    "robotaxis"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/11/dhl-oxa-and-applied-ev-advance-autonomous-baggage-handling-at-heathrow/108583/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c7fc2a75f417",
+   "d": "2026-12-10",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+   "facts": "PyRUA-Coder 1.0 is an open 27B robot-use agent trained in simulation that uses code-based actions and residual contextual reasoning. The authors report about 1 s per inference turn and 57.1% success on RoboTwin 2.0.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.17172"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 101
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8a36ce2d7a78",
+   "d": "2026-12-10",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Live Imitation: Robot Learning in Minutes",
+   "facts": "Live imitation updates the policy concurrently with intervention collection, starting from a random initialization with no offline data. The authors report 88 to 100% success on seven of nine real-world bimanual tasks in 17 to 40 minutes.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot learning",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.16126"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e16e6092bc93",
+   "d": "2026-12-10",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback",
+   "facts": "TrackBack is a lightweight module that backpropagates closed-loop tracking through a differentiable world model to refine joint commands of humanoid motions recovered from monocular video. The authors report improved executed root tracking at millisecond latency.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.16392"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "169582d209a4",
+   "d": "2026-12-10",
+   "type": "launch",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Augment Data launches egocentric video of factory and job-site work for physical AI",
+   "facts": "Augment Data offers recorded first-person video of skilled work from factories, workshops and job sites, as egocentric training data for physical AI.",
+   "ev": "",
+   "cos": [
+    "Augment Data"
+   ],
+   "topics": [
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "YC Launches",
+     "u": "https://www.ycombinator.com/launches/ZXB-augment-data-first-person-video-of-real-skilled-work-recorded-to-your-spec"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9823967890fd",
+   "d": "2026-12-10",
+   "type": "paper",
+   "tier": "also",
+   "stage": "drones",
+   "mat": "research",
+   "head": "CTU researchers target 350 km/h autonomous drone that can also hover",
+   "facts": "CTU researchers aim to build an autonomous drone reaching 350 km/h that can also hover, designing airframe and autonomy together. It is one of five projects funded under the university's INFC programme, up to €245,000 per team.",
+   "ev": "",
+   "cos": [
+    "CTU"
+   ],
+   "topics": [
+    "drones"
+   ],
+   "src": [
+    {
+     "n": "DroneLife",
+     "u": "https://dronelife.com/2026/12/10/high-speed-autonomous-drones-czech-research/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "fc7323444bf2",
+   "d": "2026-12-10",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+   "facts": "CanonMimic maps observations, actions and body descriptions into a canonical interface for zero-shot motion tracking across humanoids. The authors report 94.4% zero-shot tracking success on 16 unseen humanoids, versus 69.9% for a morphology-conditioned baseline.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.17317"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "75c0421a4ebb",
+   "d": "2026-12-09",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Dataset as Policy: Generalizing Dexterity through Agentic Composition",
+   "facts": "Dataset as Policy (DaP) has a coding agent compose contact motions from human teleoperation demonstrations into programs for new tasks. The authors report 80% success on real-robot trials, versus 18% without contact snippets and 0% for a fine-tuned VLA.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot hands",
+    "robot learning",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.14378"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3aec996d7629",
+   "d": "2026-12-09",
+   "type": "company",
+   "tier": "also",
+   "stage": "service",
+   "mat": "production",
+   "head": "Logic wins about $1 million US Defense Logistics Agency warehouse robotics contract",
+   "facts": "Logic says it won an approximately $1 million, 12-month Phase II SBIR contract from the US Defense Logistics Agency to develop and test its autonomous warehouse robots and LINK software. The company says work is under way.",
+   "ev": "",
+   "cos": [
+    "Logic"
+   ],
+   "topics": [
+    "warehouse robots",
+    "military robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/09/logic-wins-1-million-defense-logistics-contract-for-warehouse-robotics/108353/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "574f614131e5",
+   "d": "2026-12-09",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "drones",
+   "mat": "production",
+   "head": "GOLDBECK SOLAR gets UK approval for remote BVLOS drone-in-a-box solar inspections",
+   "facts": "GOLDBECK SOLAR says it received UK approval to fly autonomous inspection drones remotely and beyond visual line of sight at solar farms. The drone-in-a-box system has flight time of up to 45 minutes and a range of about 10 km.",
+   "ev": "",
+   "cos": [
+    "GOLDBECK SOLAR"
+   ],
+   "topics": [
+    "drones"
+   ],
+   "src": [
+    {
+     "n": "DroneLife",
+     "u": "https://dronelife.com/2026/12/09/goldbeck-solar-secures-uk-approval-for-drone-in-a-box-solar-inspections/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "16bec2e63441",
+   "d": "2026-12-09",
+   "type": "launch",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "product",
+   "head": "Hyperhands unveils 37-DoF pin-free tendon-driven F1 bionic hand at GITEX",
+   "facts": "Hyperhands, founded July 2026, unveiled its F1 tendon-driven bionic dexterous hand with 37 degrees of freedom at GITEX Global 2026 in Dubai. The company describes the hand as having a pin-free joint architecture.",
+   "ev": "",
+   "cos": [
+    "Hyperhands"
+   ],
+   "topics": [
+    "robot hands"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/09/hyperhands-unveils-worlds-first-pin-free-bionic-dexterous-robotic-hand/107744/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "bd84626e21c2",
+   "d": "2026-12-08",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "service",
+   "mat": "production",
+   "head": "Amazon tests stair-climbing delivery robots for customer packages in Austin, Texas",
+   "facts": "The four-legged robots on wheels have some stair-climbing capability and operate under human supervision during testing. Amazon describes small-scale experiments and envisions the robots working alongside human delivery workers.",
+   "ev": "company claim",
+   "cos": [
+    "Amazon"
+   ],
+   "topics": [
+    "delivery robots"
+   ],
+   "src": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "cc3b6f6fa9a1",
+   "d": "2026-12-08",
+   "type": "launch",
+   "tier": "main",
+   "stage": "vehicles",
+   "mat": "product",
+   "head": "Oxa's autonomous terminal tractor gets TÜV SÜD functional safety certification",
+   "facts": "Oxa says it is the first TÜV SÜD-certified machine using physical AI for safety functions such as collision avoidance. Designed for ports and industrial yards, it will be available under the EU Machinery Regulation from January 20, 2027.",
+   "ev": "company claim",
+   "cos": [
+    "Oxa",
+    "TÜV SÜD"
+   ],
+   "topics": [
+    "robot safety",
+    "warehouse robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/08/oxa-gains-tuv-sud-safety-certification-for-autonomous-terminal-tractor-using-physical-ai/108320/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5279557a6b32",
+   "d": "2026-12-08",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "drones",
+   "mat": "production",
+   "head": "Seneca AI firefighting drones to be deployed by California and Colorado fire departments",
+   "facts": "Article reports that Seneca's AX-1 AI drones, with Nvidia chips, will be deployed by California and Colorado fire departments in the coming months. The Orange County Fire Authority is acquiring a five-drone strike team for the 2027 season.",
+   "ev": "",
+   "cos": [
+    "Seneca",
+    "Nvidia",
+    "Orange County Fire Authority"
+   ],
+   "topics": [
+    "drones",
+    "military robots"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/west/2026/12/08/894776.htm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5eb86e60548b",
+   "d": "2026-12-08",
+   "type": "launch",
+   "tier": "also",
+   "stage": "service",
+   "mat": "product",
+   "head": "XTEND launches XOS Command, a tactical AI device to unify robots and sensors",
+   "facts": "XTEND launched XOS Command, a ruggedized tactical AI device built on its XOS operating system and NVIDIA Jetson. The company says it unifies robots, sensors and AI tools under one control environment and supports other manufacturers' robots.",
+   "ev": "",
+   "cos": [
+    "XTEND",
+    "NVIDIA"
+   ],
+   "topics": [
+    "military robots",
+    "robot parts and sensors"
+   ],
+   "src": [
+    {
+     "n": "DroneDJ",
+     "u": "https://dronedj.com/2026/12/07/xtend-xos-command-ai-remote/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a5819bd1f648",
+   "d": "2026-12-08",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search",
+   "facts": "Paper presents Motion Atlas, a zero-shot humanoid controller that uses execution-aware graph search. The authors report 89% versus 69% for BFM-Zero on paper-specified rewards and deployment on a Unitree G1.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot learning",
+    "locomotion"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.12968"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "192d85b82066",
+   "d": "2026-12-08",
+   "type": "article",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "KiriSense develops models predicting tactile sensor signals to anticipate robot grip slip",
+   "facts": "KiriSense developed machine learning models that predict changes in its camera-free tactile sensor signals over short horizons, so robots could anticipate slipping. The company says it is in discussions on commercial uses in food, logistics and other areas.",
+   "ev": "",
+   "cos": [
+    "KiriSense"
+   ],
+   "topics": [
+    "robot parts and sensors",
+    "robot hands",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/08/kirisense-develops-predictive-tactile-intelligence-for-robots/108275/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e45f4bd515c7",
+   "d": "2026-12-08",
+   "type": "paper",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "WholeDex: Hand Pose as an Interface for Whole-Body Dexterous Interaction Generation from Human Videos",
+   "facts": "Paper presents WholeDex, which builds whole-body dexterous manipulation references from monocular human videos using grasp geometry. In preliminary simulation on Unitree G1, it reduces penetration and tracking errors versus GRAIL.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "robot manipulation",
+    "robot hands",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.13359"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "797744941449",
+   "d": "2026-12-08",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "VAGA: Towards Scalable Subtask Supervision for Robot Foundation Models",
+   "facts": "Proposes VAGA, which detects changes in robot body-part motion to localize action boundaries, then uses a VLM to group them into subtasks. Experiments on VAGA-Bench and downstream tasks show improved temporal annotation quality.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot training data",
+    "robot foundation models",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.13611"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "bc8bf6c91356",
+   "d": "2026-12-08",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Proprioceptive Generalist Humanoid Skateboarding Trick Lines Distilled from Reference-Free Specialist RL Trick Policies",
+   "facts": "Presents a pipeline that trains specialist RL policies for ollies, kickflips, pop shove-its and manuals, then distills them into a proprioceptive generalist policy that rides trick lines. Demonstrated in MuJoCo simulation on the Unitree G1.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "humanoid robots",
+    "locomotion",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.13867"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "639486f9579d",
+   "d": "2026-12-07",
+   "type": "launch",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Spirit AI releases open-source Spirit v1.8 robot foundation model",
+   "facts": "The company says it had lower prediction error with 500 hours of pretraining data than v1.5 with 5,000 hours. After adaptation fine-tuning, it scored 40.4 percent zero-shot success across 66 unseen task scenarios.",
+   "ev": "company claim",
+   "cos": [
+    "Spirit AI"
+   ],
+   "topics": [
+    "robot foundation models",
+    "robot training data",
+    "home robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/07/spirit-ai-releases-open-source-model-to-improve-robot-learning-efficiency/108208/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ce0f51daac3d",
+   "d": "2026-12-07",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "vehicles",
+   "mat": "production",
+   "head": "Tensor begins series production of Level 4 Robocar at VinFast plant in Vietnam",
+   "facts": "The Nvidia-powered car, built for private owners and robotaxi operators, carries five lidars, 17 exterior cameras and six radars. Tensor says first customer deliveries are scheduled for early 2027.",
+   "ev": "company claim",
+   "cos": [
+    "Tensor",
+    "VinFast",
+    "Nvidia"
+   ],
+   "topics": [
+    "robotaxis"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/07/tensor-begins-production-of-nvidia-powered-autonomous-car-at-vinfast-factory/108249/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4e5dff84fd0f",
+   "d": "2026-12-07",
+   "type": "paper",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "research",
+   "head": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "facts": "Paper presents Seoul Drive Model, a programmable driving world model that couples a city-scale traffic simulation with video generation to answer what-if questions about Seoul's streets and traffic.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot simulation",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.11222"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 122
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "aa6df7e9f23d",
+   "d": "2026-12-07",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention",
+   "facts": "Paper introduces WE-Dream, a 16B-parameter humanoid world-action model pretrained on up to 10k hours of human egocentric video. The authors say it outperforms the strongest baseline by 42.2, 51.7 and 65.0 points on ID, L1 and L2 on a real Unitree G1 benchmark.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.10741"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4ae6b5440796",
+   "d": "2026-12-07",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception",
+   "facts": "Paper presents a humanoid system that performs skateboard tricks using only onboard proprioception, with no board pose or vision sensing. It deploys an eight-skill repertoire on a real robot.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning",
+    "locomotion"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.11084"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b32974cdfbbf",
+   "d": "2026-12-07",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+   "facts": "Paper proposes Humanoid World, a sim-to-real benchmark of 100 loco-manipulation tasks in 50 scenes reconstructed from real spaces. The authors say tested imitation, VLA and world action policies struggle with long-horizon and dexterous tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot benchmarks",
+    "humanoid robots",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.11498"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4e27d17f0cc5",
+   "d": "2026-12-07",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "HumanoidDojo: A Comprehensive Humanoid Loco-Manipulation Benchmark for Whole-Body Coordination and Long-Horizon Tasks",
+   "facts": "Paper introduces HumanoidDojo, a humanoid loco-manipulation benchmark with four evaluation settings covering long-horizon, dexterous, tactile and real-world tasks. The authors benchmark VLA, WAM and agentic policies on it.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot benchmarks",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.11989"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6927cbc3b885",
+   "d": "2026-12-07",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies",
+   "facts": "Paper presents RoboCommons, a language-driven harness that turns user-specified behaviors into verified executable manipulation tasks and stores them in a shared repository. The authors report 98.5% correctness among accepted tasks and a 35,000-episode policy evaluation.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot benchmarks",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.12064"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f96b40864db5",
+   "d": "2026-12-07",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids",
+   "facts": "Paper presents LISMO, which gives a frozen voice language model a controllable whole body for avatars and humanoid robots. The authors say it halves upper-body velocity Fréchet distance versus the closest baseline (6.0 vs. 14.0).",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.12202"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ad47655ce588",
+   "d": "2026-12-06",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "production",
+   "head": "Saildrone completes three-month Arctic mission with 10-meter Voyager vessel",
+   "facts": "Saildrone says its 10-meter Voyager unmanned surface vehicle completed a three-month Arctic mission with NOAA, travelling about 3,600 nautical miles and crossing the Arctic Circle for the first time.",
+   "ev": "",
+   "cos": [
+    "Saildrone",
+    "NOAA"
+   ],
+   "topics": [
+    "robot parts and sensors"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/06/saildrone-completes-three-month-arctic-mission-with-autonomous-surface-vessel/108137/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b5aa9079edfa",
+   "d": "2026-12-06",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model",
+   "facts": "The paper proposes retargeting both human hand motion and the sound it makes to a dexterous robot hand, using an acoustic world model to predict the sound of robot contacts.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "robot hands"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.09437"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2e9c10cbb8aa",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Who Moved the Robot? Humanoid Datasets Remember Their Operators",
+   "facts": "The paper reports that retargeted Unitree G1 humanoid trajectories from 522 operators support operator re-identification at 97.2% Top-1, and introduces UNVEIL, a graph network that measures this leakage.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot training data",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08583"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "521bf082fd86",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense",
+   "facts": "The paper describes an end-to-end visuomotor policy, trained without reference motions, that evades and recovers from 96.8% of punches in simulation and 76% when deployed zero-shot on a Unitree G1.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08611"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "617c8b301024",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports",
+   "facts": "The paper proposes Ball-Conditioned Motion Prior (BaMP), which learns ball-dependent stroke patterns from match videos. The authors report it achieves the highest task score among evaluated methods in four racket sports.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08939"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6d0f1e60c24c",
+   "d": "2026-12-05",
+   "type": "post",
+   "tier": "also",
+   "stage": "drones",
+   "mat": "research",
+   "head": "Author gives Claude a $100 drone and written instructions",
+   "facts": "A post on oleksgorpynich.com describes giving Claude a $100 drone and a set of instructions.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "drones"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50778976"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 333
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "75234e2e1865",
+   "d": "2026-12-04",
+   "type": "funding",
+   "tier": "main",
+   "stage": "drones",
+   "mat": "product",
+   "head": "Cargo drone maker Elroy Air goes public via SPAC, raising about $175 million",
+   "facts": "Its Chaparral hybrid-electric VTOL aircraft is designed to carry more than 500 pounds up to 450 miles. Production is planned to begin in late 2026 with Kratos, targeting one aircraft per week in 2027.",
+   "ev": "reported",
+   "cos": [
+    "Elroy Air",
+    "Kratos"
+   ],
+   "topics": [
+    "drones",
+    "robot funding"
+   ],
+   "src": [
+    {
+     "n": "DroneLife",
+     "u": "https://dronelife.com/2026/12/04/heavy-cargo-drones-elroy-air-public-investment/"
+    }
+   ],
+   "scores": [],
+   "amt": 175,
+   "round": "PIPE",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "579427df4eb1",
+   "d": "2026-12-04",
+   "type": "funding",
+   "tier": "main",
+   "stage": "hands",
+   "mat": "research",
+   "head": "Flexoo secures about €2.4 million to develop tactile sensing for robots",
+   "facts": "The non-dilutive Sprind funding supports Reflex, combining printed sensors and edge processing; it could reach €7.2 million. Flexoo reports Siemens evaluations where adding touch to vision cut failed picking attempts by 64 percent.",
+   "ev": "company claim",
+   "cos": [
+    "Flexoo"
+   ],
+   "topics": [
+    "robot parts and sensors",
+    "robot manipulation",
+    "robot funding"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/04/flexoo-secures-e2-4-million-to-advance-tactile-intelligence-for-robots/108101/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "70725b2a2d4c",
+   "d": "2026-12-04",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour",
+   "facts": "The paper proposes Adversarial Force Priors, which add a full-body contact-force interaction prior to kinematic motion priors so a humanoid parkour policy can adapt to obstacles without tracking demonstrations.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.07133"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0a42a99368fb",
+   "d": "2026-12-04",
+   "type": "launch",
+   "tier": "also",
+   "stage": "service",
+   "mat": "product",
+   "head": "Omron opens orders for LD-150 and LD-300 mobile robots with 300 kg payload",
+   "facts": "Omron Robotics has opened orders for the LD-150 and LD-300 autonomous mobile robots, which carry payloads of up to 150 kg and 300 kg, with wireless charging in as little as 18 minutes.",
+   "ev": "",
+   "cos": [
+    "Omron"
+   ],
+   "topics": [
+    "warehouse robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/04/omron-launches-new-generation-of-ld-series-autonomous-mobile-robots/108072/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "64f1a2ea94d4",
+   "d": "2026-12-03",
+   "type": "funding",
+   "tier": "main",
+   "stage": "service",
+   "mat": "product",
+   "head": "Olivaw raises seed round led by b2venture to coordinate mixed robot fleets",
+   "facts": "The Munich startup's vendor-neutral platform connects robots from more than 20 manufacturers with elevators, doors and building systems. It says it has paying customers across airports, hospitals and hotel chains in several European countries.",
+   "ev": "company claim",
+   "cos": [
+    "Olivaw"
+   ],
+   "topics": [
+    "robot funding"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/03/olivaw-raises-seed-funding-to-coordinate-commercial-robot-fleets-and-building-infrastructure/107853/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "123a6967c37a",
+   "d": "2026-12-03",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "service",
+   "mat": "production",
+   "head": "Boston Dynamics says Stretch robots have autonomously unloaded more than 50 million boxes",
+   "facts": "The company says its warehouse fleet now unloads about 800,000 cases a week across North America and Europe. Customers include DHL, Gap, Maersk and Puma; Stretch handles boxes up to 50 pounds.",
+   "ev": "company claim",
+   "cos": [
+    "Boston Dynamics"
+   ],
+   "topics": [
+    "warehouse robots",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/03/boston-dynamics-says-its-stretch-robots-have-autonomously-unloaded-50-million-boxes/107991/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5e0c9860a124",
+   "d": "2026-12-03",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "humanoids",
+   "mat": "product",
+   "head": "Asylon wins Air Force contract to add Agility's Digit humanoid to aircraft inspections",
+   "facts": "The companies aim to cut inspection task completion times by up to 50 percent.",
+   "ev": "company claim",
+   "cos": [
+    "Asylon Robotics",
+    "Agility Robotics"
+   ],
+   "topics": [
+    "humanoid robots",
+    "military robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/03/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-integrate-agilitys-humanoid-robot-into-aircraft-inspections/108014/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8a97a98fe72b",
+   "d": "2026-12-03",
+   "type": "article",
+   "tier": "also",
+   "stage": "drones",
+   "mat": "research",
+   "head": "Palladyne AI simulates 300 drones coordinating under jamming and aircraft losses",
+   "facts": "Palladyne AI says its SwarmOS software coordinated 300 simulated drones, each running the software independently, to search for and track moving targets while adapting to aircraft losses and jamming. The company calls it an internal record.",
+   "ev": "",
+   "cos": [
+    "Palladyne AI"
+   ],
+   "topics": [
+    "drones",
+    "military robots"
+   ],
+   "src": [
+    {
+     "n": "DroneDJ",
+     "u": "https://dronedj.com/2026/12/02/palladyne-ai-swarmos-autonomous-drones/"
+    },
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/03/palladyne-ai-tests-autonomous-collaboration-of-300-drones-in-simulation/108000/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e45a1a6263f6",
+   "d": "2026-12-03",
+   "type": "article",
+   "tier": "also",
+   "stage": "drones",
+   "mat": "research",
+   "head": "UC Riverside gets $3.8 million federal grant for drone crash response system",
+   "facts": "The University of California, Riverside received $3.8 million in federal funding for a drone-based emergency response system for car crashes. The project combines automated crash detection, drones as first responders and medical supply delivery.",
+   "ev": "",
+   "cos": [
+    "UC Riverside"
+   ],
+   "topics": [
+    "drones",
+    "robot funding"
+   ],
+   "src": [
+    {
+     "n": "DroneLife",
+     "u": "https://dronelife.com/2026/12/03/drones-car-crash-response-uc-riverside/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4b70824a7e94",
+   "d": "2026-12-03",
+   "type": "launch",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "product",
+   "head": "LG to unveil bipedal CLOiD humanoid robot at CES 2027 on January 5",
+   "facts": "LG Electronics will unveil a bipedal version of its CLOiD humanoid robot at CES 2027 on January 5. It has not disclosed technical specifications, capabilities, availability or pricing.",
+   "ev": "",
+   "cos": [
+    "LG Electronics"
+   ],
+   "topics": [
+    "humanoid robots",
+    "home robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/03/lg-to-unveil-bipedal-humanoid-robot-cloid-at-ces-2027/107985/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b579640cdd63",
+   "d": "2026-12-03",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts",
+   "facts": "LoopEngine is a recursive post-training framework that improves a generalist robot policy from successful and failed rollouts using only binary task results. The paper reports consistent gains in simulation and real-world tests.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot learning",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.06147"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5bc0b2ee0257",
+   "d": "2026-12-03",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+   "facts": "Ψ0.1 is a hybrid humanoid foundation model pairing an image world model with a VLA planner to steer loco-manipulation. The paper says it enables up to five minutes of autonomous execution on long-horizon tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.06431"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9d9e4641c8a8",
+   "d": "2026-12-03",
+   "type": "company",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "product",
+   "head": "PlusAI and T2 sign deal to bring Level 4 autonomous trucks to Japan",
+   "facts": "PlusAI says T2, a Japanese trucking company backed by Mitsui, will license its HyperFoundry platform and SuperDrive software to bring Level 4 autonomous trucks to Japan.",
+   "ev": "",
+   "cos": [
+    "PlusAI",
+    "T2"
+   ],
+   "topics": [
+    "self-driving trucks"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/03/plusai-and-t2-partner-to-bring-level-4-autonomous-trucks-to-japan/107988/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0ce81dfd9395",
+   "d": "2026-12-03",
+   "type": "launch",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "product",
+   "head": "Sea Machines unveils kit to convert existing vessels into unmanned boats",
+   "facts": "Sea Machines has unveiled the Marine Fly-Away Kit, which it says converts existing vessels into unmanned surface vessels within a day, aimed at military operators.",
+   "ev": "",
+   "cos": [
+    "Sea Machines"
+   ],
+   "topics": [
+    "military robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/03/sea-machines-unveils-autonomy-kit-to-convert-existing-vessels-into-unmanned-craft/108009/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d77173845862",
+   "d": "2026-12-03",
+   "type": "article",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "product",
+   "head": "Kodiak AI publishes 2026 safety self-assessment ahead of driverless highway launch",
+   "facts": "Kodiak AI has published its 2026 Voluntary Safety Self-Assessment for the Kodiak Driver, which it says covers and goes beyond NHTSA's voluntary guidance, before planned driverless highway trucking.",
+   "ev": "",
+   "cos": [
+    "Kodiak AI"
+   ],
+   "topics": [
+    "self-driving trucks",
+    "robot safety"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/03/kodiak-ai-publishes-safety-report-ahead-of-driverless-highway-operations/108012/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5748f930f5fb",
+   "d": "2026-12-03",
+   "type": "launch",
+   "tier": "also",
+   "stage": "service",
+   "mat": "product",
+   "head": "Minimal launches Bot autonomous delivery vehicle, trials planned for 2027",
+   "facts": "Minimal has launched Bot, a compact autonomous electric delivery vehicle for public roads, built in its London factory.",
+   "ev": "",
+   "cos": [
+    "Minimal"
+   ],
+   "topics": [
+    "delivery robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/03/minimal-launches-autonomous-delivery-vehicle-built-in-london-and-trained-on-uk-national-ai-supercomputer/108022/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ab8a66f3d325",
+   "d": "2026-12-02",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "vehicles",
+   "mat": "production",
+   "head": "Motional launches fully driverless robotaxi service in Las Vegas through Uber",
+   "facts": "The Hyundai-majority-owned company offers rides in autonomous Ioniq 5 vehicles that riders hail in the Uber app. GlobalData says fares match conventional ride-hailing, making operating costs and fleet utilization key tests of viability.",
+   "ev": "reported",
+   "cos": [
+    "Motional",
+    "Uber",
+    "Hyundai"
+   ],
+   "topics": [
+    "robotaxis"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+    },
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/10/motionals-las-vegas-robotaxi-launch-puts-driverless-economics-to-the-test/108466/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "84c05d0ac9e8",
+   "d": "2026-12-02",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+   "facts": "EmbodiVerse is an open-source benchmark of 1,000 tasks spanning 143 embodiments, built with a real-to-sim pipeline. It adds sensor and actuator faults, and the authors say frontier models struggle with precise contact control.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot benchmarks",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.04362"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 83
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "31ea5eea8c74",
+   "d": "2026-12-02",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "DexUnison: A Benchmark and Automated Data Engine for Dexterous Manipulation",
+   "facts": "DexUnison is a simulation benchmark of 100 tabletop dexterous-hand tasks with demonstrations, executable environments and evaluators. The DexFactory data engine uses Code-as-Policy and reference-guided RL to generate them.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot hands",
+    "robot benchmarks",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.03165"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0d0166c706d5",
+   "d": "2026-12-02",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control",
+   "facts": "Researchers present a learning framework for a 24-DoF humanoid that selects among three stroke skills and controls where the shuttle lands. On a real robot it sustained human-robot rallies exceeding 40 hits.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.03794"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7d1b04b90659",
+   "d": "2026-12-01",
+   "type": "paper",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "research",
+   "head": "MolinX releases open-weight Neso robot-control models in 27B and 4B sizes",
+   "facts": "The models turn instructions, camera images and robot state into arm commands. The authors report 70.6% success for Neso-27B on LIBERO-Spatial simulation, but only 12 of 40 trials on physical OpenArm hardware.",
+   "ev": "preprint",
+   "cos": [
+    "MolinX"
+   ],
+   "topics": [
+    "robot foundation models",
+    "robot manipulation",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/15/molinx-releases-neso-robot-control-models-dataset-and-code/108702/"
+    },
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.02557"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "LIBERO-Spatial",
+     "system": "Neso-27B",
+     "value": 70.6,
+     "unit": "%"
+    },
+    {
+     "benchmark": "LIBERO-Spatial",
+     "system": "Neso-4B",
+     "value": 71.6,
+     "unit": "%"
+    },
+    {
+     "benchmark": "LIBERO-Plus",
+     "system": "Neso-27B",
+     "value": 67.8,
+     "unit": "%"
+    },
+    {
+     "benchmark": "LIBERO-PRO",
+     "system": "Neso-27B",
+     "value": 68.2,
+     "unit": "%"
+    },
+    {
+     "benchmark": "RoboDojo",
+     "system": "Neso-27B",
+     "value": 60,
+     "unit": "%"
+    }
+   ],
+   "major": false,
+   "sig": {
+    "up": 48
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "63082654be56",
+   "d": "2026-12-01",
+   "type": "article",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Hugging Face report: robotics is platform's second most popular dataset type in 2026",
+   "facts": "Hugging Face's semi-annual State of Open Source report says robotics data trails only text generation on the platform. Thousands of people are posting telemetry from their own robots, usable to train physical AI models.",
+   "ev": "reported",
+   "cos": [
+    "Hugging Face"
+   ],
+   "topics": [
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "01826bbc2152",
+   "d": "2026-12-01",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "production",
+   "head": "MAN begins offering public rides on autonomous electric bus in Munich",
+   "facts": "MAN Truck & Bus has begun offering members of the public rides on an autonomous electric MAN Lion's City 12 E bus in Munich. It is testing integration with MVG, SWM and ADASTEC.",
+   "ev": "",
+   "cos": [
+    "MAN Truck & Bus",
+    "MVG",
+    "SWM",
+    "ADASTEC"
+   ],
+   "topics": [
+    "robotaxis"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/01/man-takes-autonomous-buses-onto-munichs-streets-as-public-transport-faces-a-technological-turning-point/107882/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "05d1093c64e6",
+   "d": "2026-12-01",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "LocoMan: A Large-Scale Dataset and Benchmark for Whole-Body Humanoid Loco-Manipulation",
+   "facts": "LocoMan is a dataset and benchmark of 121 whole-body humanoid loco-manipulation tasks, with 14,510 teleoperated demonstration trajectories totaling 42.37 hours. The authors report zero-shot sim-to-real transfer on corresponding tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot training data",
+    "humanoid robots",
+    "robot benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.01678"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "76a653f7c943",
+   "d": "2026-12-01",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
+   "facts": "PoolBot is a hierarchical humanoid framework combining a shot planner with RL walking and striking policies on a simulated Unitree G1. The full system clears all eight object balls in 79.1% of 512 held-out random layouts.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot manipulation",
+    "locomotion"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.01696"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "fa6f87fbc521",
+   "d": "2026-12-01",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "MIT and CMU researchers propose Workspace Models for robot memory of past observations",
+   "facts": "Researchers at MIT CSAIL and Carnegie Mellon University describe Workspace Models, which use offline VLM reasoning to train a smaller module that lets robot arms plan moves in milliseconds.",
+   "ev": "",
+   "cos": [
+    "MIT CSAIL",
+    "Carnegie Mellon University"
+   ],
+   "topics": [
+    "robot learning",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "MIT News",
+     "u": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "cbd0a050011d",
+   "d": "2026-11-30",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "service",
+   "mat": "production",
+   "head": "Sereact, MS Direct and Bestsecret start live dual-arm robot fashion returns processing",
+   "facts": "The robots receive, assess, fold and sort returned items at MS Direct's St. Gallen, Switzerland facility. It is the first stage of a planned 25-station rollout.",
+   "ev": "company claim",
+   "cos": [
+    "Sereact",
+    "MS Direct",
+    "Bestsecret"
+   ],
+   "topics": [
+    "warehouse robots",
+    "robot manipulation",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/30/sereact-ms-direct-and-bestsecret-begin-live-operations-of-dual-arm-robots-for-fashion-returns/107844/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c3fe06df05bb",
+   "d": "2026-11-30",
+   "type": "funding",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Zurich startup Enact Intelligence raises $30 million pre-seed for robot touch",
+   "facts": "Enact Intelligence is working on giving robots a sense of touch. Backers include Yann LeCun, Mistral CEO Arthur Mensch and Hugging Face co-founder Thomas Wolf.",
+   "ev": "reported",
+   "cos": [
+    "Enact Intelligence"
+   ],
+   "topics": [
+    "robot funding",
+    "robot manipulation",
+    "robot parts and sensors"
+   ],
+   "src": [
+    {
+     "n": "MIT Technology Review",
+     "u": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+    }
+   ],
+   "scores": [],
+   "amt": 30,
+   "round": "Pre-seed",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "44ce02a467f6",
+   "d": "2026-11-30",
+   "type": "launch",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Holosoma-Tracker: Open, Reproducible, and Deployable Humanoid Whole-body Tracking",
+   "facts": "Holosoma-Tracker is an open whole-body motion tracker for the Unitree G1, trained on about 850 hours of public motion data. The paper says its global version reduces root drift of local trackers about tenfold under motion capture.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.40248"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8215d13dc2f5",
+   "d": "2026-11-30",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation",
+   "facts": "HUMANO is a benchmark of 100 tasks in eight suites for generalist humanoid loco-manipulation, with 5K in-distribution demonstrations and 30K OOD demonstrations. It includes 17.5K evaluation episodes across seven OOD settings.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot benchmarks",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.41337"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8246472b6066",
+   "d": "2026-11-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Plausible Is Not Executable: What Text-to-Motion Metrics Miss on a Simulated Humanoid Robot",
+   "facts": "Paper testing whether kinematic metrics for text-to-motion generators predict execution by a simulated Unitree G1. Success falls from 87 to 91% for flights under 0.2 s to 23 to 26% for flights of 0.4 s or more.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot benchmarks",
+    "locomotion"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.00551"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7325294f11d4",
+   "d": "2026-11-27",
+   "type": "paper",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Study finds world-action model loses edge over VLA under deployment conditions",
+   "facts": "On a nine-stage two-arm, two-hand task, the world-action model's 1.9 mm accuracy lead vanished with one frame per request. Scored after measured latency (100 vs. 308 ms), the VLA was 4.0 mm more accurate, in offline tests.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot hands",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.37173"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6fbe2bfa0868",
+   "d": "2026-11-27",
+   "type": "company",
+   "tier": "main",
+   "stage": "humanoids",
+   "mat": "product",
+   "head": "XPeng plans January 2027 mass production of Iron humanoid robot",
+   "facts": "The latest Iron has 76 degrees of freedom, including a 21-degree-of-freedom dexterous hand, and more than 1,500 tactile sensing points, according to XPeng. Its three Turing AI chips provide 2,250 trillion operations per second.",
+   "ev": "company claim",
+   "cos": [
+    "XPeng"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot hands"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/27/the-iron-age-xpeng-prepares-for-mass-production-of-its-humanoid-robot/107831/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "eb8c465e350b",
+   "d": "2026-11-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "PIVOT: Learning Cooperative Humanoid Loco-Manipulation in Confined Spaces",
+   "facts": "PIVOT is a learning framework for two humanoid robots to cooperatively carry long objects through confined passages. One centralized policy, trained with simulation, human demonstrations and real-robot data, transports diverse objects through corridors with turns, narrowings and low ceilings.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot manipulation",
+    "locomotion"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.36906"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a5f7402df95b",
+   "d": "2026-11-27",
+   "type": "launch",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "product",
+   "head": "Prensilia launches NH1 Era robotic hand for industrial humanoids and cobots",
+   "facts": "Prensilia has introduced NH1 Era, a robotic hand for humanoid and collaborative robots, unveiled at SPS 2026 in Nuremberg. Its underactuated fingers can carry force sensors for grip-force feedback, aimed at industrial kitting and assembly.",
+   "ev": "",
+   "cos": [
+    "Prensilia"
+   ],
+   "topics": [
+    "robot hands",
+    "robot parts and sensors"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/27/prensilia-launches-new-robotic-hand-for-industrial-humanoids-and-cobots/107822/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "26be35d1c7ab",
+   "d": "2026-11-27",
+   "type": "launch",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Robbyant open-sources LingBot-Map 2.0 and LingBot-Navi for robot mapping and navigation",
+   "facts": "Robbyant has open-sourced LingBot-Map 2.0 and LingBot-Navi, models for robot mapping, spatial memory and navigation. LingBot-Map 2.0 adds Geometric Context Reshaping to correct internal spatial memory without reprocessing images.",
+   "ev": "",
+   "cos": [
+    "Robbyant",
+    "Ant Group"
+   ],
+   "topics": [
+    "robot foundation models",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/27/robbyant-open-sources-ai-models-to-improve-robotic-navigation-and-spatial-memory/107827/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "bc04ed3bf598",
+   "d": "2026-11-26",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "research",
+   "head": "mimic's FLUX-mimic-x beats human teleoperator on speed in PhAIL robot test",
+   "facts": "Positronic Robotics' results show a median 11 seconds per successful task versus 27 for a human teleoperating the same Franka arm. Reliability was lower: 71.2 percent against the human's 94.7 percent.",
+   "ev": "independent test",
+   "cos": [
+    "mimic",
+    "Positronic Robotics",
+    "Runway",
+    "Black Forest Labs"
+   ],
+   "topics": [
+    "robot benchmarks",
+    "robot foundation models",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/26/physical-ai-model-outpaces-human-operator-in-robot-manipulation-tests/107719/"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "PhAIL",
+     "system": "FLUX-mimic-x",
+     "value": 71.2,
+     "unit": "% reliability"
+    },
+    {
+     "benchmark": "PhAIL",
+     "system": "Cosmos3 Nano",
+     "value": 68.7,
+     "unit": "% reliability"
+    },
+    {
+     "benchmark": "PhAIL",
+     "system": "Praxis-1",
+     "value": 65.7,
+     "unit": "% reliability"
+    },
+    {
+     "benchmark": "PhAIL",
+     "system": "GPT-6 Astra",
+     "value": 64.1,
+     "unit": "% reliability"
+    },
+    {
+     "benchmark": "PhAIL",
+     "system": "FLUX 3 Action",
+     "value": 63.7,
+     "unit": "% reliability"
+    },
+    {
+     "benchmark": "PhAIL",
+     "system": "π₀.₅",
+     "value": 55.6,
+     "unit": "% reliability"
+    },
+    {
+     "benchmark": "PhAIL",
+     "system": "GR00T",
+     "value": 54.8,
+     "unit": "% reliability"
+    },
+    {
+     "benchmark": "PhAIL",
+     "system": "MolmoAct2",
+     "value": 47.6,
+     "unit": "% reliability"
+    },
+    {
+     "benchmark": "PhAIL",
+     "system": "G0.5",
+     "value": 42.5,
+     "unit": "% reliability"
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "957f56a853d7",
+   "d": "2026-11-26",
+   "type": "funding",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Lute raises $20 million to give robots a sense of touch",
+   "facts": "Lute develops foundation models combining tactile and visual data; its seed rounds were co-led by OTB Ventures and Forward.one, pre-seed by Credo Ventures and Seedcamp. The company says Lute-0 beat π0.5 in internal tests on five retail manipulation tasks.",
+   "ev": "company claim",
+   "cos": [
+    "Lute"
+   ],
+   "topics": [
+    "robot funding",
+    "robot foundation models",
+    "robot parts and sensors"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/26/lute-raises-20-million-to-give-robots-a-sense-of-touch/107756/"
+    }
+   ],
+   "scores": [],
+   "amt": 20,
+   "round": "Seed and pre-seed",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "df4931d3ca2e",
+   "d": "2026-11-26",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "COACT: Learning Human-Humanoid Collaborative Carrying via Contact-Guided Motion Tracking",
+   "facts": "COACT is a contact-guided motion tracking framework that learns human-humanoid collaborative carrying from human-object-human demonstrations. In simulation, the policy completes the full lifting-carrying-placing sequence on 83.86% of training references.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot manipulation",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.35808"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "651ec9dad1e9",
+   "d": "2026-11-26",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception",
+   "facts": "POINT is a perception-to-action framework for humanoid tennis using a single external LiDAR and onboard proprioception. On a regulation-size outdoor court it reports a 70% racket-contact rate and 20% successful-return rate over 20 trials.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.36413"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "87a5b925d700",
+   "d": "2026-11-25",
+   "type": "paper",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "research",
+   "head": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+   "facts": "EponaX is a world-action driving model. It reports 92.5 PDMS on NAVSIM v1 after GRPO and onboard planning at 10 Hz over about 240 km of urban routes, with 3-5 safety-related driver interventions per 100 km.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robotaxis",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2611.35081"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 118
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9b319792cb56",
+   "d": "2026-11-25",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Learning a Whole-Body Pivot-Walking Gait for Heavy-Box Transport with a Humanoid",
+   "facts": "Researchers train a single reinforcement-learning policy for humanoid pivot walking to transport a heavy box. An object-blind version moved the box more than 1 m in all five real-robot trials, each ending at a base-tilt safety stop.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "locomotion",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.33828"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6ee2e7541aaa",
+   "d": "2026-11-25",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "VIRGO: A Visuomotor Generalist for Whole-Body Humanoid Interaction",
+   "facts": "VIRGO is a sim-to-real framework that trains one visuomotor diffusion policy from human demonstrations, without teleoperated robot data. The paper reports a 0.828 mean trajectory completion ratio on held-out object-interaction references and zero-shot transfer to a Unitree G1.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.35328"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a01451a05e05",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Study finds best-of-N steering of robot VLA models can cause reward hacking",
+   "facts": "With an inaccurate verifier, sampling more action candidates can favor ones exploiting prediction errors, tested on 60 LIBERO-Safety cases with a π0.5 policy. Verifier calibration and softmax-based selection mitigated this in some settings.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot safety",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.33398"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8bdd751ed076",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
+   "facts": "PyRUA-Dex is a framework where coding agents build programmatic policies for dexterous bimanual manipulation without demonstrations. It scores 72.9 on Bench2Dex and reaches 81.0% success on DexJoCo under full randomization.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2611.33144"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 45
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2a015d7af57a",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Weight-Space Programming for Targeted Repair of Robot Foundation Models",
+   "facts": "This paper applies weight-space programming, where a language-model agent edits network parameters, to the pi0.5 vision-language-action policy. In simulation, edits to roughly 0.0002% of parameters improved success on recurring failures.",
+   "ev": "preprint",
+   "cos": [
+    "Physical Intelligence"
+   ],
+   "topics": [
+    "robot foundation models",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.31715"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9a0ad6f19620",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Ada-BFM: Adapting Behavior Foundation Models for Humanoid Scene Interaction",
+   "facts": "Ada-BFM is a post-training framework that adds a lightweight adapter to pretrained Behavior Foundation Models so humanoids can interact with terrain and objects. Experiments in simulation and the real world show faster learning than training from scratch.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.31863"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0c791e3749c7",
+   "d": "2026-11-24",
+   "type": "launch",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "product",
+   "head": "ASRock Industrial launches RBK-100 robotics-in-a-box for physical AI development",
+   "facts": "ASRock Industrial has launched RBK-100, a physical AI development platform with an Intel Core Ultra X7 358H edge computer, RGB-D camera, and 6-DOF leader-and-follower robotic arm set.",
+   "ev": "",
+   "cos": [
+    "ASRock Industrial"
+   ],
+   "topics": [
+    "robot learning",
+    "robot parts and sensors"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/24/asrock-industrial-launches-robotics-in-a-box-for-physical-ai-development/107570/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0bb88fc5f846",
+   "d": "2026-11-24",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "service",
+   "mat": "production",
+   "head": "Viabot One services 25 million square feet of US commercial outdoor property",
+   "facts": "Viabot says its Viabot One outdoor cleaning robot now services 25 million square feet of commercial property across the United States. The three-wheeled platform sweeps, collects debris, and docks autonomously.",
+   "ev": "",
+   "cos": [
+    "Viabot"
+   ],
+   "topics": [
+    "robot parts and sensors"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/24/viabot-expands-autonomous-outdoor-cleaning-operations-across-eight-us-states/107588/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "bb643b84377f",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations",
+   "facts": "Ego2Real is a framework that uses egocentric demonstrations and tactile gloves to transfer bimanual dexterous skills to robotic hands. The authors report higher manipulation success when tactile supervision is used in reconstruction and policy learning.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot hands",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.32101"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b774a8976d87",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances",
+   "facts": "EgoLoAF derives all humanoid loco-manipulation training data from egocentric demonstrations without wearable trackers or real-robot teleoperation. The authors release 128,400 episodes spanning 1,000 hours and 1,284 tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.32260"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "403ec6e008eb",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations",
+   "facts": "Any2Act is a foundation model for in-context robot learning that translates human videos, simulation, and other robots into one robot-to-robot demonstration format. From a single demonstration it achieves 57.5% success on unseen tasks without fine-tuning.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.32353"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4b1ab586bb95",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "BARE: Body-Aware Reflexive Evasion for Humanoid Robots",
+   "facts": "Researchers propose BARE, a humanoid reflexive evasion framework guided by human motion priors. It uses reinforcement learning to coordinate local body adjustments with whole-body stabilization, and is validated in simulation and real-world experiments.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot safety",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.32642"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e3afb8b7e997",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models",
+   "facts": "Researchers present DiffGR00T, an end-to-end differentiable training framework for humanoid whole-body VLA models using a learned world model. On four HumanoidArena simulation tasks, it raises average success from 59.2% to 75.6%, a 15.4-point gain over the supervised base VLA.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.32665"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b82537276c8e",
+   "d": "2026-11-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
+   "facts": "Researchers present ACAP, which runs one robot as a team of persistent coding agents coordinated by a hyper-agent. In 72 real-world rollouts it reduced task-balanced time cost by 28.2% compared with a single-agent Direct Policy.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2611.31205"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 70
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "bad617fe6929",
+   "d": "2026-11-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+   "facts": "Researchers present Motion Mamba 2.0, a Mamba-based diffusion model for long-horizon controllable motion generation. On an RTX 4090 its optimized execution reduced median complete-window latency from 1685.35 to 276.14 ms, a median paired speedup of 6.138times.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2611.29897"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 236
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f9f6029f8d01",
+   "d": "2026-11-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+   "facts": "Researchers present Embo-Harness, a framework for studying frontier multimodal models used directly as robot policies. It reports 83.3% success on RoboLab-120, 26.2 percentage points above the strongest reported baseline, and 15 of 20 zero-shot trials on real-world tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2611.31201"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 109
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c05dfa390f25",
+   "d": "2026-11-23",
+   "type": "launch",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "product",
+   "head": "Arcadian: Open-Source Humanoid Ecosystem for Accessible and Customizable Research and Education",
+   "facts": "Arcadian is an open-source meter-scale humanoid with metal-embedded 3D-printed parts, costing about $6,800 to build. Its RL locomotion policy trained in simulation transfers to the hardware, and CAD, BOM, and code are publicly released.",
+   "ev": "preprint",
+   "cos": [
+    "Arcadian"
+   ],
+   "topics": [
+    "humanoid robots",
+    "locomotion"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29868"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "118357fefb9a",
+   "d": "2026-11-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "PushMimic: Learning Adaptive Humanoid Box Pushing via Dynamic Motion Augmentation and Reference Distillation",
+   "facts": "PushMimic learns adaptive humanoid box pushing from one level-ground reference motion, without observing box mass or ramp inclination. In simulation, success rose from 57.8% to 88.8% versus a baseline tracking the original reference.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "robot learning",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.30077"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "628597ad60ed",
+   "d": "2026-11-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "CHAMP: Coordinated Humanoid Loco-Manipulation with Whole-Body Motion Priors",
+   "facts": "CHAMP is a framework that pretrains a vision-language model on about 2,298 hours of human and robot data for coordinated humanoid loco-manipulation. It reports 84.8% success on seven simulated tasks and 91.4% on seven real-world tasks with a Unitree G1.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot foundation models",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.30449"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e80c130479be",
+   "d": "2026-11-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Figure AI patents wearable arm rig to record human movement for robot training",
+   "facts": "Figure AI has filed patent application US 2026/0364774 A1, published November 19, 2026, for a backpack-style wearable with two arms that track operator movements to train or teleoperate humanoid robots.",
+   "ev": "",
+   "cos": [
+    "Figure AI"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/23/figure-ai-patents-wearable-system-for-teaching-humanoid-robots-through-human-movement/107567/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "72cdb3e0c114",
+   "d": "2026-11-22",
+   "type": "launch",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Runway releases Praxis-1 open-weight robot model under Apache 2.0",
+   "facts": "The 27-billion-parameter world action model predicts video and generates robot actions. Runway reports 46.2 percent success on RoboLab-120, ahead of other open-weight models, though several closed models and agents scored higher.",
+   "ev": "company claim",
+   "cos": [
+    "Runway"
+   ],
+   "topics": [
+    "robot foundation models",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/22/runway-releases-praxis-1-open-weight-world-action-model-for-robotics/107430/"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "RoboLab-120",
+     "system": "Praxis-1",
+     "value": 46.2,
+     "unit": "%"
+    },
+    {
+     "benchmark": "RoboLab-120",
+     "system": "FLUX 3 Action",
+     "value": 42.9,
+     "unit": "%"
+    },
+    {
+     "benchmark": "RoboLab-120",
+     "system": "Cosmos 3 Nano",
+     "value": 36.8,
+     "unit": "%"
+    },
+    {
+     "benchmark": "RoboLab-120",
+     "system": "π0.5",
+     "value": 28,
+     "unit": "%"
+    },
+    {
+     "benchmark": "SimplerEnv",
+     "system": "Praxis-1",
+     "value": 80,
+     "unit": "%"
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "eb5a9b724f0d",
+   "d": "2026-11-22",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "service",
+   "mat": "production",
+   "head": "Gobano reports 99.5 percent task success for autonomous laundry robot",
+   "facts": "The station folds and inspects towels at French industrial laundry Henri Wartner Group. Gobano says it reaches 68 percent of a human worker's throughput over an 18-hour shift; employees still replenish materials and handle exceptions.",
+   "ev": "company claim",
+   "cos": [
+    "Gobano Robotics",
+    "Henri Wartner Group"
+   ],
+   "topics": [
+    "robot manipulation",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/22/gobano-robotics-reports-99-5-percent-success-rate-for-autonomous-laundry-robot/107447/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "dc74e4f0bcf4",
+   "d": "2026-11-22",
+   "type": "funding",
+   "tier": "main",
+   "stage": "service",
+   "mat": "product",
+   "head": "Remedy Robotics raises $62 million Series B for cardiovascular surgery robot",
+   "facts": "Its N1 System is designed for on-site, remote and potentially autonomous endovascular procedures. DCVC led the round, which will fund clinical trials and regulatory work; the system is not yet approved for clinical use anywhere.",
+   "ev": "company claim",
+   "cos": [
+    "Remedy Robotics"
+   ],
+   "topics": [
+    "surgical robots",
+    "robot funding"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/22/remedy-robotics-raises-62-million-to-advance-ai-powered-cardiovascular-surgery-robot/107450/"
+    }
+   ],
+   "scores": [],
+   "amt": 62,
+   "round": "Series B",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e304bf2ff5e6",
+   "d": "2026-11-22",
+   "type": "funding",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Genesis AI raises $500 million Series A at $3.5 billion valuation",
+   "facts": "The Paris and California company builds general-purpose robots, hands and AI models in-house. Premji Invest, Khosla Ventures and Eclipse co-led; the money will expand production of its Eno robot, data collection and hiring.",
+   "ev": "reported",
+   "cos": [
+    "Genesis AI"
+   ],
+   "topics": [
+    "robot funding",
+    "robot foundation models",
+    "robot hands"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/22/genesis-ai-raises-500-million-to-scale-general-purpose-robotics/107458/"
+    }
+   ],
+   "scores": [],
+   "amt": 500,
+   "round": "Series A",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d4a05372ce28",
+   "d": "2026-11-22",
+   "type": "launch",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Nvidia expands Isaac robotics platform and unveils Agile Robots reference humanoid",
+   "facts": "Announcements include the Isaac OS open-source runtime, general availability of Isaac Lab 3.0 and the Human 1M Dataset. The Agile ONE SN research humanoid is scheduled to be available in early 2027.",
+   "ev": "company claim",
+   "cos": [
+    "Nvidia",
+    "Agile Robots"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot simulation",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/22/nvidia-expands-isaac-robotics-platform-with-new-humanoid-and-ai-development-tools/107472/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "63229033a575",
+   "d": "2026-11-22",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "vehicles",
+   "mat": "production",
+   "head": "European automakers adopt Nvidia Hyperion platform for Level 3 and Level 4 driving",
+   "facts": "Mercedes-Benz, Volkswagen, Volvo Cars, Bolt and Einride announced autonomous driving work using Nvidia technology at GTC Berlin. Bolt plans a European fleet of at least 25,000 Level 4-capable Lucid vehicles over the longer term.",
+   "ev": "reported",
+   "cos": [
+    "Nvidia",
+    "Mercedes-Benz",
+    "Volkswagen",
+    "Volvo Cars",
+    "Bolt",
+    "Einride"
+   ],
+   "topics": [
+    "robotaxis",
+    "self-driving trucks"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/22/european-automakers-expand-autonomous-driving-programs-with-nvidia-technology/107475/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d344e18a80de",
+   "d": "2026-11-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "FunGrasp-Zero: Field-Conditioned Graph Attention Policy for Zero-Shot Cross-Embodiment Dexterous Functional Grasping",
+   "facts": "Researchers present FunGrasp-Zero, a reinforcement learning method for dexterous functional grasping that transfers across different robot hands using object-centric contact maps. They also introduce X-FunBench to evaluate it.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot hands",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29195"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5b2b25d2fb1b",
+   "d": "2026-11-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "$ζ_0$: A Framework for World Action Models with Joint Scene and Body Foresight in Humanoid Control",
+   "facts": "Researchers present ζ0, a framework that makes vision-language-action policies predict future visual features and joint trajectories for humanoid control. The paper reports 63.6% and 79.5% mean success on seven HumanoidArena tasks, and 78.3% and 85.0% on six real-world tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29277"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c9d2017cc2d9",
+   "d": "2026-11-22",
+   "type": "launch",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "product",
+   "head": "Vectigo launches roadway-embedded safety platform with solar-powered road sensors in Colorado",
+   "facts": "Vectigo launched a platform of solar-powered road-surface sensor units that detect hazards such as black ice and crashes, providing extra data for autonomous vehicles. The company says the underlying technology has shown 70 percent fewer accidents involving human-driven vehicles.",
+   "ev": "",
+   "cos": [
+    "Vectigo",
+    "Vectigo Group",
+    "RoadSafe Traffic Systems"
+   ],
+   "topics": [
+    "robotaxis",
+    "robot parts and sensors"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/22/vectigo-launches-road-embedded-safety-system-for-autonomous-vehicles-in-colorado/107426/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "eae05307aba0",
+   "d": "2026-11-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Boston Dynamics puts wheels on Atlas to test reinforcement learning control",
+   "facts": "Boston Dynamics released a video of its Atlas humanoid with temporarily fitted wheels, performing rolling, sideways sliding and a 360-degree jump. The company says the research tests actuators and whether simulation-learned behaviors transfer to hardware.",
+   "ev": "",
+   "cos": [
+    "Boston Dynamics"
+   ],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/22/boston-dynamics-gives-atlas-wheels-to-test-new-reinforcement-learning-capabilities/107438/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4be186e59870",
+   "d": "2026-11-22",
+   "type": "company",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "product",
+   "head": "Kakao Mobility and Nvidia sign MoU for Level 4 driverless tech on Kia vehicles",
+   "facts": "Kakao Mobility signed a memorandum of understanding with Nvidia to develop Level 4 autonomous driving, initially for Kia's purpose-built vehicles. The plan includes two Nvidia Drive AGX Thor processors and the Nvidia Hyperion architecture.",
+   "ev": "",
+   "cos": [
+    "Kakao Mobility",
+    "Nvidia",
+    "Kia"
+   ],
+   "topics": [
+    "robotaxis"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/22/kakao-mobility-partners-with-nvidia-to-develop-level-4-autonomous-driving-technology/107442/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "aa999d061b06",
+   "d": "2026-11-22",
+   "type": "launch",
+   "tier": "also",
+   "stage": "service",
+   "mat": "product",
+   "head": "BlueBotics updates ANT system to dispatch tasks to forklifts and mobile robots",
+   "facts": "BlueBotics has updated its ANT locator system so its ANT server fleet software can assign missions to manual forklifts, AGVs and AMRs from one platform. The company says task allocation uses real-time location and vehicle availability.",
+   "ev": "",
+   "cos": [
+    "BlueBotics"
+   ],
+   "topics": [
+    "warehouse robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/11/22/bluebotics-unifies-fleet-management-for-manual-forklifts-and-mobile-robots/107455/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4beedb31c35b",
+   "d": "2026-11-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "Dr. Grasp-RL: Diverse and Robust Dexterous Grasping via Reinforcement Learning",
+   "facts": "Researchers introduce Dr. Grasp-RL, a time-reversed curriculum with coordinated reset that lets a PPO-trained MLP policy produce diverse grasps while staying closed-loop. The policy, trained on about 400 objects, is evaluated on more than 20,000 unseen objects.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29610"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b3350f291c47",
+   "d": "2026-11-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments",
+   "facts": "Researchers present CarlHOI, a counterfactual imagination framework that guides humanoid teams carrying a shared object around obstacles without retraining their controllers. Trained on four humanoids, it generalizes to teams of two to ten.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29749"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Robotics & Automation News",
+   "code": "RAAN"
+  },
+  {
+   "name": "IEEE Spectrum",
+   "code": "IEEE"
+  },
+  {
+   "name": "Robohub",
+   "code": "RBHB"
+  },
+  {
+   "name": "Science Robotics",
+   "code": "SCRB"
+  },
+  {
+   "name": "The Robot Report",
+   "code": "ROBR"
+  },
+  {
+   "name": "TechCrunch",
+   "code": "TCRN"
+  },
+  {
+   "name": "DroneLife",
+   "code": "DRNL"
+  },
+  {
+   "name": "DroneDJ",
+   "code": "DRDJ"
+  },
+  {
+   "name": "Figure",
+   "code": "FIGR"
+  },
+  {
+   "name": "arXiv",
+   "code": "ARXV"
+  }
+ ]
+}

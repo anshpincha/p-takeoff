@@ -1,0 +1,2603 @@
+{
+ "refreshes": [
+  {
+   "at": "2026-12-22T15:43:15Z",
+   "since": "2026-11-22T00:00:00Z",
+   "added": 90,
+   "merged": 0,
+   "headlines": 267,
+   "secs": 406,
+   "cut": 3,
+   "failed": []
+  }
+ ],
+ "items": [
+  {
+   "id": "3c7162199667",
+   "d": "2026-12-21",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "research",
+   "mat": "research",
+   "head": "LawBranch: Branch-Aware Evaluation of Multi-Turn Legal Consultation",
+   "facts": "LawBranch is a branch-aware Chinese civil-law benchmark with 1,500 human-verified cases and 5,399 factual branches. The authors also propose CFCol, an edge-cloud collaboration method that improves clarification and advice performance.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "legal benchmarks",
+    "legal agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.33931"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9b05943a28b7",
+   "d": "2026-12-19",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Music Sales Corp. sues Anthropic, bringing AI copyright suits to 177",
+   "facts": "Music Sales Corp. dba Wise Music sued Anthropic for copyright infringement. The blog says this brings total copyright suits against AI companies to 177, with 101 filed in 2026, and is the 18th copyright suit against Anthropic.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "Adams & Reese"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/18/music-sales-corp-v-anthropic-is-copyright-suit-no-177-back-on-track-for-180-by-end-of-2026/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2e009cf063d8",
+   "d": "2026-12-19",
+   "type": "article",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "research",
+   "head": "Music Sales Corp. sues Suno, raising AI copyright suit total to 178",
+   "facts": "Music Sales Corp. also sued Suno, in addition to Anthropic, raising the blog's total of copyright suits against AI companies to 178. The blog says Adams & Reese has filed 10 such suits.",
+   "ev": "",
+   "cos": [
+    "Suno",
+    "Anthropic",
+    "Adams & Reese"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/19/copyright-suits-v-ai-cos-hit-178-music-sales-corp-v-suno-just-filed/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b54afd9698f0",
+   "d": "2026-12-19",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "EVOX names Fei-Fei Li and Timnit Gebru in copyright summary judgment brief",
+   "facts": "EVOX Productions, in a summary judgment motion, names Stanford researchers Fei-Fei Li and Timnit Gebru as involved in collecting and distributing two car image datasets allegedly infringing its copyrights. The blog reports the 2013 paper was cited 7,008 times.",
+   "ev": "",
+   "cos": [
+    "EVOX Productions",
+    "Stanford"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/19/dr-fei-fei-li-timnit-gebru-other-stanford-researchers-come-under-fire-for-role-in-alleged-copyright-infringement-in-evox-productions-summary-judgment-brief/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d349c0bb5707",
+   "d": "2026-12-18",
+   "type": "company",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "production",
+   "head": "New York Times signs expanded AI content licensing deal with Google",
+   "facts": "The agreement lets Google use Times content in its AI products and services. The Times sued SpaceXSI earlier this month, alleging it used millions of articles without permission to train its Grok chatbot.",
+   "ev": "reported",
+   "cos": [
+    "New York Times",
+    "Google"
+   ],
+   "topics": [
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/east/2026/12/18/896166.htm"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "369790d14f96",
+   "d": "2026-12-18",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Judge Breyer expects Mosaic LLM summary judgment ruling before Christmas",
+   "facts": "Judge Charles Breyer heard summary judgment arguments in In re Mosaic LLM Litigation, which lasted about 1 hour 15 minutes. He said he expects to issue a decision before Christmas.",
+   "ev": "",
+   "cos": [
+    "Databricks",
+    "Mosaic"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits",
+    "court rules on AI"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/18/judge-breyer-says-he-expects-a-decision-on-summary-judgment-in-mosaic-llm-case-before-christmas-coal-for-one-sides-stocking/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ba807556e992",
+   "d": "2026-12-17",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Authors and publishers file summary judgment briefs against Meta in Kadrey, related cases",
+   "facts": "Kadrey book authors, Entrepreneur Media and the 3Cs plaintiffs seek summary judgment against Meta; the Kadrey motion covers the remaining claims over torrenting book copies. Other Meta cases before Judge Chhabria remain in discovery.",
+   "ev": "reported",
+   "cos": [
+    "Meta",
+    "Entrepreneur Media",
+    "Cognella",
+    "Chicken Soup for the Soul"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/22/opening-summary-judgment-briefs-of-plaintiffs-in-kadrey-entrepreneur-media-3cs-v-meta/"
+    },
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/18/chicken-soup-cambronne-congella-3cs-summary-judgment-motion-v-meta-case-related-to-kadrey/"
+    },
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/17/kadrey-files-for-summary-judgment-reconsideration-on-metas-torrenting-activity/"
+    },
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/18/entrepreneur-medias-summary-judgment-motion-v-meta-in-case-related-to-kadrey/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ae4d4c506535",
+   "d": "2026-12-17",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Newsweek sues OpenAI for copyright infringement",
+   "facts": "The complaint alleges direct and vicarious infringement and removal of copyright management information. ChatGPT Is Eating the World counts it as the 176th copyright suit against AI companies and expects transfer to the OpenAI multidistrict litigation and a stay.",
+   "ev": "reported",
+   "cos": [
+    "Newsweek",
+    "OpenAI"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/17/newseek-v-openai-complaint-pdf/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "abbf9345b730",
+   "d": "2026-12-17",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Post and Courier sues Microsoft, OpenAI, the 175th US AI copyright suit",
+   "facts": "The Post and Courier has sued Microsoft and OpenAI in the Southern District of New York. This is the 175th US copyright suit against AI companies and the 99th filed in 2026.",
+   "ev": "",
+   "cos": [
+    "Post and Courier",
+    "Microsoft",
+    "OpenAI"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/17/copyright-suits-hit-175-v-ai-cos-as-the-post-courier-sues-microsoft-openai/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a2c059b117c2",
+   "d": "2026-12-17",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "research",
+   "mat": "product",
+   "head": "Harvey releases Legal Agent Benchmark 2.0 with lawyer-calibrated graders",
+   "facts": "Harvey has announced LAB 2.0, a new set of long-horizon legal agent tasks with more realistic environments and open-world tasks. Its graders were calibrated on comparisons reviewed by hundreds of lawyers.",
+   "ev": "",
+   "cos": [
+    "Harvey"
+   ],
+   "topics": [
+    "legal benchmarks",
+    "legal agents"
+   ],
+   "src": [
+    {
+     "n": "Harvey",
+     "u": "https://www.harvey.ai/blog/introducing-legal-agent-benchmark-2-0"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7a86ab53fb71",
+   "d": "2026-12-17",
+   "type": "launch",
+   "tier": "also",
+   "stage": "firms",
+   "mat": "product",
+   "head": "Presidio Legal launches AI-assisted venture financing portal built with August",
+   "facts": "Presidio Legal, a San Francisco firm representing venture-backed startups, launched an AI-assisted portal for drafting financing documents. August, a legal AI company, was its design and build partner. The firm says a lawyer reviews every step.",
+   "ev": "",
+   "cos": [
+    "Presidio Legal",
+    "August"
+   ],
+   "topics": [
+    "legal agents",
+    "law firms",
+    "contract review"
+   ],
+   "src": [
+    {
+     "n": "LawSites",
+     "u": "https://www.lawnext.com/2026/12/law-firm-presidio-legal-launches-ai-assisted-venture-financing-portal-built-with-tech-from-august.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "594bea3ca11b",
+   "d": "2026-12-16",
+   "type": "policy",
+   "tier": "main",
+   "stage": "courts",
+   "mat": "",
+   "head": "Judge weighs sanctioning self-represented man who shared Airbnb case documents with ChatGPT",
+   "facts": "A federal judge is considering whether sharing legal documents with AI violated judicial orders and whether Alan Tillman should pay Airbnb. Tillman, who has no attorney, has used ChatGPT for his arguments in a yearslong trademark dispute.",
+   "ev": "reported",
+   "cos": [
+    "Airbnb",
+    "OpenAI"
+   ],
+   "topics": [
+    "court rules on AI",
+    "legal ethics and privilege",
+    "access to justice"
+   ],
+   "src": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1bf86302bf4b",
+   "d": "2026-12-16",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "research",
+   "mat": "research",
+   "head": "Bruce Schneier highlights use of LEAN proofs to find tax law loopholes",
+   "facts": "Bruce Schneier argues that AI-style loophole hunting in law is early but interesting, with attorneys and accountants verifying candidates before use. He notes someone compiled a LEAN proof to find loopholes in US tax code, then 202 countries' tax law.",
+   "ev": "opinion",
+   "cos": [],
+   "topics": [
+    "legal research"
+   ],
+   "src": [
+    {
+     "n": "Schneier on Security",
+     "u": "https://www.schneier.com/blog/archives/2026/12/hacking-the-law.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "13803ec23a6f",
+   "d": "2026-12-16",
+   "type": "paper",
+   "tier": "also",
+   "stage": "research",
+   "mat": "research",
+   "head": "Hierarchical Encoders Outperform Large Language Models on Speaker and Role Attribution in Court Judgments",
+   "facts": "The paper introduces Cassie-Juris-400M, a 395M-parameter tagger for speaker and role in Indian court judgments. It reports 84.41% unweighted Core-4 F1, against 83.28% for Claude Sonnet 5.5.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "legal research",
+    "legal benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.26491"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "66e36ad8e95d",
+   "d": "2026-12-16",
+   "type": "launch",
+   "tier": "also",
+   "stage": "research",
+   "mat": "product",
+   "head": "LexBlog launches free Claude connector to its legal commentary Library",
+   "facts": "LexBlog has launched an MCP connector for Claude that gives anyone free access to The Library at LexBlog, an open-access archive of legal commentary. The Library gives works persistent 'lexpid' identifiers.",
+   "ev": "",
+   "cos": [
+    "LexBlog",
+    "Anthropic"
+   ],
+   "topics": [
+    "legal research"
+   ],
+   "src": [
+    {
+     "n": "LawSites",
+     "u": "https://www.lawnext.com/2026/12/legal-researchers-using-claude-can-now-access-the-library-at-lexblog-for-legal-commentary-and-analysis.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0ab11f2dc500",
+   "d": "2026-12-16",
+   "type": "company",
+   "tier": "also",
+   "stage": "access",
+   "mat": "product",
+   "head": "Legora donates $750,000 to five pro bono organizations for the holidays",
+   "facts": "Legal AI company Legora says it is donating $750,000 to five US and UK pro bono organisations instead of holiday corporate gifts. Its campaign page also invites visitors to give to charity.",
+   "ev": "",
+   "cos": [
+    "Legora",
+    "Pro Bono Institute",
+    "American Bar Endowment",
+    "All Rise",
+    "LawWorks",
+    "Law Centres Network"
+   ],
+   "topics": [
+    "access to justice"
+   ],
+   "src": [
+    {
+     "n": "LawSites",
+     "u": "https://www.lawnext.com/2026/12/legoras-holiday-gift-to-pro-bono-750000.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "97e5ab6f9738",
+   "d": "2026-12-16",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Concord opposes Anthropic bid to seal 2021 Slack exchange on LibGen torrenting",
+   "facts": "Concord Music opposes Anthropic's request to seal a June 2021 Slack exchange between Dario Amodei and Benjamin Mann about torrenting books from LibGen.",
+   "ev": "",
+   "cos": [
+    "Concord",
+    "Anthropic"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/16/concord-music-opposes-anthropics-attempt-to-seal-june-2021-slack-exchange-between-dario-amodei-and-benjamin-mann-re-torrenting-books-from-shadow-library/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2264e71cc7e5",
+   "d": "2026-12-16",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "New judge in spinal cord stimulator suits issues AI standing order",
+   "facts": "A new judge handling the spinal cord stimulator lawsuits has issued a standing order on artificial intelligence use.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "court rules on AI",
+    "judges using AI"
+   ],
+   "src": [
+    {
+     "n": "Law.com",
+     "u": "http://www.law.com/2026/12/16/critical-mass-with-lawcoms-amanda-bronstad-new-judge-in-spinal-cord-stimulator-suits-issues-ai-standing-order/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a7e47f092842",
+   "d": "2026-12-15",
+   "type": "article",
+   "tier": "main",
+   "stage": "firms",
+   "mat": "production",
+   "head": "Survey finds in-house legal teams using AI to slow hiring",
+   "facts": "The Blickstein Group's Law Department Operations Survey found in-house teams are using AI to do more work themselves, paying for new tools partly with the savings. Law.com reports this is costing in-house jobs and law firm business.",
+   "ev": "reported",
+   "cos": [
+    "Blickstein Group"
+   ],
+   "topics": [
+    "in-house legal teams",
+    "law firms"
+   ],
+   "src": [
+    {
+     "n": "Law.com",
+     "u": "http://www.law.com/2026/12/15/corporate-ai-usage-is-starting-to-cost-in-house-jobs-and-law-firm-business-/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "376a8d316805",
+   "d": "2026-12-15",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Judge Lee accepts most of Meta's compromises in Strike 3 discovery dispute",
+   "facts": "Judge Eumi Lee issued a 41-page order resolving discovery disputes in Strike 3 Holdings v. Meta over Meta's alleged torrenting of adult videos, largely accepting Meta's compromise positions.",
+   "ev": "",
+   "cos": [
+    "Meta",
+    "Strike 3 Holdings"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/14/judge-lee-accepts-most-of-metas-compromises-in-discovery-dispute-in-strike-3-holdings-suit/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "04095c52b752",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "firms",
+   "mat": "product",
+   "head": "Questel launches MCP servers linking Claude and ChatGPT to Orbit and Equinox",
+   "facts": "Questel launched MCP servers that connect AI assistants such as Claude and ChatGPT to its Orbit Intelligence and Equinox Corporate+ platforms, letting users search patent data without leaving the assistant.",
+   "ev": "",
+   "cos": [
+    "Questel"
+   ],
+   "topics": [
+    "patents and inventorship",
+    "legal technology funding"
+   ],
+   "src": [
+    {
+     "n": "LawSites",
+     "u": "https://www.lawnext.com/2026/12/ip-solutions-company-questel-unveils-mcp-servers-for-its-orbit-and-equinox-corporate-platforms.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3bc497a3cd92",
+   "d": "2026-12-15",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Google seeks partial dismissal of Hachette Book Group's claims in reply brief",
+   "facts": "Google's reply supports dismissing parts of Hachette Book Group's claims, including Count IV, unnamed Gemini Models and web-scraped datasets claims, and class allegations, with leave to replead.",
+   "ev": "",
+   "cos": [
+    "Google",
+    "Hachette Book Group"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/15/google-reply-argues-some-of-hachette-book-group-claims-should-be-dismissed/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "dbbdd264a36e",
+   "d": "2026-12-15",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "NVIDIA moves to dismiss repeated vicarious infringement claim in Nazemian suit",
+   "facts": "NVIDIA has moved to dismiss the vicarious infringement claim in the Nazemian Second Amended Complaint, arguing it repeats a claim the court already dismissed.",
+   "ev": "",
+   "cos": [
+    "NVIDIA"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/15/nvidia-seeks-dismissal-of-vicarious-infringement-claim-of-nazemian/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "63e8bdbdaf8b",
+   "d": "2026-12-15",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Meta seeks deposition of Tuhin Chakrabarty over market dilution study funding",
+   "facts": "Meta seeks to depose Dr. Tuhin Chakrabarty, co-author of a contested 'market dilution' study, saying co-author Dr. Parameter Dhillon deferred funding questions to him. The study's funding came from Susman Godfrey.",
+   "ev": "",
+   "cos": [
+    "Meta",
+    "Susman Godfrey"
+   ],
+   "topics": [
+    "training data lawsuits",
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/15/parties-in-meta-case-fight-over-whether-prof-tuhin-chakrabarty-co-author-of-contested-market-dilution-study-should-be-deposed-sponsored-research-at-issue/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "fef62bc86318",
+   "d": "2026-12-15",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Judge Gregory Williams assigned Britannica's new lawsuit against Anthropic",
+   "facts": "Judge Gregory B. Williams has been assigned Encyclopaedia Britannica v. Anthropic, a newly filed lawsuit.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "Encyclopaedia Britannica"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/15/judge-gregory-williams-assigned-encyclopaedia-britannica-v-anthropic/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b4555e9660f8",
+   "d": "2026-12-15",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Luma AI moves to dismiss Carl Sagan rights holders' claims",
+   "facts": "Luma AI has moved to dismiss claims brought by the rights holders of Carl Sagan.",
+   "ev": "",
+   "cos": [
+    "Luma AI"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/15/luma-ai-seeks-dismissal-of-carl-sagan-rights-holders-claims/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "06dfdc8cf8c6",
+   "d": "2026-12-15",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "SDNY judge denies recusal bid over complaint's nonexistent case citations",
+   "facts": "A Southern District of New York judge rejected a recusal bid after defendants flagged nonexistent case citations in the plaintiffs' 178-page complaint and raised concerns in pre-motion letters.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "invented citations",
+    "court rules on AI"
+   ],
+   "src": [
+    {
+     "n": "Law.com",
+     "u": "http://www.law.com/2026/12/15/sdny-judge-rejects-recusal-bid-over-criticism-of-ai-fabricated-case-citations/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d968e0cb1482",
+   "d": "2026-12-14",
+   "type": "article",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "research",
+   "head": "Tracker counts 174 US copyright suits against AI companies",
+   "facts": "ChatGPT Is Eating the World added five cases since its last map, including suits by The New York Times and Skyhorse Publishing over Grok, and Encyclopaedia Britannica against Anthropic. It says year-end may fall short of the projected 180.",
+   "ev": "reported",
+   "cos": [
+    "SpaceXAI",
+    "Anthropic",
+    "Snowflake",
+    "Udio"
+   ],
+   "topics": [
+    "training data lawsuits",
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/14/latest-us-map-of-copyright-suits-v-ai-companies-total-174/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b2cd0b4fb6bc",
+   "d": "2026-12-14",
+   "type": "article",
+   "tier": "main",
+   "stage": "firms",
+   "mat": "research",
+   "head": "Citi Hildebrandt report: most large law firms plan to cut junior associate leverage",
+   "facts": "The report shows a majority of large firms plan to reduce first- and second-year associate leverage, while already prioritizing growth in senior talent. Law.com links the shift to AI reshaping the Big Law pyramid.",
+   "ev": "reported",
+   "cos": [
+    "Citi",
+    "Hildebrandt"
+   ],
+   "topics": [
+    "law firms"
+   ],
+   "src": [
+    {
+     "n": "Law.com",
+     "u": "http://www.law.com/2026/12/14/law-firms-plan-to-reduce-junior-associate-ranks-as-ai-reshapes-big-law-pyramid/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a20d83bbb8b6",
+   "d": "2026-12-13",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Winspear: 50-plus Plaintiffs in one suit v. Meta are not misjoined",
+   "facts": "Published on chatgptiseatingtheworld.com under the title “Winspear: 50-plus Plaintiffs in one suit v. Meta are not misjoined”.",
+   "ev": "",
+   "cos": [
+    "Meta"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/13/winspear-50-plus-plaintiffs-in-one-suit-v-meta-are-not-misjoined/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d3a3aaba289c",
+   "d": "2026-12-12",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "OpenAI opposes news plaintiffs' summary judgment motion on RAG and outputs",
+   "facts": "OpenAI filed its opposition to the News Plaintiffs' motion for summary judgment on alleged infringement through retrieval-augmented generation (RAG) and outputs.",
+   "ev": "",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/11/openai-files-opposition-to-news-plaintiffs-summary-judgment-motion-on-rag-and-outputs/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9efd4e2cc4ea",
+   "d": "2026-12-12",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Cowan DeBaets defends arbitration against Bartz class counsel over $5 million",
+   "facts": "Cowan DeBaets Abrahams & Sheppard's letter to Judge Martínez-Olguín defends its arbitration against Bartz Class Counsel, which seeks $5 million of any payment under their agreement.",
+   "ev": "",
+   "cos": [
+    "Cowan, DeBaets, Abrahams & Sheppard",
+    "Susman Godfrey",
+    "Lieff Cabraser Heimann & Bernstein",
+    "Anthropic"
+   ],
+   "topics": [
+    "law firms",
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/12/in-letter-cowan-debaets-defends-its-arbitration-v-bartz-class-counsel-that-seeks-5-million-of-any-payment-under-terms-of-agreement/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a5e368259af8",
+   "d": "2026-12-10",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "UK Court of Appeal rules Stability AI model weights are not infringing copies",
+   "facts": "Largely affirming Mrs Justice Smith in Getty Images v. Stability AI, the court held an infringing copy must contain the work. It also held secondary infringement provisions cover only tangible objects, so downloaded model weights fall outside them.",
+   "ev": "reported",
+   "cos": [
+    "Stability AI",
+    "Getty Images"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/10/uk-court-of-appeal-issues-important-ruling-that-ai-model-is-not-infringing-copy-affirming-decision-of-mrs-justice-smith/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4b272c124b34",
+   "d": "2026-12-10",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Concord Music alleges Anthropic CEO Dario Amodei was involved in shadow library downloads",
+   "facts": "Concord's Second Amended Complaint adds allegations about Amodei's role in torrenting files from shadow libraries. It also seeks to shore up output infringement claims, partly by citing outputs identified in an earlier Concord lawsuit.",
+   "ev": "reported",
+   "cos": [
+    "Concord Music",
+    "Anthropic"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/10/concord-music-amends-complaint-to-allege-dario-amodei-was-involved-in-downloading-from-shadow-libraries/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "83c6bf7ca3df",
+   "d": "2026-12-10",
+   "type": "launch",
+   "tier": "also",
+   "stage": "firms",
+   "mat": "product",
+   "head": "Proskauer launches Capital Counsel AI-enabled service line for capital lifecycle work",
+   "facts": "Proskauer launched Capital Counsel, a branded AI-enabled service covering the capital lifecycle from fund formation to protection, connected to several practice areas.",
+   "ev": "",
+   "cos": [
+    "Proskauer",
+    "Kirkland & Ellis",
+    "A&O Shearman",
+    "Goodwin",
+    "Simpson Thacher"
+   ],
+   "topics": [
+    "law firms",
+    "legal agents"
+   ],
+   "src": [
+    {
+     "n": "Artificial Lawyer",
+     "u": "https://www.artificiallawyer.com/2026/12/10/proskauer-joins-ai-enabled-services-trend/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "89677257c5c9",
+   "d": "2026-12-10",
+   "type": "article",
+   "tier": "also",
+   "stage": "firms",
+   "mat": "production",
+   "head": "Spellbook report says AI contract reviews rose 40% and took 37% less time",
+   "facts": "Spellbook's State of Contracts Report 2027, drawing on data from over 5,000 legal teams, says lawyers using its AI reviewed 40% more contracts in 2026 and reviews took 37% less time.",
+   "ev": "",
+   "cos": [
+    "Spellbook",
+    "Anthropic"
+   ],
+   "topics": [
+    "contract review",
+    "in-house legal teams"
+   ],
+   "src": [
+    {
+     "n": "Artificial Lawyer",
+     "u": "https://www.artificiallawyer.com/2026/12/10/proof-that-ai-is-changing-how-inhouse-lawyers-work/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "16443848a2f9",
+   "d": "2026-12-10",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Cowan DeBaets claims share of Bartz class counsel fees, citing arbitration demand",
+   "facts": "Cowan, DeBaets, Abrahams & Sheppard says Class Counsel may share part of its fee under the parties' agreement and has filed an arbitration demand in New York, which the source says conflicts with the court's fee ruling.",
+   "ev": "",
+   "cos": [
+    "Cowan, DeBaets, Abrahams & Sheppard",
+    "Lieff Cabraser Heimann & Bernstein",
+    "Susman Godfrey",
+    "Anthropic"
+   ],
+   "topics": [
+    "copyright",
+    "law firms"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/10/bartz-class-counsel-informs-court-that-cowan-debaets-law-firm-is-seeking-arbitration-to-get-a-share-of-attorneys-fee-after-court-denied-any-such-award-to-cowan-debaets-firm/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7119a49c52ba",
+   "d": "2026-12-10",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Ross King sues Snowflake over alleged copyright infringement using RedPajama dataset",
+   "facts": "Ross King filed a copyright suit in the Northern District of California against Snowflake over alleged use of the RedPajama dataset from a shadow library. It is the second suit against Snowflake.",
+   "ev": "",
+   "cos": [
+    "Snowflake"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/10/snowflake-sued-again-for-alleged-copyright-infringement-in-using-books-3-dataset/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1a9c7323e06e",
+   "d": "2026-12-09",
+   "type": "article",
+   "tier": "also",
+   "stage": "firms",
+   "mat": "research",
+   "head": "Survey: 87% of General Counsel optimistic about AI, 91% of CLOs use it",
+   "facts": "A Relativity and FTI Consulting survey reports 87% of General Counsel are 'optimistic about AI's potential'. It also finds 91% of chief legal officers use enterprise or legal-specific AI for at least one legal function.",
+   "ev": "",
+   "cos": [
+    "Relativity",
+    "FTI Consulting"
+   ],
+   "topics": [
+    "in-house legal teams"
+   ],
+   "src": [
+    {
+     "n": "Artificial Lawyer",
+     "u": "https://www.artificiallawyer.com/2026/12/09/legal-ai-has-won-the-inhouse-battle-survey/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "50085ccfe842",
+   "d": "2026-12-09",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Two Mississippi newspaper suits against OpenAI, Microsoft conditionally moved to MDL",
+   "facts": "Two Mississippi newspaper copyright cases against OpenAI and Microsoft have been conditionally transferred to the OpenAI multidistrict litigation before Judge Sidney Stein.",
+   "ev": "",
+   "cos": [
+    "OpenAI",
+    "Microsoft"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/09/two-mississippi-newspaper-cases-transferred-to-openai-mdl/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "caea382b212c",
+   "d": "2026-12-09",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Judge Donato sets February 2027 case management conference in Carlson v. Anthropic",
+   "facts": "Judge James Donato set the initial case management schedule in Carlson v. Anthropic, with ADR certification and Rule 26(f) deadlines in January 2027 and an initial case management conference on Feb 18, 2027.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/09/judge-donato-sets-schedule-in-carlson-v-anthropic/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3fb11cbf16d9",
+   "d": "2026-12-08",
+   "type": "article",
+   "tier": "main",
+   "stage": "courts",
+   "mat": "research",
+   "head": "Princeton study estimates about 2% of federal court opinions show AI assistance",
+   "facts": "Researchers scanned more than 4,700 opinions with the Pangram detector and found 3.22% of state supreme court opinions flagged. The authors say detector results do not definitively prove judges used AI.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "judges using AI"
+   ],
+   "src": [
+    {
+     "n": "LawSites",
+     "u": "https://www.lawnext.com/2026/12/study-estimates-2-of-federal-court-opinions-are-written-with-the-assistance-of-ai.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ee3a1978ece7",
+   "d": "2026-12-08",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "New York Times sues SpaceXAI, alleging Grok trained on its copyrighted work",
+   "facts": "The lawsuit argues Grok's news-like services depend on copying journalism. The Times has filed similar suits against OpenAI, Microsoft and Perplexity; SpaceXAI had not yet addressed it.",
+   "ev": "reported",
+   "cos": [
+    "New York Times",
+    "SpaceXAI"
+   ],
+   "topics": [
+    "training data lawsuits",
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3d1775a2831a",
+   "d": "2026-12-08",
+   "type": "article",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "research",
+   "head": "New York Times reports $12.6 million in gen AI litigation costs in 2026 filings",
+   "facts": "PYMNTS Intelligence found 10 of 252 covered companies disclosing named AI legal matters in recent SEC filings. The New York Times reports $12.6 million in gen AI litigation spending through the first nine months of 2026.",
+   "ev": "",
+   "cos": [
+    "New York Times",
+    "SpaceX"
+   ],
+   "topics": [
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/legal/2026/the-first-big-ai-legal-bill-belongs-to-the-company-doing-the-suing/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2b30bae739a1",
+   "d": "2026-12-08",
+   "type": "launch",
+   "tier": "also",
+   "stage": "research",
+   "mat": "product",
+   "head": "Beamon AI launches DeepJur German legal research platform for AI agents",
+   "facts": "Beamon AI, part of Bryter, launched DeepJur, a German legal research platform covering more than 16,400 statutes and around 715,000 court decisions. AI agents can access it through a REST API and an MCP server, with citations traced to source documents.",
+   "ev": "",
+   "cos": [
+    "Beamon AI",
+    "Bryter"
+   ],
+   "topics": [
+    "legal research",
+    "legal agents"
+   ],
+   "src": [
+    {
+     "n": "Artificial Lawyer",
+     "u": "https://www.artificiallawyer.com/2026/12/08/beamon-ai-launches-deepjur-legal-research-platform/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f9d32d610bb6",
+   "d": "2026-12-07",
+   "type": "launch",
+   "tier": "main",
+   "stage": "firms",
+   "mat": "product",
+   "head": "Clio launches Clio Bench, an AI platform for judges and court staff",
+   "facts": "It is Clio's first judiciary product. Pablo Arredondo of Clio says it is not simply a rebranding of Learned Hand, the judge-focused AI startup Clio acquired, and adds new functionality and a redesign.",
+   "ev": "company claim",
+   "cos": [
+    "Clio",
+    "Learned Hand"
+   ],
+   "topics": [
+    "judges using AI",
+    "legal technology funding"
+   ],
+   "src": [
+    {
+     "n": "LawSites",
+     "u": "https://www.lawnext.com/2026/12/clio-releases-clio-bench-a-judiciary-grade-ai-platform-for-judges-and-court-staff.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f71d0e21cc63",
+   "d": "2026-12-07",
+   "type": "policy",
+   "tier": "main",
+   "stage": "courts",
+   "mat": "",
+   "head": "OpenAI asks courts to dismiss Tumbler Ridge school shooting lawsuits",
+   "facts": "OpenAI argues it had no legal duty to alert police about the shooter's ChatGPT interactions. It says ChatGPT refused her prompts more than 1,800 times; the shooting killed eight people.",
+   "ev": "reported",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "product liability lawsuits"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3143c20d2bd7",
+   "d": "2026-12-07",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Encyclopaedia Britannica sues Anthropic for copyright infringement",
+   "facts": "The complaint, dated Dec. 4, follows Britannica's earlier lawsuits against OpenAI and Perplexity AI.",
+   "ev": "reported",
+   "cos": [
+    "Encyclopaedia Britannica",
+    "Anthropic"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/07/encyclopaedia-britannica-sues-anthropic-for-copyright-infringement/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "76136a8475f9",
+   "d": "2026-12-07",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "firms",
+   "mat": "production",
+   "head": "Pershing Square's legal team switches from Harvey to Legora",
+   "facts": "Bill Ackman says Pershing Square's in-house legal team switched from Harvey to Legora, in which he has invested $20m ahead of its planned IPO. He says the team believes Legora is a superior product.",
+   "ev": "",
+   "cos": [
+    "Pershing Square",
+    "Harvey",
+    "Legora"
+   ],
+   "topics": [
+    "in-house legal teams",
+    "legal technology funding"
+   ],
+   "src": [
+    {
+     "n": "Artificial Lawyer",
+     "u": "https://www.artificiallawyer.com/2026/12/07/bill-ackmans-pershing-square-switches-to-legora-pre-ipo/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a9f423db698b",
+   "d": "2026-12-07",
+   "type": "article",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "research",
+   "head": "Meta flags funding disclosure tied to contested 'market dilution' paper in Kadrey",
+   "facts": "Meta says plaintiffs' expert Paramveer Dhillon faces scrutiny over the contested 'market dilution' paper, whose co-author disclosed funding from Susman Godfrey. Plaintiffs in two other cases later dropped reliance on the paper.",
+   "ev": "",
+   "cos": [
+    "Meta",
+    "Susman Godfrey",
+    "OpenAI"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/07/paramveer-dhillon-co-author-of-contested-market-dilution-paper-faces-scrutiny-new-scrutiny-in-meta-case/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9d1264671898",
+   "d": "2026-12-04",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Second Circuit revives Raw Story's DMCA claim against OpenAI in 2-1 ruling",
+   "facts": "The court reversed a district court dismissal, finding Raw Story Media sufficiently alleged Article III injury on its claim over removal of copyright management information. Judge Jacobs dissented.",
+   "ev": "reported",
+   "cos": [
+    "OpenAI",
+    "Raw Story Media"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/04/2d-circuit-opinion-in-raw-story-media-v-openai-court-finds-article-iii-standing-reversing-district-courts-dismissal/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7f594df0f6a7",
+   "d": "2026-12-04",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Dow Jones and Perplexity dismiss their lawsuit with prejudice",
+   "facts": "The parties in Dow Jones v. Perplexity filed to dismiss both claims and counterclaims with prejudice, and Judge Jon Tigar has terminated the case.",
+   "ev": "reported",
+   "cos": [
+    "Dow Jones",
+    "Perplexity"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/04/brave-software-news-corp-settle-case/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "55ef04f0238d",
+   "d": "2026-12-04",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "10th Circuit adopts AI use rules effective January 1, 2027",
+   "facts": "The U.S. Court of Appeals for the 10th Circuit amended its rules to add AI requirements, posted in final form on November 27. They take effect January 1, 2027 and apply to all appeals. The author criticises such rules as adding cost and complexity.",
+   "ev": "",
+   "cos": [
+    "U.S. Court of Appeals for the 10th Circuit"
+   ],
+   "topics": [
+    "court rules on AI"
+   ],
+   "src": [
+    {
+     "n": "Above the Law",
+     "u": "https://abovethelaw.com/2026/12/the-10th-circuits-new-ai-rules-rules-for-rules-sake/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9c266ea6b39c",
+   "d": "2026-12-03",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "firms",
+   "mat": "production",
+   "head": "Simpson Thacher commits over one million lawyer hours to building AI tools",
+   "facts": "The five-year plan includes piloting a private funds tool with Scale AI that uses four decades of negotiated agreements to help draft, review and track documents.",
+   "ev": "reported",
+   "cos": [
+    "Simpson Thacher",
+    "Scale AI"
+   ],
+   "topics": [
+    "law firms",
+    "contract review"
+   ],
+   "src": [
+    {
+     "n": "Above the Law",
+     "u": "https://abovethelaw.com/2026/12/simpson-thachers-ai-plan-comes-with-a-million-hour-commitment/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1cae02a9142e",
+   "d": "2026-12-03",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "firms",
+   "mat": "production",
+   "head": "Pillsbury uses ChatGPT Enterprise to surface prior deal provisions for lawyers",
+   "facts": "Pillsbury's Chief AI Officer Oz Benamram describes using ChatGPT Enterprise to help lawyers find and compare how the firm handled provisions in comparable past deals. The firm's aim is to bring prior work into lawyers' decisions.",
+   "ev": "",
+   "cos": [
+    "Pillsbury",
+    "OpenAI"
+   ],
+   "topics": [
+    "law firms"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/business/customer-stories/pillsbury"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "442ec0446a6f",
+   "d": "2026-12-03",
+   "type": "company",
+   "tier": "also",
+   "stage": "firms",
+   "mat": "production",
+   "head": "Manifest buys New York immigration boutique DiRaimondo & Schroeder",
+   "facts": "Artificial Lawyer reports that Manifest, an AI-native immigration firm, bought DiRaimondo & Schroeder, a New York corporate immigration boutique with over 130 corporate clients. Manifest believes this is a first for a traditional firm.",
+   "ev": "",
+   "cos": [
+    "Manifest",
+    "DiRaimondo & Schroeder"
+   ],
+   "topics": [
+    "law firms"
+   ],
+   "src": [
+    {
+     "n": "Artificial Lawyer",
+     "u": "https://www.artificiallawyer.com/2026/12/03/newmods-move-centre-stage-as-manifest-buys-law-firm/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "588389cc6084",
+   "d": "2026-12-03",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Music publishers and Anthropic agree Phase I discovery in joint filing",
+   "facts": "Round Hill Music, Sony Music Publishing and Anthropic filed a joint case management statement before Judge Eumi Lee in the music lawsuits against Anthropic. They agreed to Phase I discovery, coordinated with the expected summary judgment ruling in Concord Music.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "Round Hill Music",
+    "Sony Music Publishing"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/03/round-hill-music-sony-music-anthropic-file-case-management-statement/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d856a05e069a",
+   "d": "2026-12-03",
+   "type": "article",
+   "tier": "also",
+   "stage": "research",
+   "mat": "product",
+   "head": "Harvey fine-tunes NVIDIA retrieval models, lifting US case law recall 12.7%",
+   "facts": "Harvey, Trajectory and NVIDIA fine-tuned NVIDIA's Nemotron 3.5 retrieval models on synthetic legal research questions. Harvey says recall and NDCG rose 12.7% and 13.6% on a US Case Law dataset, and its agent cited over 30% more relevant cases.",
+   "ev": "",
+   "cos": [
+    "Harvey",
+    "Trajectory",
+    "NVIDIA"
+   ],
+   "topics": [
+    "legal research",
+    "legal agents"
+   ],
+   "src": [
+    {
+     "n": "Harvey",
+     "u": "https://www.harvey.ai/blog/fine-tuning-retrieval-models-for-legal-research"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3cc622ece52c",
+   "d": "2026-12-02",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Third Circuit denies Ross Intelligence rehearing in Thomson Reuters copyright case",
+   "facts": "The appeals court refused Ross Intelligence's petition for panel and en banc rehearing. A Gibson Dunn representative told Courthouse News that they plan to seek Supreme Court review.",
+   "ev": "reported",
+   "cos": [
+    "Ross Intelligence",
+    "Thomson Reuters"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits",
+    "legal research"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/02/third-circuit-denies-en-banc-petition-in-thomson-reuters-v-ross-intelligence/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "75b140693c7f",
+   "d": "2026-12-02",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Parents sue Google in Texas federal court over Gemini in K-12 schools",
+   "facts": "Parents sued Google in Texas federal court, asking the court to remove Gemini from K-12 education products or let schools and parents control student access. The suit was filed by McKool Smith with Tech Justice Law, EdTech Law Center and Social Media Victims Law Center. Google said it is reviewing the claims.",
+   "ev": "",
+   "cos": [
+    "Google",
+    "McKool Smith",
+    "Tech Justice Law",
+    "EdTech Law Center",
+    "Social Media Victims Law Center"
+   ],
+   "topics": [
+    "product liability lawsuits"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/national/2026/12/02/894237.htm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2f940dd24870",
+   "d": "2026-12-02",
+   "type": "article",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "production",
+   "head": "Hendrix amended complaint alleges Apple ran book scanning project Project Borders",
+   "facts": "A First Amended Complaint in Hendrix v. Apple alleges Apple used copies of plaintiffs' books from shadow libraries and ran a book scanning project called Project Borders, started in 2025. The court granted sealing of certain details.",
+   "ev": "",
+   "cos": [
+    "Apple"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/02/apple-had-a-book-scanning-project-too-court-documents-reveal/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f88269c3ba41",
+   "d": "2026-12-02",
+   "type": "launch",
+   "tier": "also",
+   "stage": "research",
+   "mat": "product",
+   "head": "Harvey launches Case Law Citator and Brief Cite Check for US litigators",
+   "facts": "Harvey says its new Case Law Citator checks whether a case is still good law, including whether a specific argument remains supported. Brief Cite Check verifies that each citation in a brief says what the filer claims.",
+   "ev": "",
+   "cos": [
+    "Harvey"
+   ],
+   "topics": [
+    "legal research",
+    "invented citations"
+   ],
+   "src": [
+    {
+     "n": "Harvey",
+     "u": "https://www.harvey.ai/blog/us-case-law-citator-and-brief-cite-check"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "919594c7811c",
+   "d": "2026-12-02",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Doe v. GitHub returns to district court amid contract claim dispute",
+   "facts": "In Doe 1 v. GitHub, the parties dispute whether a contract claim is cognizable after the Ninth Circuit affirmed dismissal of the DMCA CMI removal claim. They have proposed a schedule for the case before Judge Tigar.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/02/doe-1-v-github-is-back-in-district-court-parties-dispute-over-contract-claim/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2415c5f43c19",
+   "d": "2026-12-01",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Canadian court dismisses copyright claim over Meta's LLaMa training outside Canada",
+   "facts": "In Clare v. Meta, the Federal Court applied copyright's territoriality principle: the claim under Canadian law was based solely on Meta's alleged conduct outside Canada. The decision is dated November 24, 2026.",
+   "ev": "reported",
+   "cos": [
+    "Meta"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/01/respecting-principle-of-territoriality-canadian-court-dismisses-copyright-claim-based-on-metas-training-of-llama-outside-of-canada-download-pdf/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1efe4296ddd0",
+   "d": "2026-12-01",
+   "type": "policy",
+   "tier": "main",
+   "stage": "courts",
+   "mat": "",
+   "head": "US judge admonishes lawyer for relying on real-time AI during hearing",
+   "facts": "Judge Nancy Rosenstengel wrote that the plaintiff's lawyer in a disability case against U.S. Steel was almost entirely dependent on AI to address the court. The lawyer told Reuters his AI was trained on case records and offline.",
+   "ev": "reported",
+   "cos": [
+    "U.S. Steel"
+   ],
+   "topics": [
+    "court rules on AI",
+    "legal ethics and privilege"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9b803bdcbbac",
+   "d": "2026-12-01",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "research",
+   "mat": "research",
+   "head": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
+   "facts": "Study benchmarks five small language models in a local legal RAG pipeline using BM25 retrieval over the FIRE 2019 AILA corpus. Qwen2.5-1.5B reached 1.00 structural usability but 0.16 citation-grounded response rate.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "legal research",
+    "legal benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.01130"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "32d92d6521b4",
+   "d": "2026-12-01",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Anthropic urges dismissal of Carreyrou-led claims in Bartz case",
+   "facts": "Anthropic filed a reply supporting its motion to dismiss claims by the Bartz plaintiffs led by John Carreyrou, also known as Cambronne. The case is before Judge P. Casey Pitts.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/01/anthropic-reply-in-support-of-dismissal-of-claims-by-john-carreyrou-aka-cambronne/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3a32d1836ac0",
+   "d": "2026-12-01",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Hachette opposes Google dismissal motion, citing Common Crawl and C4 datasets",
+   "facts": "Hachette Book Group opposed Google's motion to dismiss in Hachette v. Google before Judge Loretta Preska. It argues Google repeatedly downloaded web-scraped datasets, including Common Crawl and C4, that allegedly contained its works.",
+   "ev": "",
+   "cos": [
+    "Hachette Book Group",
+    "Google"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/01/hachette-book-group-tries-to-stave-off-dismissal-of-claims-v-google/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "de75e852f2c0",
+   "d": "2026-12-01",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Disney and MiniMax say they do not know if China will approve source code",
+   "facts": "The parties in Disney v. MiniMax answered Judge Blumenfeld's questions on whether Chinese government approval of source code production is likely in time. The defendants say they do not know, and the parties proposed status reports in 2027.",
+   "ev": "",
+   "cos": [
+    "Disney",
+    "MiniMax"
+   ],
+   "topics": [
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/01/disney-nanonoble-answer-judge-blumenfelds-questions-re-discovery-of-source-code-approval-from-china/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "84b997388392",
+   "d": "2026-12-01",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "EVOX opposes Stability AI, DeviantArt and Hugging Face dismissal motions",
+   "facts": "EVOX Productions filed three oppositions to motions to dismiss from Stability AI, DeviantArt and Hugging Face before Judge Christina Snyder. EVOX agreed to voluntarily dismiss Runway AI, which had also moved to dismiss.",
+   "ev": "",
+   "cos": [
+    "EVOX Productions",
+    "Stability AI",
+    "DeviantArt",
+    "Hugging Face",
+    "Runway AI"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/01/evox-productions-opposes-dismissal-motions-of-stability-ai-deviantart-hugging-face-but-runway-ai-is-voluntarily-dismissed-from-lawsuit/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6667fbc5da48",
+   "d": "2026-12-01",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Judge Pitts assigned Chicken Soup v. SpaceX Superintelligence; Judge Orrick, Cambronne v. SpaceX Superintelligence",
+   "facts": "Copyright suits by Cambronne, Cognella and Chicken Soup for the Soul against SpaceX Superintelligence were assigned to Judges Orrick, Pitts and Gilliam. The cases may be deemed related to the first filed.",
+   "ev": "",
+   "cos": [
+    "SpaceX Superintelligence"
+   ],
+   "topics": [
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/01/judge-pitts-assigned-chicken-soup-v-spacex-superintelligence-judge-orrick-cambronne-v-spacex-superintelligence/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9094667d5016",
+   "d": "2026-11-30",
+   "type": "company",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "production",
+   "head": "Apple signs news publisher deals to supply Siri AI with current information",
+   "facts": "Apple says publishers including Associated Press, BBC, CNN and The Washington Post will supply reporting to Siri AI. Terms were not disclosed; The Information reported that publishers are paid from a revenue pool.",
+   "ev": "reported",
+   "cos": [
+    "Apple",
+    "Associated Press",
+    "BBC",
+    "CNN",
+    "The Washington Post"
+   ],
+   "topics": [
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9249151b1147",
+   "d": "2026-11-30",
+   "type": "launch",
+   "tier": "main",
+   "stage": "firms",
+   "mat": "product",
+   "head": "Amazon Web Services launches legal AI agents in AWS Quick preview",
+   "facts": "AWS adds legal agents, skills and integrations to its Quick workspace, naming partners including Thomson Reuters, Harvey, Legora and Clio. The legal capabilities are in preview and support work such as contract drafting and negotiation.",
+   "ev": "company claim",
+   "cos": [
+    "Amazon",
+    "Thomson Reuters",
+    "Harvey",
+    "Legora",
+    "Clio"
+   ],
+   "topics": [
+    "legal agents",
+    "contract review",
+    "law firms"
+   ],
+   "src": [
+    {
+     "n": "LawSites",
+     "u": "https://www.lawnext.com/2026/11/amazon-becomes-the-fifth-tech-giant-to-target-legal-along-with-the-productivity-tools-lawyers-use-every-day.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ff948004396f",
+   "d": "2026-11-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "firms",
+   "mat": "production",
+   "head": "Anthropic study finds high-value AI use requires workflow and organisational change",
+   "facts": "An Anthropic study of 66 face-to-face interviews across 58 companies, including lawyers, found that high-value AI deployments require changes to processes. Uses without workflow redesign had little benefit, according to Artificial Lawyer's report.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "law firms",
+    "in-house legal teams"
+   ],
+   "src": [
+    {
+     "n": "Artificial Lawyer",
+     "u": "https://www.artificiallawyer.com/2026/11/30/anthropic-high-value-ai-demands-organisational-change/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "99d514ec7b24",
+   "d": "2026-11-30",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Users sue Perplexity over Comet browser tracking after privacy toggle was off",
+   "facts": "A proposed class action filed Nov. 27 in San Francisco federal court alleges Perplexity's Comet browser collected URLs of websites visited after users switched off tracking. The suit cites the federal Electronic Communications Privacy Act and California privacy laws.",
+   "ev": "",
+   "cos": [
+    "Perplexity"
+   ],
+   "topics": [
+    "privacy lawsuits"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/national/2026/11/30/893959.htm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "19111aeb268e",
+   "d": "2026-11-30",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Kadrey and Meta dispute privilege over documents on shadow library use",
+   "facts": "The parties submitted a letter to Magistrate Judge Hixson disputing the scope of attorney-client privilege for documents on Meta's use of shadow libraries. The dispute is in the Kadrey case and related AI copyright suits.",
+   "ev": "",
+   "cos": [
+    "Meta"
+   ],
+   "topics": [
+    "legal ethics and privilege",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/11/30/kadrey-meta-dispute-scope-of-attorney-client-privilege-related-to-documents-about-use-of-shadow-libraries/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "75a488b356ca",
+   "d": "2026-11-27",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "research",
+   "mat": "research",
+   "head": "Can an LLM Reason Like a Lawyer? Benchmarking the ability of LLMs to map the facts of a case to the elements of the applicable legal rule",
+   "facts": "Introduces LegalReasoningBench, which tests whether LLMs map case facts to the elements of a legal rule, using 375 ECtHR judgments on Art. 11 ECHR. The authors say models predict violations reasonably well but attribute facts to doctrinal elements substantially worse.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "legal benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.37706"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e6e038d71a9f",
+   "d": "2026-11-26",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "News plaintiffs seek summary judgment against OpenAI over outputs and RAG",
+   "facts": "The News Plaintiffs filed a summary judgment motion against OpenAI concerning model outputs and retrieval-augmented generation (RAG). The filing is heavily redacted.",
+   "ev": "reported",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/11/26/news-plaintiffs-file-their-summary-judgment-motion-on-rag-and-outputs-v-openai/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c78f2ff8cf48",
+   "d": "2026-11-26",
+   "type": "paper",
+   "tier": "also",
+   "stage": "research",
+   "mat": "research",
+   "head": "LegalScope: Measuring Exam-to-Case Transfer in LLM Legal Reasoning",
+   "facts": "A benchmark pairing 861 legal-exam questions with 276 lawyer-reviewed case prompts from de-identified Chinese judgments, tested on 28 model groups. Public-exam scores correlate with real-case scores (Pearson r = 0.817) but do not fully predict them.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "legal benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.35671"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9c21d894eb0e",
+   "d": "2026-11-26",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Judge Lin now presides over five music copyright cases against Suno",
+   "facts": "Five music cases against Suno are now before Judge Lin in N.D. California, with three before Judge Saylor IV in Massachusetts and one in N.D. Illinois. UMG Recordings v. Suno II covers 60,202 additional works.",
+   "ev": "",
+   "cos": [
+    "Suno"
+   ],
+   "topics": [
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/11/26/judge-lin-relates-music-cases-v-suno-in-nd-cal-total-cases-5/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "eaa53ad9ff78",
+   "d": "2026-11-25",
+   "type": "launch",
+   "tier": "also",
+   "stage": "firms",
+   "mat": "product",
+   "head": "Simmons & Simmons launches Lex-Ray tool for UK and EU legislation research",
+   "facts": "Simmons & Simmons has launched Lex-Ray, a platform that surfaces UK and EU legislation with linked definitions, cross-references and amendment history. It offers an API and MCP integration for AI tools.",
+   "ev": "",
+   "cos": [
+    "Simmons & Simmons"
+   ],
+   "topics": [
+    "legal research",
+    "law firms"
+   ],
+   "src": [
+    {
+     "n": "Artificial Lawyer",
+     "u": "https://www.artificiallawyer.com/2026/11/25/simmons-simmons-launches-lex-ray-legislation-tool/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a6dc5eeb9fae",
+   "d": "2026-11-25",
+   "type": "article",
+   "tier": "also",
+   "stage": "access",
+   "mat": "research",
+   "head": "AI-driven public records requests strain small-town clerks across the US",
+   "facts": "Reports that AI-powered data firms and easier AI-drafted requests are increasing public records demands on local agencies, using a Vermont town clerk as an example. Startups have raised upwards of $100 million to mine agency records.",
+   "ev": "",
+   "cos": [
+    "SmartProcure"
+   ],
+   "topics": [
+    "legal technology funding"
+   ],
+   "src": [
+    {
+     "n": "MIT Technology Review",
+     "u": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4a5c19caebe6",
+   "d": "2026-11-25",
+   "type": "launch",
+   "tier": "also",
+   "stage": "firms",
+   "mat": "product",
+   "head": "Walton launches autonomous transaction system built on firms' past deal work",
+   "facts": "Walton, a US legal AI startup, has launched a transaction system that uses a firm's past work and legal engineers to build an execution graph sequencing future deal drafting, negotiation and closing. Attorneys review and can override its output.",
+   "ev": "",
+   "cos": [
+    "Walton"
+   ],
+   "topics": [
+    "legal agents",
+    "law firms"
+   ],
+   "src": [
+    {
+     "n": "Artificial Lawyer",
+     "u": "https://www.artificiallawyer.com/2026/11/25/walton-launches-autonomous-transaction-system/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "597feb24aee3",
+   "d": "2026-11-25",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Etsy CEO clarifies AI terms, denies training AI to copy sellers' items",
+   "facts": "Etsy's CEO says a terms of service update was not meant to let the company train AI models to create copycats of sellers' items, after seller backlash. She admitted the team should have given more context.",
+   "ev": "",
+   "cos": [
+    "Etsy"
+   ],
+   "topics": [
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/tech-policy/2026/11/etsy-clarifies-ai-terms-after-seller-backlash/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d19f863b0c99",
+   "d": "2026-11-25",
+   "type": "article",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "production",
+   "head": "New York Times tells freelance photographers to avoid latest Photoshop over AI metadata",
+   "facts": "A Hacker News link to The Verge reports that The New York Times emailed freelance photographers asking them not to use the newest Photoshop, saying 2027 AI features may tag photos as AI-generated in metadata.",
+   "ev": "",
+   "cos": [
+    "New York Times",
+    "Adobe",
+    "The Verge"
+   ],
+   "topics": [
+    "AI evidence",
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50647673"
+    },
+    {
+     "n": "theverge.com",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 697
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "48289ee6132e",
+   "d": "2026-11-24",
+   "type": "company",
+   "tier": "main",
+   "stage": "firms",
+   "mat": "research",
+   "head": "OpenAI held talks to hire team from AI native law firm",
+   "facts": "Artificial Lawyer reports, citing a source, that OpenAI sought to take on key staff from a US new model law firm, which rejected the offer. The outlet did not name the firm, and OpenAI had not responded to its request for comment.",
+   "ev": "reported",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "law firms"
+   ],
+   "src": [
+    {
+     "n": "Artificial Lawyer",
+     "u": "https://www.artificiallawyer.com/2026/11/24/openai-held-talks-with-ai-native-law-firm/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6d42936c956a",
+   "d": "2026-11-24",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Judge Blumenfeld seeks briefing on China's delay approving Minimax source code discovery",
+   "facts": "A judge ordered the parties in Disney v. Minimax to file a supplemental report by November 30 on whether China will approve source code production. The parties had asked to delay deadlines by up to six and a half months.",
+   "ev": "",
+   "cos": [
+    "Disney",
+    "MiniMax"
+   ],
+   "topics": [
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/11/24/discovery-of-source-code-approved-from-china-delays-disney-suit-v-minimax/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7d84aae91b2f",
+   "d": "2026-11-24",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Judge Tigar lets NVIDIA book authors add distribution and torrenting claims",
+   "facts": "Judge Tigar granted the Nazemian book authors leave to file a Second Amended Complaint adding distribution theories based on alleged BitTorrent use, a PDF extraction project with Adobe, and partnerships with Cohere and Imbue. He denied NVIDIA's appeal on the timing of its defense.",
+   "ev": "",
+   "cos": [
+    "NVIDIA",
+    "Adobe",
+    "Cohere",
+    "Imbue"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/11/24/judge-tigar-grants-nazemian-book-authors-leave-to-amend-to-add-distribution-claim-based-on-nvidias-alleged-torrenting-extraction-project-with-adobe-and-to-other-business-partners/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4292a44ec408",
+   "d": "2026-11-23",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "research",
+   "mat": "research",
+   "head": "GlobalHRBench: Does Changing the Question Language Change the Legal Answer?",
+   "facts": "A benchmark of 240 employment-law problems across eight jurisdictions and eight languages, tested on nine models. It finds GPT-6.1 Sol leads at 76.2% strict passes, with a 5.8% relative best-to-worst language decline.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI",
+    "Anthropic",
+    "DeepSeek"
+   ],
+   "topics": [
+    "legal benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29852"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c7533e75cfc3",
+   "d": "2026-11-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "research",
+   "head": "US map of copyright suits against AI companies rises to 169 cases",
+   "facts": "A tracker adds three copyright suits against AI companies, bringing the US map to 169 total. It also renames the Ted Entertainment cases to Fisher.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "Meta",
+    "ByteDance"
+   ],
+   "topics": [
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/11/23/latest-us-map-of-suits-v-ai-companies-total-169/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "aa66d1ea3b73",
+   "d": "2026-11-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "research",
+   "mat": "research",
+   "head": "CLAIMGATE: Cautious On-Device Checking of Spoken Legal and Clinical Claims",
+   "facts": "The paper presents an on-device assistant that flags spoken legal and medical claims, retrieves official rules and labels them with citations. On 141 traffic-stop claims, it reaches 80.1% accuracy and cuts serious errors from 20 to 5.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "legal research"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.31569"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  }
+ ],
+ "sources": [
+  {
+   "name": "Artificial Lawyer",
+   "code": "ARTL"
+  },
+  {
+   "name": "LawSites",
+   "code": "LAWS"
+  },
+  {
+   "name": "Legal Dive",
+   "code": "LGLD"
+  },
+  {
+   "name": "Above the Law",
+   "code": "ABTL"
+  },
+  {
+   "name": "ChatGPT Is Eating the World",
+   "code": "CGEW"
+  },
+  {
+   "name": "SCOTUSblog",
+   "code": "SCOT"
+  },
+  {
+   "name": "Law.com",
+   "code": "LAWC"
+  },
+  {
+   "name": "Harvey",
+   "code": "HRVY"
+  },
+  {
+   "name": "arXiv",
+   "code": "ARXV"
+  }
+ ]
+}

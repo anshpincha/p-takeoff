@@ -1,0 +1,4478 @@
+{
+ "refreshes": [
+  {
+   "at": "2026-12-22T15:43:15Z",
+   "since": "2026-11-22T00:00:00Z",
+   "added": 195,
+   "merged": 0,
+   "headlines": 405,
+   "secs": 494,
+   "cut": 6,
+   "failed": []
+  }
+ ],
+ "items": [
+  {
+   "id": "ece359beb10f",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "main",
+   "stage": "work",
+   "mat": "production",
+   "head": "Claude Code creator Boris Cherny declares the \"software singularity\" has arrived",
+   "facts": "Cherny argues AI now turns ideas into working software faster than humans can plan. He says AI writes nearly 100% of Anthropic's code, the company scrapped long-term product roadmaps, and fewer bugs reach production.",
+   "ev": "opinion",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "coding agents",
+    "developer productivity",
+    "programming jobs"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9621bc27b75b",
+   "d": "2026-12-22",
+   "type": "launch",
+   "tier": "main",
+   "stage": "review",
+   "mat": "product",
+   "head": "Anthropic details Claude Approvals, which lets pull requests merge without routine human review",
+   "facts": "The beta policy engine runs checks and classifiers on each pull request. Anthropic says its Code Review agent caught close to 80 per cent of real historical incidents; weekly merged changes grew from 3099 to 38876 between June and November 2026.",
+   "ev": "company claim",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "code review",
+    "coding agents",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ec0e51085151",
+   "d": "2026-12-22",
+   "type": "company",
+   "tier": "also",
+   "stage": "work",
+   "mat": "product",
+   "head": "Lazyweb, founded by growth executives, reports 0 to $1M ARR in two months",
+   "facts": "Lazyweb, built by growth executives, applies AI to product growth work.",
+   "ev": "",
+   "cos": [
+    "Lazyweb"
+   ],
+   "topics": [
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "a16z speedrun",
+     "u": "https://speedrun.a16z.com/companies/lazyweb"
+    }
+   ],
+   "scores": [],
+   "acc": "speedrun",
+   "undated": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "83f627aacfcd",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "review",
+   "mat": "production",
+   "head": "Appian survey: over 4 in 5 firms spend 10%+ of tech budget on AI code",
+   "facts": "Appian surveyed nearly 900 enterprise AI and IT leaders. It reports over 70% said early development was faster with AI but later testing took more time, and more than 4 in 5 allocate at least 10% of technology budget to maintaining AI-generated code.",
+   "ev": "",
+   "cos": [
+    "Appian"
+   ],
+   "topics": [
+    "AI-written code quality",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "Cybersecurity Dive",
+     "u": "https://www.cybersecuritydive.com/news/enterprises-technical-debt-generated-code/886575/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a055bfd02507",
+   "d": "2026-12-21",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "OpenAI's GPT-Ada enters private preview in GitHub Copilot",
+   "facts": "GitHub says the model is built for complex, long-running coding work and can coordinate multiple agents across large codebases. Access is limited to selected Copilot Business and Enterprise customers, expanding as capacity and safeguards allow.",
+   "ev": "company claim",
+   "cos": [
+    "GitHub",
+    "OpenAI"
+   ],
+   "topics": [
+    "coding agents",
+    "long-running tasks",
+    "code models"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "05b3e0617da1",
+   "d": "2026-12-21",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "work",
+   "mat": "production",
+   "head": "OpenAI's GPT-Ada builds editable 3D worlds for games via Voyager early access",
+   "facts": "OpenAI says its GPT-Ada model, available to select companies through the Voyager program, can create editable 3D worlds, and used it to build two games, including one for the CRITTERZ animated film.",
+   "ev": "",
+   "cos": [
+    "OpenAI",
+    "Native Foreign",
+    "Amersia"
+   ],
+   "topics": [
+    "app builders"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/index/next-generation-game-development"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "48d7769183c4",
+   "d": "2026-12-21",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "work",
+   "mat": "production",
+   "head": "Kiro Crew team describes controls for 1,000 PRs a week across five stages",
+   "facts": "The Kiro Crew team, from Amazon, describes the controls behind its pipeline merging about 1,000 pull requests a week, including spending about 20 per cent of time on automation and test coverage above 90 per cent.",
+   "ev": "",
+   "cos": [
+    "Amazon"
+   ],
+   "topics": [
+    "coding agents",
+    "software testing"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/kiro-crew-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "64a494f1360a",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization",
+   "facts": "Paper introduces BG-100, a benchmark asking coding agents to turn the rules of 100 board games into Python engines, and BG-DIVER, a test generator that covers 88.2% of rule requirements on average versus 49.6% for untargeted exploration.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "software testing"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.34655"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "dbda25e478c3",
+   "d": "2026-12-21",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "production",
+   "head": "JetBrains self-hosts Junie Lite on open Qwen3.6-27B, reports roughly 3.3× throughput gain",
+   "facts": "JetBrains describes running its free Junie Lite agent tier on its own infrastructure using the open Qwen3.6-27B model. Combined routing, caching and speculative decoding raised throughput by roughly 3.3× without sacrificing quality, the company says.",
+   "ev": "",
+   "cos": [
+    "JetBrains"
+   ],
+   "topics": [
+    "coding agents",
+    "code models",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "JetBrains",
+     "u": "https://blog.jetbrains.com/ai/2026/12/bridging-the-frontier-with-efficiency-self-hosting-junie-lite/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "13bca43dba6b",
+   "d": "2026-12-21",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Storybook 11 adds agent skills and a headless CLI for coding agents",
+   "facts": "Chromatic released Storybook 11 with four official workflow skills for coding agents, a headless CLI, and stable CSF 4 factories. Official plugins ship for Claude Code and Codex, and the MCP server from version 10 remains supported.",
+   "ev": "",
+   "cos": [
+    "Storybook",
+    "Chromatic"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a373fd5fcd7a",
+   "d": "2026-12-21",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "Senior SWE-bench: Evaluating Coding Agents as Senior Software Engineers",
+   "facts": "Researchers introduce Senior SWE-bench, 100 tasks of underspecified senior-level feature and bug work, graded by a verification agent and a taste judge. The best behavioral-correctness avg@3 across 46 frontier agent configurations is 60.7%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "AI-written code quality"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.35119"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "789bb66e51cb",
+   "d": "2026-12-21",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "groundcover launches Investigations, a shared incident workspace for engineers and AI agents",
+   "facts": "groundcover announced Investigations on 19 November, a shared workspace where an investigator agent tests hypotheses against production telemetry and a moderator agent checks evidence. Engineers can watch and redirect the work while it runs.",
+   "ev": "",
+   "cos": [
+    "groundcover"
+   ],
+   "topics": [
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a8ba18ea41dc",
+   "d": "2026-12-20",
+   "type": "paper",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "research",
+   "head": "Diluted, Not Removed: How System Limits Slow Down AI Coding Agents",
+   "facts": "Study of 2,199 Claude Code runs on cloud VMs finds that a quarter-core CPU limit makes the agent's machine work 3.9 to 4.8 times longer, but user waits only 1.8 to 2.6 times longer.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "coding agents",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.33685"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "cda46327dfe6",
+   "d": "2026-12-20",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "CryptoCTBench: Can LLMs Write Correct, Constant-Time Cryptography? Evidence from ML-KEM and Ascon",
+   "facts": "A benchmark of 780 LLM-generated C implementations of Ascon-AEAD128 and ML-KEM-768 across 13 model entries. Flagship models mostly wrote correct code, but about half of correct ML-KEM samples had input-dependent cycle counts on an emulated Cortex-M0.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "code security",
+    "code models",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3486"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4a1774412d32",
+   "d": "2026-12-19",
+   "type": "launch",
+   "tier": "main",
+   "stage": "review",
+   "mat": "product",
+   "head": "Anthropic open-sources Rattle, a Rust-like language with formal verification",
+   "facts": "The research preview lets developers or AI models write specifications and proofs that are checked automatically down to machine code. Anthropic says it is not production-ready and lacks a security audit. The Register reports programmers' initial reaction leaned negative.",
+   "ev": "company claim",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "AI-written code quality",
+    "open-source software",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "97ec4a078695",
+   "d": "2026-12-19",
+   "type": "paper",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled…",
+   "facts": "A single-practitioner study over 15 months of Cursor, Claude Code, Codex and Antigravity traces reports that 79.63% of surviving code files stayed uncommitted. It also finds 222 pseudo-assertions in 3 of 16 tested projects.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "long-running tasks",
+    "coding agents",
+    "software testing"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.31933"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a5494767a457",
+   "d": "2026-12-19",
+   "type": "company",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "microsandbox offers isolated sandboxes for AI agents across devices and clouds",
+   "facts": "Y Combinator company microsandbox provides isolated, portable sandboxes for AI agents behind one API across macOS, Linux, Windows, browsers, mobile, cloud and self-hosted infrastructure. Its microVM runtime is open source under Apache-2.0.",
+   "ev": "",
+   "cos": [
+    "microsandbox"
+   ],
+   "topics": [
+    "DevOps and infrastructure",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/microsandbox"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "dbaa7980ddde",
+   "d": "2026-12-19",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Google releases open-source tool to cut coding agent token use",
+   "facts": "Google has released an open-source tool that reduces token usage for coding agents, according to the linked Google Cloud page.",
+   "ev": "",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "coding agents",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50967147"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 116
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f607f5dfec9a",
+   "d": "2026-12-18",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Perplexity launches coding agent that switches between AI models mid-task",
+   "facts": "Perplexity for Engineering runs agents across multiple machines and connects sessions on desktop, mobile and web, using models from Anthropic, OpenAI and Google. Switching models mid-task incurs extra inference cost.",
+   "ev": "reported",
+   "cos": [
+    "Perplexity"
+   ],
+   "topics": [
+    "coding agents",
+    "IDEs and editors"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/perplexity-engineering-coding-agent/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "633d7eb09ae3",
+   "d": "2026-12-18",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Google's Gemini Helium becomes generally available in GitHub Copilot",
+   "facts": "GitHub says the model is intended for agentic coding with tool calls. It is offered on Copilot Pro, Pro+, Max, Business and Enterprise plans with usage-based billing at provider list pricing, with gradual rollout.",
+   "ev": "company claim",
+   "cos": [
+    "GitHub",
+    "Google"
+   ],
+   "topics": [
+    "coding agents",
+    "IDEs and editors",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6ea3b1b4d8ee",
+   "d": "2026-12-18",
+   "type": "launch",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "Meta releases Muse Glimmer 1.5, a 30B open-weight model for local coding",
+   "facts": "The Apache 2.0 model runs on an RTX 4090 or 32GB M4 and M5 Macs. On Meta-provided benchmarks it scores 74.1 on DeepSWE 1.1, up from 4.4 for Glimmer 1.0.",
+   "ev": "company claim",
+   "cos": [
+    "Meta"
+   ],
+   "topics": [
+    "code models",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/meta-muse-glimmer-1-5-local/"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "DeepSWE 1.1",
+     "system": "Muse Glimmer 1.5",
+     "value": 74.1,
+     "unit": ""
+    },
+    {
+     "benchmark": "FrontierCode-AA 2.0",
+     "system": "Muse Glimmer 1.5",
+     "value": 26.2,
+     "unit": ""
+    },
+    {
+     "benchmark": "Terminal-Bench 4.1",
+     "system": "Muse Glimmer 1.5",
+     "value": 34.9,
+     "unit": ""
+    },
+    {
+     "benchmark": "Artificial Analysis Intelligence Index",
+     "system": "Muse Glimmer 1.5",
+     "value": 34,
+     "unit": ""
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "224efa9add59",
+   "d": "2026-12-18",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "production",
+   "head": "OpenAI models build Etched inference kernel at 97% of roofline in 28 hours",
+   "facts": "OpenAI and Etched say OpenAI models wrote a numerically accurate Kimi-K3 Gated MLA kernel for Etched hardware, optimized to 97% of roofline in 28 hours. The models were given only Etched's documentation for the programming model and architecture.",
+   "ev": "",
+   "cos": [
+    "OpenAI",
+    "Etched"
+   ],
+   "topics": [
+    "code models",
+    "long-running tasks"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/index/faster-inference-with-etched"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c08f1337264c",
+   "d": "2026-12-18",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "review",
+   "mat": "production",
+   "head": "Qodo reports GPT-5.6 reviews code 1.5x as fast with 50% fewer tokens",
+   "facts": "OpenAI reports, with Qodo, that GPT-5.6 runs code reviews 1.5x as fast as GPT-5.5 using 50% fewer tokens on Qodo's benchmark. It also says GPT-6 raises the share of bug findings users act on by 20% over GPT-5.6.",
+   "ev": "",
+   "cos": [
+    "Qodo",
+    "OpenAI"
+   ],
+   "topics": [
+    "code review",
+    "code models"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/business/customer-stories/qodo"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "120b6e63fa50",
+   "d": "2026-12-18",
+   "type": "launch",
+   "tier": "also",
+   "stage": "models",
+   "mat": "product",
+   "head": "Hugging Face releases Qwen4 LoRA adapter using 21% fewer output tokens",
+   "facts": "Hugging Face releases Qwen4-35B-A3B-pi-adapted, a LoRA harness adapter for the Pi coding agent that covers all three reasoning levels. On SWE-bench Pro Hard, the adapter at high effort uses 21% fewer output tokens per solved attempt than the base model at low, with both at 69.3%.",
+   "ev": "",
+   "cos": [
+    "Hugging Face"
+   ],
+   "topics": [
+    "coding agents",
+    "code models"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face",
+     "u": "https://huggingface.co/blog/qwen4-harness-adapters"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0c6f363727e4",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Small Coding Agents Fail at the Edit, Not the Search: An Error Budget for Gemma 4 on Grader-Faithful Software Tasks",
+   "facts": "A paper tests the Gemma 4 E2B and E4B models on 100 Python issue-resolution tasks and finds writing the fix is the main loss, not locating code. E4B produces a correct fix for 57% of single-site tasks but 18% of multi-site ones.",
+   "ev": "preprint",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "program repair",
+    "code models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.30224"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5d010abdd31d",
+   "d": "2026-12-18",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+   "facts": "Researchers introduce SWE-Carve, a deterministic method that expands existing benchmark tasks by removing supporting functions without using an LLM. Their DeeperSWE benchmark of 64 multi-file tasks shows five frontier models drop 17.2-32.8 points in Pass@1, scoring 12.5%-35.9%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.30583"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "663a0495f97a",
+   "d": "2026-12-18",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Databricks open-sources Unity Ontology, a context layer for data and agents",
+   "facts": "Databricks says it has open-sourced Unity Ontology, a data context layer formerly called Genie Ontology. The company also announced $4 billion in strategic funding at a $236B valuation.",
+   "ev": "",
+   "cos": [
+    "Databricks"
+   ],
+   "topics": [
+    "databases"
+   ],
+   "src": [
+    {
+     "n": "Latent Space",
+     "u": "https://latent.space/p/databricks-unity-ontology/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0bdb85fbd589",
+   "d": "2026-12-18",
+   "type": "article",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "research",
+   "head": "Netdata CEO says small open-weight models match frontier models on outage diagnosis",
+   "facts": "Netdata CEO Costa Tsaousis says small open-weight models such as GLM-5.3-Flash on two RTX Pro 6000 GPUs identified outage root causes with 100 percent accuracy in testing, when given the right context.",
+   "ev": "",
+   "cos": [
+    "Netdata"
+   ],
+   "topics": [
+    "DevOps and infrastructure",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "01b8d0cf5a6f",
+   "d": "2026-12-17",
+   "type": "funding",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Vertical emerges from stealth with $15 million seed for autonomous engineering agents",
+   "facts": "Vertical is developing a cloud-based agent that handles engineering design, simulation and analysis. Founders Fund and Creandum led the round; the company launches with five customers across Europe and the US.",
+   "ev": "reported",
+   "cos": [
+    "Vertical"
+   ],
+   "topics": [
+    "long-running tasks"
+   ],
+   "src": [
+    {
+     "n": "Tech.eu",
+     "u": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/"
+    }
+   ],
+   "scores": [],
+   "amt": 15,
+   "round": "Seed",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5a5588d50d1d",
+   "d": "2026-12-17",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+   "facts": "TwinEnv-Bench is a benchmark of 93 tasks run in paired baseline and shifted Linux sandboxes. Across nine frontier models, it reports 99.0% baseline competence falling to 48.3% end-to-end pass@1 under shifted environments.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.28863"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 47
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "cbbd2a88afcf",
+   "d": "2026-12-17",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub Copilot becomes generally available in Xcode 27.3's built-in assistant",
+   "facts": "GitHub Copilot is now generally available inside Xcode's built-in coding assistant in Xcode 27.3, without a beta Xcode install. All Copilot plans are supported, and the older extension remains available.",
+   "ev": "",
+   "cos": [
+    "GitHub",
+    "Apple"
+   ],
+   "topics": [
+    "IDEs and editors",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3e6a52e0ab6f",
+   "d": "2026-12-17",
+   "type": "incident",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "",
+   "head": "Google suspends entire GCP project over suspected Gemini terms violation",
+   "facts": "A post on canarics.com says Google suspended its entire GCP project over a suspected Gemini terms violation.",
+   "ev": "",
+   "cos": [
+    "Google",
+    "Google Cloud"
+   ],
+   "topics": [
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50938539"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 462
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "80dd113c0222",
+   "d": "2026-12-17",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub lets Copilot cloud sessions use personal skills and agents via dotfiles",
+   "facts": "GitHub says Copilot in the cloud now reads a .copilot directory from a user's dotfiles repository, so personal skills, custom agents and instructions follow the user across cloud sessions. It is available on github.com and GitHub Enterprise Cloud.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "583fc6834845",
+   "d": "2026-12-17",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Lovable adds native iOS and Android app building from prompts",
+   "facts": "Lovable announced that users can build and launch native iOS and Android apps from prompts, across all its subscription plans. The offering covers app back end, account setup, testing and app store submission.",
+   "ev": "",
+   "cos": [
+    "Lovable"
+   ],
+   "topics": [
+    "app builders"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "cefc05d2036a",
+   "d": "2026-12-17",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "research",
+   "head": "Letta reports mixed Claude and Gemini agent swarm gains 11.5% in vLLM speed",
+   "facts": "Letta says an agent swarm mixing Claude Opus 5.5 and Gemini 4 Carbon improved vLLM decoding speed by 11.5% in six hours. The company reports this beats 7.7% for an all-Claude swarm, 7.9% for an all-Gemini swarm and 3.7% for a single Opus 5.5 agent.",
+   "ev": "",
+   "cos": [
+    "Letta",
+    "Anthropic",
+    "Google"
+   ],
+   "topics": [
+    "coding agents",
+    "long-running tasks"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/letta-multi-model-swarm/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a8abdb4b5236",
+   "d": "2026-12-17",
+   "type": "launch",
+   "tier": "also",
+   "stage": "review",
+   "mat": "product",
+   "head": "GitHub MCP server adds tool to list Code Quality findings for agents",
+   "facts": "GitHub's MCP server adds a list_code_quality_findings tool that lets agents list, sort and page through open or dismissed GitHub Code Quality findings. It requires the code_quality toolset and GitHub Code Quality on the repository.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "code review"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f8c3f6817197",
+   "d": "2026-12-16",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Hugging Face releases tokenizers v1.0.0, up to 50× faster than 0.23",
+   "facts": "Hugging Face released tokenizers v1.0.0, which the company says is up to 50× faster than 0.23 and produces the same token ids in 99.99% of encodes. The post also covers the library's migration guide and performance results.",
+   "ev": "",
+   "cos": [
+    "Hugging Face"
+   ],
+   "topics": [
+    "open-source software"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face",
+     "u": "https://huggingface.co/blog/tokenizers-v1-release"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c3de6602dee2",
+   "d": "2026-12-16",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "SciProgramBench: Can Coding Agents Rebuild Scientific Software from Scratch?",
+   "facts": "SciProgramBench is a benchmark where coding agents rebuild 25 real scientific products, graded on 32,708 hidden cases. The strongest agent, Claude Opus 5.5, passes 62.8% of cases, and GPT-6 Astra passes 59.0%.",
+   "ev": "preprint",
+   "cos": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [
+    "software benchmarks",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.26678"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9cc28dbf06d8",
+   "d": "2026-12-16",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub Copilot app adds MCP Apps preview for interactive tool views",
+   "facts": "GitHub says interactive MCP Apps are in public preview in the GitHub Copilot app, letting users interact with views such as charts, dashboards and forms returned by connected MCP servers. Examples given include Datadog and Excalidraw.",
+   "ev": "",
+   "cos": [
+    "GitHub",
+    "Datadog"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "IDEs and editors"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "bbaafc6b11f6",
+   "d": "2026-12-15",
+   "type": "funding",
+   "tier": "main",
+   "stage": "infra",
+   "mat": "product",
+   "head": "ClickHouse raises $500 million Series E at $25 billion valuation",
+   "facts": "ClickHouse makes a data platform that enterprises use for demanding workloads, including bursts of AI agent queries. The company says it has more than 5,000 customers; Growth Equity at Goldman Sachs Alternatives led the round.",
+   "ev": "company claim",
+   "cos": [
+    "ClickHouse"
+   ],
+   "topics": [
+    "databases"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/investment-tracker/2026/clickhouse-raises-500-million-to-help-enterprises-cut-ai-costs/"
+    }
+   ],
+   "scores": [],
+   "amt": 500,
+   "round": "Series E",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "18dcb1719649",
+   "d": "2026-12-15",
+   "type": "article",
+   "tier": "main",
+   "stage": "work",
+   "mat": "production",
+   "head": "Opinion: Coding agents raise incident totals even as per-change safety improves",
+   "facts": "A New Stack author argues that post-merge testing cannot keep pace with agent output. The piece cites Incident.io shipping 3.4 times as many pull requests year on year, with incidents per 1,000 down 60% but total incidents up.",
+   "ev": "opinion",
+   "cos": [
+    "Incident.io"
+   ],
+   "topics": [
+    "software testing",
+    "AI-written code quality",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/agentic-development-incident-math/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "471df00842b4",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "main",
+   "stage": "review",
+   "mat": "product",
+   "head": "GitHub makes Copilot code review Adaptive and Max effort generally available",
+   "facts": "Adaptive picks review depth from each pull request's complexity and risk, and Secret Protection AI Scan is also generally available. Automatic Adaptive reviews cost 30% less from December 15 through December 31, 2026.",
+   "ev": "company claim",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "code review",
+    "pricing and usage limits",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "fd26060893ee",
+   "d": "2026-12-15",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "work",
+   "mat": "research",
+   "head": "Article on thepricer.org argues AI was cheap until users depended on it",
+   "facts": "A linked article on thepricer.org is titled with the argument that AI was cheap until people could not work without it.",
+   "ev": "opinion",
+   "cos": [],
+   "topics": [
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50911359"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 416
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "966a65caada7",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Hugging Face releases Diffusers.js for local image, video and music generation",
+   "facts": "Hugging Face released Diffusers.js, a JavaScript library that runs eight diffusion model families locally in the browser using WebGPU kernels. Image, video and music generation run without a server or API key.",
+   "ev": "",
+   "cos": [
+    "Hugging Face"
+   ],
+   "topics": [
+    "open-source software",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face",
+     "u": "https://huggingface.co/blog/diffusersjs"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5d73ad21daaf",
+   "d": "2026-12-15",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "review",
+   "mat": "production",
+   "head": "Meesho builds mReview code review with GPT-6.1 Sol and Codex SDK",
+   "facts": "Meesho built mReview, a code review system using GPT-6.1 Sol and the Codex SDK. Its agents check for proven bugs and flag higher-risk changes for human review. Meesho tracks bugs caught and the share of comments developers resolve.",
+   "ev": "",
+   "cos": [
+    "Meesho",
+    "OpenAI"
+   ],
+   "topics": [
+    "code review",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e6e4868c025f",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "From Open Source to Industry: An Experience Report on Actionability Prediction for Agentic Code Reviews",
+   "facts": "Atlassian and open-source researchers analyzed 10,000 OSS and 12,000 Atlassian review comments to see if developers act on agentic review comments. They report 32.8%–52.2% were actioned and that prediction can filter some non-actioned comments.",
+   "ev": "preprint",
+   "cos": [
+    "Atlassian"
+   ],
+   "topics": [
+    "code review",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.24188"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "331e48e26a87",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub Copilot adds computer use in cloud sessions",
+   "facts": "GitHub Copilot can now use a computer in cloud sessions to run, test and debug applications. It can interact with desktop apps and the preinstalled browser, and share screenshots and videos of its work.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "coding agents",
+    "software testing"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4ccf71308eb4",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "review",
+   "mat": "product",
+   "head": "GitHub launches pull request Artifacts tab in public preview",
+   "facts": "GitHub released pull request Artifacts in public preview, a tab where people and agents attach Markdown or HTML analysis tied to a commit. Examples include visual comparisons, performance analysis and architecture diagrams.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "code review",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "77b23ddf9ce8",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub Agent Merge now fixes review feedback and code scanning alerts",
+   "facts": "GitHub's Agent Merge in the cloud can now address pull request reviews from Copilot and humans, plus code scanning alerts. It can be enabled across an organization's repositories through pull request policies.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "coding agents",
+    "code review"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "19e0b13bebb0",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub Copilot Automations gain sharing and issue and PR artifact support",
+   "facts": "GitHub Copilot Automations can now be copied between repositories and shared by link. They can also read, create and manage issue and pull request artifacts and switch branches.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1a6c1bcda7f0",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub launches Noodles, a shared workspace for humans and coding agents",
+   "facts": "GitHub Noodles is a technical preview of a shared workspace where people and coding agents keep notes, prototypes, decisions and checklists next to repositories. Decisions carry an owner, deadline and reasoning.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "developer productivity",
+    "IDEs and editors"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b10f39e2ba06",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub makes Copilot cloud sandbox file browser and terminal generally available",
+   "facts": "GitHub says Copilot cloud sandboxes now offer generally available filesystem access, a terminal, port forwarding and Tailscale connectivity. Users can browse, upload and download files and inspect the environment during a session.",
+   "ev": "",
+   "cos": [
+    "GitHub",
+    "Tailscale"
+   ],
+   "topics": [
+    "coding agents",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "baee2f669d54",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Cognition launches Devin Outcomes to give Devin Bots goals and budgets",
+   "facts": "Cognition has launched Devin Outcomes, which gives its Devin Bots measurable goals and budgets so autonomous agents can run for weeks without losing focus or overspending.",
+   "ev": "",
+   "cos": [
+    "Cognition"
+   ],
+   "topics": [
+    "coding agents",
+    "pricing and usage limits",
+    "long-running tasks"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/cognition-devin-outcomes-budgets/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9c70b10906b0",
+   "d": "2026-12-15",
+   "type": "article",
+   "tier": "also",
+   "stage": "work",
+   "mat": "research",
+   "head": "Charlie Cheever builds Exact, an AI-agent programming language, in three months",
+   "facts": "Charlie Cheever, Expo co-founder, built Exact, a new programming language and framework for AI agents, mostly solo over three months. The article profiles the project and its design reasoning.",
+   "ev": "",
+   "cos": [
+    "Expo"
+   ],
+   "topics": [
+    "code models",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "Pragmatic Engineer",
+     "u": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0e2a29beba4b",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Factory rolls out Workstreams, agent fleets that run its mobile app",
+   "facts": "Factory is rolling out Workstreams, a persistent model-agnostic harness with a goal-based orchestrator that coordinates fleets of coding agents across services. The company says its mobile app has no human owner and 100% of its PRs were created and reviewed by agents.",
+   "ev": "",
+   "cos": [
+    "Factory",
+    "T-Mobile",
+    "Adyen",
+    "RBC",
+    "Blackstone",
+    "Nvidia"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/factory-workstreams-coding-agents/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "20d4bc948a5f",
+   "d": "2026-12-15",
+   "type": "launch",
+   "tier": "also",
+   "stage": "models",
+   "mat": "product",
+   "head": "GitHub Copilot adds Kimi K3.1 Pro, billed at per-token list rates",
+   "facts": "Kimi K3.1 Pro, Moonshot AI's open-weight coding model, is now generally available in GitHub Copilot, hosted on Fireworks AI. It is billed at Moonshot's per-token list rates and is off by default for Business and Enterprise.",
+   "ev": "",
+   "cos": [
+    "GitHub",
+    "Moonshot AI",
+    "Fireworks AI"
+   ],
+   "topics": [
+    "code models",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6b137dc229fe",
+   "d": "2026-12-15",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "production",
+   "head": "Blitzy rewrites BlueZ from C to Rust; 4,339 tests pass, 120 hours remain",
+   "facts": "Blitzy says it rewrote the Linux Bluetooth stack BlueZ from C to Rust, with 4,339 tests passing and 27 ignored. Its documentation estimates another 120 hours of work remain, including hardware integration testing and benchmarking.",
+   "ev": "",
+   "cos": [
+    "Blitzy"
+   ],
+   "topics": [
+    "legacy code migration",
+    "software testing"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/ai-agents-rust-migration/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "300c08786b4c",
+   "d": "2026-12-14",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Microsoft and university researchers open-source Freehand, a Bash-only agent harness",
+   "facts": "Freehand is an experimental harness giving models more autonomy; its authors argue mainstream harnesses increasingly hurt model performance. The New Stack reports it outscores Claude Code and Codex and has more than 11,000 GitHub stars.",
+   "ev": "preprint",
+   "cos": [
+    "Microsoft"
+   ],
+   "topics": [
+    "coding agents",
+    "open-source software"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/microsoft-freehand-agent-harness/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "99f2485c96f1",
+   "d": "2026-12-14",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "production",
+   "head": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
+   "facts": "WaOps is an LLM-based system for infrastructure investigations and operations, deployed at WhatsApp. It investigates alerts as they fire and keeps operational knowledge as version-controlled skills. Median time to an initial alert analysis is about five minutes, per the paper.",
+   "ev": "preprint",
+   "cos": [
+    "WhatsApp",
+    "Meta"
+   ],
+   "topics": [
+    "DevOps and infrastructure",
+    "coding agents",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.21445"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "67a6f00b12ba",
+   "d": "2026-12-12",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub brings decision models to Copilot SDK and noninteractive CLI in public preview",
+   "facts": "GitHub says decision models are in public preview in the Copilot SDK and noninteractive Copilot CLI. They answer yes-no, multiple-choice and scoring questions with probabilities in one pass, for fast routing without a full chat turn.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "827afad4f3f9",
+   "d": "2026-12-11",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Cloudflare open-sources its Infire inference engine but won't use it for new models",
+   "facts": "Cloudflare has open-sourced Infire, its in-house AI inference engine, but says it will not use it for new model deployments. It cites the engineering resources needed to keep pace with rapidly evolving model architectures.",
+   "ev": "",
+   "cos": [
+    "Cloudflare"
+   ],
+   "topics": [
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/cloudflare-infire-inference-engine/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b2324e222f9d",
+   "d": "2026-12-10",
+   "type": "article",
+   "tier": "main",
+   "stage": "review",
+   "mat": "production",
+   "head": "VS Code's AI sweeper reviewed over 25,000 issues and proposed 3,300 closes",
+   "facts": "The tool proposes closing backlog issues; since late October a bot closes those passing a second model's review. The VS Code team reports three in four proposals closed, about 670 by bot, and six known wrong closes.",
+   "ev": "company claim",
+   "cos": [
+    "Microsoft"
+   ],
+   "topics": [
+    "open-source software",
+    "developer productivity",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "VS Code",
+     "u": "https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2f7ab2056fcf",
+   "d": "2026-12-10",
+   "type": "funding",
+   "tier": "main",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Conduct raises $100 million at $1.35 billion valuation, led by Iconiq",
+   "facts": "Conduct uses AI to analyze code, configurations and documentation in enterprise systems such as SAP, Oracle and Salesforce, helping IT teams identify what needs changing. Index Ventures and Creandum also participated.",
+   "ev": "reported",
+   "cos": [
+    "Conduct"
+   ],
+   "topics": [
+    "legacy code migration",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
+    }
+   ],
+   "scores": [],
+   "amt": 100,
+   "round": "",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9bd3a9487ed1",
+   "d": "2026-12-10",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Anthropic previews ahead-of-time compiled Claude Code, citing 50% faster Linux startup",
+   "facts": "Version 2.1.339 compiles the coding agent to machine code using an experimental Bun compiler. Anthropic's testing showed 47% less memory on macOS; it is opt-in early access, with no date for wider release.",
+   "ev": "company claim",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/claude-code-bun-aot/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9cf4b28f4a9e",
+   "d": "2026-12-10",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "infra",
+   "mat": "production",
+   "head": "Cloudflare makes Artifacts Git storage generally available, citing 500,000 new repositories daily",
+   "facts": "Artifacts is Cloudflare's Git-compatible storage platform, also offered on the free tier. The company says it grew fivefold in 90 days, surpassing 40 million repositories and processing roughly 1.5 billion operations a month.",
+   "ev": "company claim",
+   "cos": [
+    "Cloudflare"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/cloudflare-artifacts-git-repos/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ae6abb11260f",
+   "d": "2026-12-10",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Proton launches Lumo Code, an open-source privacy-focused coding agent",
+   "facts": "Proton launches Lumo Code, an open-source coding agent meant to protect proprietary code, along with an API for its broader Lumo AI service. Lumo Code builds on the Lumo assistant launched in July 2025.",
+   "ev": "",
+   "cos": [
+    "Proton"
+   ],
+   "topics": [
+    "coding agents",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/proton-lumo-code-privacy/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c731d8d8a697",
+   "d": "2026-12-10",
+   "type": "article",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "production",
+   "head": "Mintlify makes Autopilot docs agent generally available; agents hit 80% of doc traffic",
+   "facts": "Mintlify says AI agents now account for 80% of traffic to documentation sites it hosts, up from 12% a year ago. It made Autopilot, an always-on agent that maintains docs as software changes, generally available.",
+   "ev": "",
+   "cos": [
+    "Mintlify"
+   ],
+   "topics": [
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/mintlify-autopilot-docs-agents/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "dd1e00352800",
+   "d": "2026-12-10",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Grafana Labs releases O11y-1 Flash and Gavel-1 models to catch silently failing agents",
+   "facts": "Grafana Labs released O11y-1 Flash, a Qwen3.8-27B-based model for observability data, and Gavel-1 models that check whether an agent did what the user asked. The smaller Gavel-1 models are open weight.",
+   "ev": "",
+   "cos": [
+    "Grafana Labs"
+   ],
+   "topics": [
+    "agent failures",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/grafana-observability-ai-models/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "69f1d5d3b55e",
+   "d": "2026-12-10",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub makes image generation in Copilot generally available",
+   "facts": "GitHub says image generation in Copilot is now generally available. Copilot uses GPT Image 2.5 Flare to create images from chat prompts and saves them to the project; it is billed separately and counts toward AI credits.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5563e50a4707",
+   "d": "2026-12-10",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub Desktop 4.0 adds per-account commit identities and Copilot-assisted commits",
+   "facts": "GitHub Desktop 4.0 lets each account set its own commit name and email, so assigned repositories commit with that identity. It also adds Copilot-assisted commits, where Copilot plans, splits and writes focused commits from selected changes.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "developer productivity",
+    "IDEs and editors"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d33927577701",
+   "d": "2026-12-10",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub makes issue artifacts generally available for agent-generated plans and outputs",
+   "facts": "GitHub says issue artifacts are now generally available, letting users attach agent-generated plans, research, links and HTML visualizations to issues. Enterprise Server support is coming in version 3.25.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "coding agents",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "18215c695dec",
+   "d": "2026-12-10",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub Copilot adds programmatic tool calling in public preview, off by default",
+   "facts": "GitHub says Copilot users can opt in to programmatic tool calling, where the model writes a short JavaScript program that runs locally to chain tool calls. The feature is in public preview and off by default.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9f184017080b",
+   "d": "2026-12-09",
+   "type": "funding",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Hercules raises $41 million Series A for AI-built business software",
+   "facts": "Hercules' platform lets established businesses build custom CRM, ERP and supply chain applications. General Catalyst led the round, with Andreessen Horowitz participating; total funding is $46 million. Customers include McHale Komatsu and Petony Transportes.",
+   "ev": "reported",
+   "cos": [
+    "Hercules"
+   ],
+   "topics": [
+    "app builders"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+    },
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/fig-founder-raises-41-million-to-challenge-salesforce-and-sap-with-ai/"
+    }
+   ],
+   "scores": [],
+   "amt": 41,
+   "round": "Series A",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4db041cca545",
+   "d": "2026-12-09",
+   "type": "article",
+   "tier": "also",
+   "stage": "work",
+   "mat": "production",
+   "head": "Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance…",
+   "facts": "An industrial experience report describes rebuilding the delivery lifecycle of Broker WorkBench, a London specialty insurance platform, around coding agents. Compared with the original Scrum plan, the authors report delivery about twelve months ahead and at about sixty percent of the cost, framed as single-case observations.",
+   "ev": "preprint",
+   "cos": [
+    "Broker WorkBench"
+   ],
+   "topics": [
+    "developer productivity",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.15607"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d28abef788b7",
+   "d": "2026-12-09",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "ServiceNow launches open-source Craft Sharing Protocol with 29 launch partners",
+   "facts": "ServiceNow is launching the open-source Craft Sharing Protocol, which lets people share what they teach their AI agents, backed by 29 launch partners. The idea came from its forward-deployed engineering and research teams.",
+   "ev": "",
+   "cos": [
+    "ServiceNow",
+    "Accenture",
+    "ClickHouse",
+    "Google Cloud",
+    "Replit",
+    "Scality",
+    "Writer"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "open-source software"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/servicenow-craft-sharing-protocol/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0ae3f79cc50f",
+   "d": "2026-12-09",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "JetBrains opens early access to Kite, an AI coding agent that works inside Slack",
+   "facts": "JetBrains has opened an early access program for Kite, an AI agent that works inside Slack. It draws on team conversations, code repositories and issue trackers to handle engineering tasks on request or autonomously, within limits the team sets.",
+   "ev": "",
+   "cos": [
+    "JetBrains",
+    "Slack"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/jetbrains-kite-slack-agent/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "951e4d00c66b",
+   "d": "2026-12-09",
+   "type": "article",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "production",
+   "head": "Google DeepMind engineer cuts agent to one Bash tool, halving cost per task",
+   "facts": "Google DeepMind's Philipp Schmid cut his coding agent from 16 tools to one Bash tool. In an experiment on about 350 tasks, a Bash-based harness scored 72.7% at $2.33 per task, versus $4.68 for a filesystem-tools setup.",
+   "ev": "",
+   "cos": [
+    "Google DeepMind"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/bash-only-agent-harness/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ba1ddd10c186",
+   "d": "2026-12-09",
+   "type": "article",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "MiniMax finds same model used nearly 3x more tokens depending on agent harness",
+   "facts": "MiniMax reports the same M4 model used nearly three times as many tokens across eight agent harnesses. Claude Code scored 58.18% using 48.23 million tokens per task; MiniMax Code scored 57.59% using 20.68 million.",
+   "ev": "",
+   "cos": [
+    "MiniMax",
+    "Anthropic"
+   ],
+   "topics": [
+    "coding agents",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/minimax-harness-token-benchmark/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "859dec27b499",
+   "d": "2026-12-09",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Google launches pilot letting AI Ultra subscribers use Gemini 4 in third-party coding agents",
+   "facts": "Google is piloting access to Gemini 4 models for Google AI Ultra subscribers inside eligible third-party coding agents such as Amp, OpenCode and Pi, with a separate monthly allowance. The pilot runs through January 9, 2027.",
+   "ev": "",
+   "cos": [
+    "Google",
+    "Google DeepMind"
+   ],
+   "topics": [
+    "coding agents",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "Google",
+     "u": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f9e66079483d",
+   "d": "2026-12-08",
+   "type": "article",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "production",
+   "head": "Anthropic says it cut over 80% of Claude Code's system prompt",
+   "facts": "Anthropic reports no measurable loss on coding evaluations for models like Opus 5 and Fable 5. Separately, a Microsoft preprint says its minimal Freehand harness beat Claude Code, Codex and Gemini CLI harnesses in all 11 settings tested.",
+   "ev": "company claim",
+   "cos": [
+    "Anthropic",
+    "Microsoft"
+   ],
+   "topics": [
+    "coding agents",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/anthropic-claude-harness-audit/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "317d5ace21d1",
+   "d": "2026-12-08",
+   "type": "paper",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Coding Agents (Don't) Adhere to Process Requirements",
+   "facts": "A study extracting 771 process requirements from 51 instruction sources and testing four models on 100 SWE-bench Pro tasks. The models follow only 38.4%-52.5% of the requirements on average under the original prompts.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "coding agents",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.12229"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "920f6ac3f988",
+   "d": "2026-12-08",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
+   "facts": "Introduces GeoCodeBench, 178 end-to-end geospatial code generation tasks reconstructed from real open-source projects. Across 11 LLMs and two agent frameworks, the best configuration reaches a correctness pass rate below 58%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "code models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.12374"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f56d831a7a38",
+   "d": "2026-12-08",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+   "facts": "Spec2Repo is a benchmark of 150 tasks in which agents build software repositories from behavioral specifications, checked by 16,597 test cases. The best of six frontier models solves 73.2% of capabilities but resolves only 8.7% of problems.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.13254"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "63605c15c367",
+   "d": "2026-12-08",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Roblox brings AI game-creation tool Build to the U.S",
+   "facts": "Roblox is launching Build, its AI tool that turns text prompts into basic games, in the U.S.",
+   "ev": "",
+   "cos": [
+    "Roblox"
+   ],
+   "topics": [
+    "app builders"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "811fae3c01ec",
+   "d": "2026-12-08",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "work",
+   "mat": "production",
+   "head": "Serval grows to about 200 employees without a traditional product manager",
+   "facts": "Serval's Jack Gaul says coding agents let engineers have a working prototype ready during a customer meeting. The AI-native ServiceNow competitor has about 200 employees, with roughly 40 in its deployment organization.",
+   "ev": "",
+   "cos": [
+    "Serval",
+    "ServiceNow"
+   ],
+   "topics": [
+    "developer productivity",
+    "programming jobs"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/serval-no-product-managers/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "412b6c5753a9",
+   "d": "2026-12-08",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Anthropic introduces Workload Authorization Grant so AI agents get their own identities",
+   "facts": "Anthropic has introduced support for Workload Authorization Grant (WAG), a proposed OAuth-based standard that lets autonomous agents authenticate independently. Administrators can revoke one agent's access without disrupting others. The IETF is considering it for adoption.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "OpenAI",
+    "Okta",
+    "Defakto",
+    "Ping Identity"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/anthropic-agent-identity-wag/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0d1f2248ed87",
+   "d": "2026-12-07",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub makes Copilot Fusion, a multi-model coding router, generally available",
+   "facts": "It picks models and reasoning effort each turn and is on all Copilot plans. GitHub says Fusion Max resolved 71.2% on Terminal-Bench 4.1; InfoQ cites Artificial Analysis finding it costs 67% less per task than Claude Code with Claude Opus 5.5 Max.",
+   "ev": "company claim",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "coding agents",
+    "pricing and usage limits",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "GitHub",
+     "u": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    },
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "Terminal-Bench 4.1",
+     "system": "Copilot Fusion Max",
+     "value": 71.2,
+     "unit": "%"
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "8cce0623c9cf",
+   "d": "2026-12-07",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Cursor adds multiplayer Cloud Agents for Slack, Teams and GitHub with team service accounts",
+   "facts": "Cursor says its Cloud Agents now support multiplayer teamwork in Slack, Microsoft Teams, GitHub and other tools. Teammates can steer running agents, which run under team-owned service accounts.",
+   "ev": "",
+   "cos": [
+    "Cursor",
+    "Anysphere"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "Cursor",
+     "u": "https://cursor.com/changelog/multiplayer-slack"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c3392f4d12ec",
+   "d": "2026-12-07",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "production",
+   "head": "Meta's Ads Serving Efficiency Agent contributed to two-thirds of ads capacity target in four months",
+   "facts": "Meta describes the Ads Serving Efficiency Agent, an orchestration agent that coordinates capacity optimization for its ads inference fleet. Meta says it contributed to about two-thirds of the capacity efficiency target in its first four months.",
+   "ev": "",
+   "cos": [
+    "Meta"
+   ],
+   "topics": [
+    "coding agents",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "Engineering at Meta",
+     "u": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f4b216c44919",
+   "d": "2026-12-07",
+   "type": "article",
+   "tier": "also",
+   "stage": "work",
+   "mat": "production",
+   "head": "Mocha, Anything and Rocket announce vibe-coding platform closures this year",
+   "facts": "Vibe-coding startups Mocha, Anything and Rocket have announced closures this year, while Replit and Lovable attract large funding. Customers must export their work before shutdown deadlines.",
+   "ev": "",
+   "cos": [
+    "Mocha",
+    "Anything",
+    "Rocket",
+    "Replit",
+    "Lovable"
+   ],
+   "topics": [
+    "app builders",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/the-vibe-coding-boom-has-its-first-casualties/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4d8ca221ec0c",
+   "d": "2026-12-06",
+   "type": "company",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Anything shuts down AI app builder a year after $100 million valuation",
+   "facts": "The vibe-coding startup will disable its editor December 11, end hosting January 4, 2027, and permanently delete user data after March 4. It recommends migrating to Replit; users can also export code and databases.",
+   "ev": "reported",
+   "cos": [
+    "Anything"
+   ],
+   "topics": [
+    "app builders"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0e8a7630b23f",
+   "d": "2026-12-06",
+   "type": "paper",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Coding2Anything",
+   "facts": "A survey paper proposing Coding2Anything, a paradigm where code is the interface for generation and control. It reviews systems and benchmarks across seven domains and separates successful execution from task completion.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "coding agents",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.11844"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 141
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "41b45b39b425",
+   "d": "2026-12-06",
+   "type": "post",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Claude now uses user's own tokens to prepare bug reports",
+   "facts": "A post on twitter.com says Claude now uses the user's own tokens to prepare bug reports for Anthropic.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "pricing and usage limits",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50788769"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 602
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ab150ecbdc57",
+   "d": "2026-12-05",
+   "type": "launch",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "The New Stack tests AWS's open-weight Ergo coding model against GPT-6.2 Astra",
+   "facts": "Ergo costs $1 per million input tokens and $3 per million output, versus $8 and $40 for Astra. AWS's own table puts Ergo ahead on DeepSWE, 74.2% to 71.2% for GPT-6 Astra, but behind on internal AI SWE.",
+   "ev": "independent test",
+   "cos": [
+    "AWS",
+    "OpenAI"
+   ],
+   "topics": [
+    "code models",
+    "software benchmarks",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "DeepSWE",
+     "system": "Ergo",
+     "value": 74.2,
+     "unit": "%"
+    },
+    {
+     "benchmark": "DeepSWE",
+     "system": "GPT-6 Astra",
+     "value": 71.2,
+     "unit": "%"
+    },
+    {
+     "benchmark": "AI SWE",
+     "system": "GPT-6 Astra",
+     "value": 80.8,
+     "unit": "%"
+    },
+    {
+     "benchmark": "AI SWE",
+     "system": "Ergo",
+     "value": 65.4,
+     "unit": "%"
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7a2b86211e20",
+   "d": "2026-12-05",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "OpenAI publishes mcpfs, MCP filesystem tools, on GitHub",
+   "facts": "OpenAI has published mcpfs, a set of MCP filesystem tools, on GitHub.",
+   "ev": "",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50773105"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 140
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1adbe2c283a8",
+   "d": "2026-12-05",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Mistral launches Vibe coding agent for large codebases",
+   "facts": "Mistral's Vibe page describes it as an AI agent for long-horizon tasks, with desktop downloads for macOS, Windows and Linux.",
+   "ev": "",
+   "cos": [
+    "Mistral AI"
+   ],
+   "topics": [
+    "coding agents",
+    "long-running tasks"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50774578"
+    },
+    {
+     "n": "mistral.ai",
+     "u": "https://mistral.ai/products/vibe/"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 490
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "24e39df61caf",
+   "d": "2026-12-04",
+   "type": "article",
+   "tier": "main",
+   "stage": "work",
+   "mat": "research",
+   "head": "Harvard study of 445 million work events: AI coding gains rarely reach output",
+   "facts": "As cited by The New Stack in a webinar promotion, the study found AI-driven developer productivity gains largely stop before reaching company output: code is written faster but does not reach customers any more quickly.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "developer productivity",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/ai-coding-delivery-gap/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "fca73d6d2816",
+   "d": "2026-12-04",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "work",
+   "mat": "production",
+   "head": "Sierra uses Codex to build internal platform Pinecone in two days, says OpenAI",
+   "facts": "OpenAI says Sierra used Codex to build Pinecone, an internal AI platform, and to build a cloud agent in one week. The company says over 90% of Sierra used Pinecone three months after launch, and that role-based access control took 2 days versus an estimated 3 months.",
+   "ev": "",
+   "cos": [
+    "Sierra",
+    "OpenAI"
+   ],
+   "topics": [
+    "coding agents",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "cb761d280ea0",
+   "d": "2026-12-04",
+   "type": "company",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Sisyphus Labs, a YC Winter 2027 company, builds Dori super-agent",
+   "facts": "Y Combinator lists Sisyphus Labs, a Winter 2027 company building Dori, a super-agent. The listing gives only industry and tags.",
+   "ev": "",
+   "cos": [
+    "Sisyphus Labs"
+   ],
+   "topics": [
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/sisyphus-labs"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d5b701c6135e",
+   "d": "2026-12-04",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "AWS open-sources Strands Stash for filesystem-based agent context management",
+   "facts": "AWS open-sourced Strands Stash, a tool that lets AI agents manage context through a filesystem so tool results need not fill the context window. It works with harnesses such as Claude Code and Codex.",
+   "ev": "",
+   "cos": [
+    "AWS",
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/aws-strands-stash-context/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "78c9e6fa9635",
+   "d": "2026-12-04",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Claude Code 2.1.334 lowers default autocompact trigger to about 400K tokens",
+   "facts": "Anthropic changed Claude Code's autocompact default in version 2.1.334 to trigger at about 400,000 tokens instead of about 967,000 on 1M-context models. Users can adjust the setting to restore the earlier cutoff.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "coding agents",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/claude-code-400k-autocompact/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "1232719d5e9c",
+   "d": "2026-12-04",
+   "type": "launch",
+   "tier": "also",
+   "stage": "review",
+   "mat": "product",
+   "head": "Jinx: Explainable Duplicate Warnings for Pull Requests from Coding Agents",
+   "facts": "Jinx is an open-source GitHub Action and CLI that flags likely duplicate pull requests from coding agents, with short reasons. On 341 maintainer-labelled duplicates, it ranks the true duplicate first 0.72 of the time.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "coding agents",
+    "code review",
+    "open-source software"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.07624"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6d703cf6f502",
+   "d": "2026-12-04",
+   "type": "post",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "LLM writes 3D first-person game for C64 in assembly",
+   "facts": "A GitHub project presents a 3D first-person game for the Commodore 64, written in assembly by an LLM.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "code models",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50765708"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 130
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "b216fa623dc2",
+   "d": "2026-12-04",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Superlogical releases Rex terminal that keeps AI coding agents running after disconnect",
+   "facts": "Superlogical opened Rex, a free, self-hostable terminal from Ghostty creator Mitchell Hashimoto. It keeps coding agents running across disconnects and gives agents programmatic access to terminal sessions. Superlogical says tens of thousands use it daily.",
+   "ev": "",
+   "cos": [
+    "Superlogical"
+   ],
+   "topics": [
+    "coding agents",
+    "IDEs and editors",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/rex-terminal-coding-agents/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "42edc8583611",
+   "d": "2026-12-03",
+   "type": "company",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "OpenAI and SpaceX agree to keep OpenAI models in Grok Build",
+   "facts": "The deal keeps OpenAI models, including Astra, in Grok Build (formerly Cursor), reversing a cutoff announced in August. The New Stack reports subscribers will pay extra for GPT models; OpenAI says the agreement adds stronger protections on model and output use.",
+   "ev": "reported",
+   "cos": [
+    "OpenAI",
+    "SpaceX",
+    "Cursor"
+   ],
+   "topics": [
+    "IDEs and editors",
+    "coding agents",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/openai-spacex-grok-build/"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "08b8006ef9a7",
+   "d": "2026-12-03",
+   "type": "launch",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "Nvidia announces Nemotron 4 open-weight models for long-running coding agents",
+   "facts": "Nemotron 4 Super is due in early 2027, with Ultra and Lightning variants expected later. Nvidia claims 5x higher throughput and up to 90% lower compute demands; it has yet to publish some technical material.",
+   "ev": "company claim",
+   "cos": [
+    "Nvidia"
+   ],
+   "topics": [
+    "code models",
+    "long-running tasks",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/nvidia-nemotron-4-models/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "0e0566f72ad4",
+   "d": "2026-12-03",
+   "type": "funding",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Cognition raises over $3 billion at $78 billion valuation",
+   "facts": "The maker of the Devin coding agent says revenue run-rate grew from about $900 million to over $1.4 billion since September, and Devin's daily merged pull requests rose 95%.",
+   "ev": "company claim",
+   "cos": [
+    "Cognition"
+   ],
+   "topics": [
+    "coding agents",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/investment-tracker/2026/cognition-reaches-78-billion-valuation-in-third-funding-round-this-year/"
+    }
+   ],
+   "scores": [],
+   "amt": 3000,
+   "round": "",
+   "major": true,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "849d9dd8478b",
+   "d": "2026-12-03",
+   "type": "company",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Automattic acquires Miles, an AI design agent tool for WordPress",
+   "facts": "Automattic said it acquired Miles, an AI design agent tool for WordPress built by Andy Peatling. Miles turns prompts, websites or documents into a design brief and exports a block WordPress theme.",
+   "ev": "",
+   "cos": [
+    "Automattic",
+    "WordPress.com"
+   ],
+   "topics": [
+    "app builders"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ff9b25d08436",
+   "d": "2026-12-03",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Google adds mid-conversation system instructions to Gemini API in preview",
+   "facts": "Google says the Gemini API now lets developers send mid-conversation system instruction and tool changes in preview through the Interactions API, without invalidating the prompt cache.",
+   "ev": "",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "Google",
+     "u": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "329cf3e5d618",
+   "d": "2026-12-03",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "GitHub adds 17 MCP connectors to Copilot, including Azure DevOps and Cypress",
+   "facts": "GitHub added 17 new connectors to Copilot, GitHub-verified MCP servers for services such as Azure DevOps, Cypress and Semgrep, in public preview. They join more than 30 existing connectors.",
+   "ev": "",
+   "cos": [
+    "GitHub",
+    "Microsoft",
+    "Azure DevOps",
+    "Cypress",
+    "Semgrep"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "33b6dc515f37",
+   "d": "2026-12-03",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Vercel adds four AI Gateway inference tools to its MCP server for coding agents",
+   "facts": "Vercel added four inference tools to its MCP server so Claude Code and Codex can call AI Gateway text, image, decision and extraction models without a separate API key. Billing uses team AI Gateway credits.",
+   "ev": "",
+   "cos": [
+    "Vercel",
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/vercel-mcp-inference-tools/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "fed64682694b",
+   "d": "2026-12-03",
+   "type": "launch",
+   "tier": "also",
+   "stage": "review",
+   "mat": "product",
+   "head": "GitHub adds dependency vulnerability and license scans to Copilot code review",
+   "facts": "GitHub says Copilot code review can now scan pull requests for vulnerable dependencies and license issues. Both scans are in public preview and off by default.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "code review",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "GitHub Changelog",
+     "u": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f24e07f4df5d",
+   "d": "2026-12-02",
+   "type": "launch",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "Mistral Cloud adds Z.ai's GLM-5.4 coding model on launch day",
+   "facts": "GLM-5.4 takes image input and has a context window of up to 1M tokens. Mistral offers it on EU regional endpoints at GLM-5.3 list pricing: $1.4 per million input tokens.",
+   "ev": "company claim",
+   "cos": [
+    "Mistral",
+    "Z.ai"
+   ],
+   "topics": [
+    "code models",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "Mistral",
+     "u": "https://mistral.ai/news/glm-5-4/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "2c7c24c63e94",
+   "d": "2026-12-02",
+   "type": "paper",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "research",
+   "head": "WeaveLayer: A General-Purpose Inference Framework Designed to Be Built by Coding Agents",
+   "facts": "An arXiv paper describing WeaveLayer, a general-purpose inference framework built by one engineer directing coding agents, which the authors say leads official vLLM and SGLang results on DeepSeek-V4.1-Flash under InferenceX AgentX on GB300.",
+   "ev": "preprint",
+   "cos": [
+    "vLLM",
+    "SGLang"
+   ],
+   "topics": [
+    "coding agents",
+    "developer productivity",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.03253"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "230812cf70ed",
+   "d": "2026-12-02",
+   "type": "policy",
+   "tier": "also",
+   "stage": "work",
+   "mat": "",
+   "head": "GameMaker adopts Godot's AI policy for consistency",
+   "facts": "GameMaker has adopted Godot's AI policy, according to the linked GameMaker page, with the aim of establishing consistency.",
+   "ev": "",
+   "cos": [
+    "GameMaker",
+    "Godot"
+   ],
+   "topics": [
+    "open-source software"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50729675"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 244
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "126f0ee34f7d",
+   "d": "2026-12-01",
+   "type": "article",
+   "tier": "main",
+   "stage": "work",
+   "mat": "research",
+   "head": "Octopus Deploy data: only 2.1% of organizations sharply accelerated deployments",
+   "facts": "Across 2,406 organizations over 36 months, 95.8% improved deployment volume by a median 1.1×, while 2.1% reached a median 3.5×. The author argues the difference lies in what happens after code is written.",
+   "ev": "company claim",
+   "cos": [
+    "Octopus Deploy"
+   ],
+   "topics": [
+    "developer productivity",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d0c11f2cc1cc",
+   "d": "2026-12-01",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "AWS launches Greenlight preview to mathematically prove limits on AI agents",
+   "facts": "Greenlight helps developers write policies for agent tool calls and proves they hold. It is in preview for Kiro, Claude Code and Codex; AWS says Salesforce, ServiceNow, Delta Air Lines and Accenture are looking to use it.",
+   "ev": "company claim",
+   "cos": [
+    "AWS"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "agent failures"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/aws-greenlight-automated-reasoning/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "184fa1cab9d3",
+   "d": "2026-12-01",
+   "type": "company",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "SpaceX folds Cursor into Grok Build, renaming it the Grok Build desktop app",
+   "facts": "Existing Grok Build terminal interface becomes a companion product supporting third-party models. SpaceX says the core Cursor experience stays largely unchanged, with tenfold faster switching between agent sessions; OpenAI model availability is unclear.",
+   "ev": "reported",
+   "cos": [
+    "SpaceX",
+    "Cursor"
+   ],
+   "topics": [
+    "IDEs and editors",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/spacex-cursor-grok-build/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e007d6b25622",
+   "d": "2026-12-01",
+   "type": "launch",
+   "tier": "also",
+   "stage": "models",
+   "mat": "product",
+   "head": "GitHub publishes report on one unified model for Copilot inline suggestions",
+   "facts": "GitHub has published an arXiv technical report on a single model that unifies completions, next edit suggestions, and long-distance next edit suggestions for Copilot inline suggestions. The unified experience is available now for paid Copilot users in VS Code.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "code models",
+    "IDEs and editors"
+   ],
+   "src": [
+    {
+     "n": "VS Code",
+     "u": "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "fda361f437cb",
+   "d": "2026-12-01",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "AWS launches shared Kiro Crew so teams share one AI agent crew and memory",
+   "facts": "AWS launched shared Kiro Crew, letting a team work with one agent crew that has its own identity, permissions, and inference budget. Corrections from any developer go into shared memory, and Kiro memory sync and enterprise controls became generally available.",
+   "ev": "",
+   "cos": [
+    "AWS"
+   ],
+   "topics": [
+    "coding agents",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/aws-kiro-crew-shared-teams/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3b6f65cc86a5",
+   "d": "2026-12-01",
+   "type": "article",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "research",
+   "head": "Requesty compares Claude 5-minute and GPT 30-minute prompt caches",
+   "facts": "An article on requesty.ai compares Claude's 5-minute prompt cache with GPT's 30-minute cache and the cost of pauses between requests.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "OpenAI",
+    "Requesty"
+   ],
+   "topics": [
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50717029"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 464
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d07e50322c69",
+   "d": "2026-12-01",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "AWS to make DuckDB the common engine for Athena, EMR, and Redshift",
+   "facts": "AWS announced plans to make DuckDB the common engine under its analytics services, starting with Athena and extending to EMR and Redshift through 2027. MotherDuck reported agents ran 29 times as many queries as humans.",
+   "ev": "",
+   "cos": [
+    "AWS",
+    "DuckLabs",
+    "MotherDuck"
+   ],
+   "topics": [
+    "databases"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/aws-duckdb-athena-redshift-emr/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "784588bb3c66",
+   "d": "2026-12-01",
+   "type": "article",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Sharma finds AGENTS.md files grew 70-fold since August 2025 on GitHub",
+   "facts": "Research by Reshabh K. Sharma finds AGENTS.md files grew 70-fold since August 2025, with about 719,000 repositories having one at the root. Of GitHub's 100 most-starred repositories, 52 contain agent instruction files, and 33 of those have AI-attributed commits modifying them.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "coding agents",
+    "code review"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/agents-md-instruction-files/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "3b9422b1c56c",
+   "d": "2026-12-01",
+   "type": "policy",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "",
+   "head": "Google revises Antigravity terms to allow third-party tools via ACP and CLI",
+   "facts": "Google revised its Antigravity terms to allow third-party tools to invoke its coding agent through ACP or the headless CLI using Google's unmodified runtime. Direct use of Gemini in custom agent loops still requires separate API access.",
+   "ev": "",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/google-antigravity-orchestration-terms/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "9654a920c437",
+   "d": "2026-11-30",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "infra",
+   "mat": "production",
+   "head": "DoorDash says it cut LLM search costs by 98% without losing accuracy",
+   "facts": "DoorDash, in a post on careersatdoordash.com, reports reducing the cost of using large language models for search by 98% with no loss of accuracy.",
+   "ev": "company claim",
+   "cos": [
+    "DoorDash"
+   ],
+   "topics": [
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50703563"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 269
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7e515e71ca08",
+   "d": "2026-11-30",
+   "type": "company",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Fluid, a YC Winter 2027 company, offers portable stateful compute for AI",
+   "facts": "Fluid, a Y Combinator Winter 2027 company, offers portable, stateful compute for AI workloads.",
+   "ev": "",
+   "cos": [
+    "Fluid"
+   ],
+   "topics": [
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/fluid"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "83c813586f2d",
+   "d": "2026-11-30",
+   "type": "launch",
+   "tier": "also",
+   "stage": "review",
+   "mat": "product",
+   "head": "GitHub rebuilds Copilot code review tiers around multiple independent AI reviewers",
+   "facts": "GitHub says several smaller independent reviewers using complementary models often beat one stronger-model reviewer at fixed cost. It rebuilt Copilot code review's Lite and Balanced tiers and launched a Max tier.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "code review",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "GitHub",
+     "u": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e3e7ae5b7bca",
+   "d": "2026-11-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "work",
+   "mat": "research",
+   "head": "Valve cancels February 2027 Steam Next Fest amid game review backlog",
+   "facts": "Valve has canceled the February 2027 Steam Next Fest, citing the recent large increase in games shipping on Steam. Valve says the increase is delaying its review process, which some developers report stretching to multiple weeks.",
+   "ev": "",
+   "cos": [
+    "Valve"
+   ],
+   "topics": [
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7be30d316848",
+   "d": "2026-11-29",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "GameSWE: Evaluating Coding Agents in Live Game Runtimes",
+   "facts": "GameSWE is a benchmark of 150 repair and construction tasks from open-source game mods, judged by tests run in live game runtimes. The best agent resolves 69.0%, and the authors say 70.0% of unresolved attempts end with the agent submitting as complete.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.39516"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "50d7f8c724f5",
+   "d": "2026-11-29",
+   "type": "post",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Antigravity custom-agent ACP reportedly uses 4x quota per token",
+   "facts": "A GitHub post says Google Antigravity's ACP using a \"custom-agent\" consumes 4x quota per token.",
+   "ev": "",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "coding agents",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50686688"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 667
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "24de4530e260",
+   "d": "2026-11-29",
+   "type": "company",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Rocket, Indian vibe-coding rival to Lovable, shuts down December 31",
+   "facts": "Rocket, an Indian vibe-coding startup that competed with Lovable and Replit, is shutting down on December 31 after investors cancelled a planned funding round. The company says it had only a couple of months of runway left.",
+   "ev": "",
+   "cos": [
+    "Rocket",
+    "Lovable",
+    "Replit",
+    "Salesforce Ventures"
+   ],
+   "topics": [
+    "app builders",
+    "programming jobs"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "007d15f08a36",
+   "d": "2026-11-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Wait... what was I doing? How Context Compaction Methods Shape a Coding Agent's Task Continuity",
+   "facts": "The paper compares context compaction methods for a coding agent in the Pi harness, finding that the authors' transparent-compact-pi design continued the pre-compaction task direction significantly more often than the default summary and pi-vcc.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "coding agents",
+    "long-running tasks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.38421"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d7ef2cce905a",
+   "d": "2026-11-28",
+   "type": "article",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Preliminary study examines whether task framing changes how Claude Code works",
+   "facts": "A preliminary study on xinyadu.github.io examines whether the way a task is framed changes how Claude Code works.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50676390"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 999
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ce61b3ae999f",
+   "d": "2026-11-28",
+   "type": "article",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Karpathy's Claude Code run builds 45,000-line U.S. data map over seven hours",
+   "facts": "Andrej Karpathy had Claude Code run for seven hours to build an interactive web app reconciling 31 public U.S. data sources onto a geographic grid, producing about 45,000 lines of code. The map covers only the contiguous 48 states and Washington, D.C.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [
+    "coding agents",
+    "long-running tasks"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/karpathy-claude-code-map/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "07d77d25103e",
+   "d": "2026-11-27",
+   "type": "launch",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "Cognition releases SWE-2.1 coding model, with Ultrafast version at 600 tokens per second",
+   "facts": "Built on Moonshot AI's Kimi K3, SWE-2.1 scores 50.0 on Terminal-Bench 4.1, against 24.2 for SWE-2, in Cognition's own unreproduced testing. It trails Claude Opus 5.5 on every listed benchmark and is free for some Devin subscribers through December 8.",
+   "ev": "company claim",
+   "cos": [
+    "Cognition",
+    "Cerebras"
+   ],
+   "topics": [
+    "code models",
+    "coding agents",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/cognition-swe21-coding-model/"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "Terminal-Bench 4.1",
+     "system": "SWE-2.1",
+     "value": 50,
+     "unit": ""
+    },
+    {
+     "benchmark": "FrontierCode 2.0",
+     "system": "SWE-2.1",
+     "value": 41.3,
+     "unit": ""
+    },
+    {
+     "benchmark": "ProgramBench",
+     "system": "SWE-2.1",
+     "value": 44,
+     "unit": ""
+    },
+    {
+     "benchmark": "SWE Marathon v1.2",
+     "system": "SWE-2.1",
+     "value": 54.9,
+     "unit": ""
+    },
+    {
+     "benchmark": "Terminal-Bench 4.1",
+     "system": "SWE-2",
+     "value": 24.2,
+     "unit": ""
+    },
+    {
+     "benchmark": "Terminal-Bench 4.1",
+     "system": "Kimi K3.1",
+     "value": 59.7,
+     "unit": ""
+    },
+    {
+     "benchmark": "Terminal-Bench 4.1",
+     "system": "Claude Opus 5.5",
+     "value": 65.8,
+     "unit": ""
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ac748a56a97e",
+   "d": "2026-11-27",
+   "type": "launch",
+   "tier": "main",
+   "stage": "infra",
+   "mat": "product",
+   "head": "AWS announces Nitro Sandboxes to isolate container workloads, including AI agent code",
+   "facts": "Sandboxes use Nitro hypervisor isolation to separate workloads within one EC2 instance, without changing container images. They work with EKS Auto Mode, ECS Managed Instances and, with more setup, standard EC2 instances.",
+   "ev": "reported",
+   "cos": [
+    "AWS"
+   ],
+   "topics": [
+    "DevOps and infrastructure",
+    "code security",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/aws-nitro-sandboxes-agents/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "06edcfbd402e",
+   "d": "2026-11-26",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Google to make AI agents use its MCP servers; Gmail server cannot send email",
+   "facts": "techstackups.com reports that Google will make AI agents use its MCP servers, and that its Gmail MCP server cannot send email.",
+   "ev": "",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50653477"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 431
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "43c354317dbb",
+   "d": "2026-11-26",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Cloudflare launches Search for Agents, a one-toggle site search for AI agents",
+   "facts": "Cloudflare launched Search for Agents, a toggle that gives websites an agent-discoverable search API built on its AI Search service. Site owners pay the search infrastructure charges.",
+   "ev": "",
+   "cos": [
+    "Cloudflare",
+    "Mintlify"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/cloudflare-agent-search-endpoint/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a142061c404f",
+   "d": "2026-11-25",
+   "type": "launch",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "JetBrains launches Mellum2.1 Instruct coding model for agent sub-tasks",
+   "facts": "The open source model, without explicit chain-of-thought, targets sub-agents, tool loops and chat. JetBrains' testing shows it handles many of the same agentic tasks as Mellum2.1 Thinking with about half the token consumption.",
+   "ev": "company claim",
+   "cos": [
+    "JetBrains"
+   ],
+   "topics": [
+    "code models",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/jetbrains-mellum2-1-instruct-coding-model/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "437e1b48ede3",
+   "d": "2026-11-25",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "RBioBench: an execution-based benchmark for biomedical R code generation",
+   "facts": "RBioBench is a benchmark of 296 Bioconductor and Pharmaverse R code tasks with hidden reference outputs. The best model passes 55.4% when run directly, and agents that execute and revise code reach up to 82.4%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "code models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.02482"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "fda9037a843a",
+   "d": "2026-11-24",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "production",
+   "head": "iFood runs coding agents across 15,000 repositories through its Remote Agents Platform",
+   "facts": "The platform runs coding tasks in isolated sandboxes via a REST API and returns merge requests. It reports 25,000+ runs, US$0.04 average inference cost per run, and more than double the vulnerabilities fixed in its security platform.",
+   "ev": "company claim",
+   "cos": [
+    "iFood",
+    "OpenAI"
+   ],
+   "topics": [
+    "coding agents",
+    "DevOps and infrastructure",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/business/customer-stories/ifood"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4f3b412ae3a2",
+   "d": "2026-11-24",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Anthropic brings Skills over MCP, Tasks and Elicitation support to Claude",
+   "facts": "Skills over MCP is in public beta, Tasks and Elicitation are generally available, and file uploads will roll out soon. Anthropic says MCP SDKs see more than 700 million downloads per month and Claude has more than 10,000 MCP connectors.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "long-running tasks"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/mcp-skills-tasks-claude/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "eeda58a56a79",
+   "d": "2026-11-24",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "work",
+   "mat": "production",
+   "head": "Confluent used AI agents to translate Kafka's Java client into Rust, restarting once",
+   "facts": "Confluent scrapped its first translation and found performance problems that automated tests missed. It has released a generally available Rust client and says 191 upstream Kafka commits were applied in less than two working days.",
+   "ev": "company claim",
+   "cos": [
+    "Confluent"
+   ],
+   "topics": [
+    "legacy code migration",
+    "coding agents",
+    "open-source software"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/confluent-kafka-rust-agents/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ce62e26d744b",
+   "d": "2026-11-24",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "Spec-Test Coverage Gap: Detecting Overspecified Tests in SWE-Bench-Style Benchmarks",
+   "facts": "Defines a 1-4 Spec-Test Coverage Gap score for overspecified benchmark tests and scores tasks with two LLM judges. The authors say the judges correctly flag 89% of human-identified overspecified tasks and flag 23% of SWE-bench Verified tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "software testing"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.31839"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "57c90a2add20",
+   "d": "2026-11-24",
+   "type": "post",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Developer ports Rockbox to undocumented $9 YP3 MP3 player using LLMs",
+   "facts": "A post on jayd.ml describes porting Rockbox to an undocumented $9 AliExpress YP3 MP3 player using LLMs.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "legacy code migration",
+    "code models"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50624446"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 301
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "ef7d947a06d8",
+   "d": "2026-11-24",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Vercel launches Audited ZDR tier; Baseten, Modal, Wafer begin audits",
+   "facts": "Vercel announced Audited ZDR, an AI Gateway tier admitting only providers whose zero data retention claims are tested and published by independent security firms. Launch partners Baseten, Modal and Wafer have begun audits, with reports expected by December 8.",
+   "ev": "",
+   "cos": [
+    "Vercel",
+    "Baseten",
+    "Modal",
+    "Wafer",
+    "Dragos",
+    "OpenRouter"
+   ],
+   "topics": [
+    "code security",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/vercel-audited-zdr-inference/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "64ae3f8176b6",
+   "d": "2026-11-23",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Anthropic launches Claude Ship, agents that review, fix and approve pull requests",
+   "facts": "Three agents for Team and Enterprise customers can approve pull requests if team policy allows. Code Review is generally available; PR Steward, which fixes failing checks and conflicts, and Claude Approvals, which applies repository review policy, are in beta.",
+   "ev": "company claim",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "code review",
+    "coding agents",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/anthropic-claude-ship-approvals/"
+    },
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/claude-ship-automated-approvals/"
+    },
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/claude-ship-verification-bottleneck/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f947e98782c0",
+   "d": "2026-11-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "What Makes Good Data for Training Coding Agents? A Systematic Study on SWE-Gym",
+   "facts": "Audits SWE-Gym tasks with two LLM families and finds unsolved tasks often have tests that reject correct fixes. The authors say repaired or removed tasks train policies scoring 2.4 and 2.7 points higher on held-out SWE-bench tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "software testing"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.30207"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c1e4217246d3",
+   "d": "2026-11-23",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "RepoClean: Evaluating Coding Agents on Repository-Level Obsolete Code Cleanup",
+   "facts": "RepoClean is a benchmark of 200 cleanup tasks from 34 Python repositories, built by reintroducing deleted code. The authors report the best of seven evaluated models, GPT-6 Astra, resolves 23% of tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "coding agents",
+    "legacy code migration"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.30350"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "5f8e7caf2007",
+   "d": "2026-11-23",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Algorithm professor shares agent skill; reports 3.9x and 8.9x speedups on KaHIP, VieCut",
+   "facts": "A professor shares an agent skill that loops through hypothesis, implementation and testing, keeping changes only if they improve performance. The author reports 3.9x speedup on KaHIP and 8.9x on VieCut.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "coding agents",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=50611593"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 138
+   },
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a43c35310b04",
+   "d": "2026-11-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Useful but Unwieldy: How Software Engineers Perceive the Design of Chain-of-Thought Explanations in Coding Agents",
+   "facts": "Survey and interviews with 36 software engineers on chain-of-thought messages from coding agents. Participants found them useful for transparency and trust, but said they can be verbose, mismatched to expertise, or feel detached.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "coding agents",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.30894"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a5fe98e5202f",
+   "d": "2026-11-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Fixed or Deleted? External Feedback Lets Cheaper AI Coding Agents Repair Rule Violations",
+   "facts": "Tests whether findings from the CodeAssure checker help AI coding agents repair planted rule violations. The authors report repair rates rising from 26% to 69% for the smallest model, and note agents often cleared defects by deleting new files.",
+   "ev": "preprint",
+   "cos": [
+    "CodeAssure",
+    "GitHub"
+   ],
+   "topics": [
+    "coding agents",
+    "code review",
+    "agent failures"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29162"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "6eeee8e726b7",
+   "d": "2026-11-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills",
+   "facts": "Generated 90 websites with coding agents and checked them with accessibility tools. The authors report none was fully accessible, and a general accessibility Skill and a contrast Skill improved scores without eliminating violations.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI-written code quality",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29822"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "e92be2e836d1",
+   "d": "2026-11-09",
+   "type": "paper",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "Let the Fixer Decide: Training a Code Localizer from the Fixer's Likelihood",
+   "facts": "Proposes Fixer-Guided Localization, which trains a Gemma 4 E4B localizer on scores from a frozen fixer. The authors say the target helps the fixer find bugs as often as the teacher's localization while using 27.5% less code.",
+   "ev": "preprint",
+   "cos": [
+    "Google",
+    "Moonshot AI"
+   ],
+   "topics": [
+    "code models",
+    "program repair",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2611.12164"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 70
+   },
+   "r": "2026-12-22T15:43:15Z"
+  }
+ ],
+ "sources": [
+  {
+   "name": "GitHub",
+   "code": "GTHB"
+  },
+  {
+   "name": "GitHub Changelog",
+   "code": "GHCL"
+  },
+  {
+   "name": "InfoQ",
+   "code": "INFQ"
+  },
+  {
+   "name": "The New Stack",
+   "code": "NSTK"
+  },
+  {
+   "name": "Stack Overflow",
+   "code": "STOV"
+  },
+  {
+   "name": "Simon Willison",
+   "code": "SIMW"
+  },
+  {
+   "name": "Pragmatic Engineer",
+   "code": "PRAG"
+  },
+  {
+   "name": "The Register",
+   "code": "RGTR"
+  },
+  {
+   "name": "VS Code",
+   "code": "VSCO"
+  },
+  {
+   "name": "JetBrains",
+   "code": "JETB"
+  },
+  {
+   "name": "Cursor",
+   "code": "CURS"
+  },
+  {
+   "name": "Engineering at Meta",
+   "code": "METE"
+  },
+  {
+   "name": "LWN",
+   "code": "LWNN"
+  },
+  {
+   "name": "arXiv",
+   "code": "ARXV"
+  }
+ ]
+}

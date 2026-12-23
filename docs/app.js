@@ -186,8 +186,9 @@ function status() {
   $("#status").replaceChildren(h("span", {}, busy || (R ? `Refreshed ${stamp(R.at)}` : "Not fetched yet")), ...(!busy && bad.length ? [h("span", { title: `${bad.join(", ")}. Retried on the next refresh.` }, `${bad.length} of ${d.sources.length} sources not read`)] : []),
     ...(local ? [h("button", { id: "refresh", title: "Fetch what is new in all fields", disabled: !!busy, onclick: refresh }, busy ? "Refreshing" : "Refresh")] : []));
 }
+const saved = {}; // when each data file on show was last written
 async function data() {
-  const get = async u => { const r = await fetch(u, { cache: "no-store" }); if (!r.ok) throw r.status; return r.json(); };
+  const get = async u => { const r = await fetch(u, { cache: "no-store" }); if (!r.ok) throw r.status; const d = await r.json(); saved[u] = r.headers.get("last-modified"); return d; };
   const [ch, ...got] = await Promise.all([get("data/series.json").catch(() => CH), ...IDS.map(f => get(`data/${f}.json`).catch(() => D[f] || { items: [], refreshes: [], sources: [] }))]); CH = ch;
   IDS.forEach((f, n) => { const d = D[f] = got[n]; d.items = [...d.items, ...(d.laws || [])]; delete d.laws; d.items.forEach(i => i.f = f); });
   const seen = new Set(), kept = []; // one story can be in Engineering and in another field: Major news shows it once, from the entry with most sources
@@ -195,9 +196,15 @@ async function data() {
   codes = Object.fromEntries(IDS.flatMap(f => D[f].sources.map(s => [s.name, s.code]))); index(every());
   landing();
 }
-function landing() {
+function landing() { // the latest day first, and within a day what the last refresh found
   const news = f => f === "major" ? every().filter(i => major(i) && !i.twin && i.type !== "law") : D[f].items.filter(i => i.tier === "main" && i.type !== "law");
-  drawHome(Object.fromEntries(["major", ...IDS].map(f => [f, news(f).sort((a, b) => b.d.localeCompare(a.d)).slice(0, 5)])));
+  drawHome(Object.fromEntries(["major", ...IDS].map(f => [f, news(f).sort((a, b) => b.d.localeCompare(a.d) || !!a.undated - !!b.undated || b.r.localeCompare(a.r)).slice(0, 5)])));
+}
+async function renew() { // a landing page left open takes in a refresh run in Terminal, or a newly published one, on returning to it
+  if (listed() || busy || !Object.keys(saved).length) return;
+  const now = await Promise.all(Object.keys(saved).map(u => fetch(u, { method: "HEAD", cache: "no-store" }).then(r => r.ok && r.headers.get("last-modified")).catch(() => null)));
+  if (listed() || busy || !Object.values(saved).some((t, n) => now[n] && now[n] !== t)) return;
+  await data(); for (const f in states) delete states[f]; if (listed()) route();
 }
 function route() {
   const [f, sub] = location.hash.slice(1).split("/"), known = f === "major" || FIELDS[f]; page = known ? f : "home";
@@ -238,6 +245,7 @@ addEventListener("keydown", e => {
   else if ((e.key === "Enter" && !e.target.closest?.("a,button,summary,svg")) || e.key === "o") openSource();
 });
 addEventListener("hashchange", route);
+addEventListener("focus", renew);
 (async () => {
   theme(); await data(); route();
   const s = ["localhost", "127.0.0.1"].includes(location.hostname) ? await fetch("/api/status").then(r => r.ok ? r.json() : null).catch(() => null) : null;

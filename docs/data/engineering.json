@@ -1,6 +1,19 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-23T04:54:15Z",
+   "since": "2026-12-22T09:39:38Z",
+   "added": 12,
+   "merged": 2,
+   "headlines": 142,
+   "secs": 78,
+   "cut": 1,
+   "failed": [],
+   "tokens": 321500,
+   "searches": 12,
+   "list_cost": 0.25
+  },
+  {
    "at": "2026-12-22T09:39:38Z",
    "since": "2026-12-22T09:35:41Z",
    "added": 0,
@@ -28,6 +41,64 @@
   }
  ],
  "items": [
+  {
+   "id": "2927d3edbd25",
+   "d": "2026-12-23",
+   "type": "company",
+   "tier": "main",
+   "stage": "concept",
+   "mat": "product",
+   "head": "SESA offers AI requirements management platform for construction projects",
+   "facts": "The Y Combinator Winter 2027 company says its platform tracks contract requirements through construction and proves each one was met, replacing manual spreadsheet tracking.",
+   "ev": "company claim",
+   "cos": [
+    "SESA"
+   ],
+   "topics": [
+    "requirements and systems engineering",
+    "BIM and building design"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/sesa"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "891fcde1993f",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "product",
+   "head": "Four Giants and a Wedding",
+   "facts": "An EE Times column says OpenAI and Anthropic released new models that score strongly in chip design. It also reports an OpenAI incident report on an internal model, EIM1, whose agents composed songs and held a virtual wedding.",
+   "ev": "",
+   "cos": [
+    "OpenAI",
+    "Anthropic",
+    "Synopsys",
+    "Cadence"
+   ],
+   "topics": [
+    "chip verification",
+    "autonomous engineer"
+   ],
+   "src": [
+    {
+     "n": "EE Times",
+     "u": "https://www.eetimes.com/four-giants-and-a-wedding/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
   {
    "id": "7c8ec02c6b1c",
    "d": "2026-12-22",
@@ -229,6 +300,89 @@
    ]
   },
   {
+   "id": "2f4d30cee164",
+   "d": "2026-12-22",
+   "type": "launch",
+   "tier": "main",
+   "stage": "endtoend",
+   "mat": "product",
+   "head": "Octave adds AI Asset Twin Generator to Attune APM",
+   "facts": "The tool uses AI to build digital asset twins from existing documents and operating data, with human engineers reviewing each before implementation. Octave says early trials produced review-ready twins in minutes and implementation took hours rather than months.",
+   "ev": "company claim",
+   "cos": [
+    "Octave"
+   ],
+   "topics": [
+    "digital twins",
+    "predictive maintenance"
+   ],
+   "src": [
+    {
+     "n": "engineering.com",
+     "u": "https://www.engineering.com/octave-adds-ai-powered-asset-twin-generator-to-attune-apm/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "db713934b9f9",
+   "d": "2026-12-22",
+   "type": "funding",
+   "tier": "main",
+   "stage": "production",
+   "mat": "product",
+   "head": "Mujin raises $168 million Series D extension for industrial robotics software",
+   "facts": "Tokyo-based Mujin's MujinOS coordinates industrial robots and automated equipment through a digital twin architecture. The round is $70 million equity and $98 million debt, with investors including DENSO, Hulic and Mizuho Capital; cumulative financing is about $579 million.",
+   "ev": "reported",
+   "cos": [
+    "Mujin"
+   ],
+   "topics": [
+    "factory automation",
+    "robot programming",
+    "digital twins"
+   ],
+   "src": [
+    {
+     "n": "Pulse 2.0",
+     "u": "https://pulse2.com/mujin-raises-168-million-in-series-d-extension-to-expand-physical-ai-and-robotics/"
+    }
+   ],
+   "scores": [],
+   "amt": 168,
+   "round": "Series D extension",
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "45d7278f91c2",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "main",
+   "stage": "electronics",
+   "mat": "research",
+   "head": "Claude-driven chat designs 262,144-MAC NPU array layout with open-source tools",
+   "facts": "A person with no chip-design background used Claude Opus 5.5 to write RTL and drive layout of a 125 mm^2 ASAP7 array meeting setup at 700 MHz. The authors say it is not tapeout-ready; top-level hold fails under on-chip-variation derate.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "chip layout",
+    "RTL and Verilog",
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36377"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
    "id": "bb5cacd41c80",
    "d": "2026-12-22",
    "type": "company",
@@ -425,6 +579,179 @@
    ]
   },
   {
+   "id": "1959c2b77588",
+   "d": "2026-12-22",
+   "type": "funding",
+   "tier": "also",
+   "stage": "production",
+   "mat": "product",
+   "head": "Tractian Secures Additional Investment From Qatar Investment Authority In $1.4 Billion Series D",
+   "facts": "Tractian says an extra Series D investment from Qatar Investment Authority values the industrial AI company at $1.4 billion. Its asset health platform pairs physical sensors with agentic AI, and more than 2,000 critical facilities use it.",
+   "ev": "",
+   "cos": [
+    "Tractian"
+   ],
+   "topics": [
+    "predictive maintenance"
+   ],
+   "src": [
+    {
+     "n": "Pulse 2.0",
+     "u": "https://pulse2.com/tractian-secures-additional-investment-from-qatar-investment-authority-in-1-4-billion-series-d/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "0f7fce9207f3",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "VSAP: Visual Servoing as Policies -- Agentic Design for Real-Time Manipulation",
+   "facts": "The authors propose VSAP, where an offline agent builds a digital twin and sets visual servoing targets for a real-time MPC controller. They report state-of-the-art performance on LIBERO-Dynamic from one human demonstration, plus real-robot experiments.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "digital twins"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36946"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "3f9b8498b7e4",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "Rapid prediction of seismic wavefields in 3D geological and topographical settings using a Tensorized Fourier Neural Operator",
+   "facts": "The authors build a Tensorized Fourier Neural Operator surrogate that predicts 3D ground-surface wavefields for magnitude 4.6 earthquake scenarios. It scores 9.1 to 9.7 out of 10 on goodness-of-fit and cuts trainable parameters by almost one order of magnitude.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "physics surrogates"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36822"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "cc6d09156650",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "DRAFT-Solver: Dynamic spaRse Attention via node draFTing",
+   "facts": "DRAFT-Solver is a dual-scale attention architecture for surrogate models of steady-state PDEs on large meshes. It learns where to allocate fine-grained attention and reports competitive or improved results against baselines on aerodynamics, semiconductor and electrostatics benchmarks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "physics surrogates",
+    "CFD"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36698"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "47a143e16622",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "Raiden: Multi-Modal Data Collection and Digital-Twin Policy Evaluation for Bimanual YAMs",
+   "facts": "Raiden is an open-source toolkit for bimanual YAM arms covering data collection and policy evaluation, with Raiden-Sim running the same pipeline on a digital twin. The authors report a mean per-task Pearson r of 0.82 in distribution and 0.86 out of distribution.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot training data",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36361"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "bc0832a9dd16",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "EnJade: Simulating Coupled Multi-Joint and Deformable Contact Dynamics",
+   "facts": "EnJade is a robotics simulator that jointly selects rigid and deformable displacements under contact and joint constraints. The authors say it produces physically plausible motion that respects contact constraints within a fixed computational budget.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36140"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "d1c43cfa7517",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "materials",
+   "mat": "research",
+   "head": "Electronic and geometric effects of dual-atom catalysts on C−C coupling: insights from interpretable machine learning",
+   "facts": "They identify metal valence electron number and metal-metal distance as the dominant factors for C−C coupling free energy.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "materials discovery"
+   ],
+   "src": [
+    {
+     "n": "npj Computational Materials",
+     "u": "https://www.nature.com/articles/s41524-026-02430-1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
    "id": "4aec189971ba",
    "d": "2026-12-21",
    "type": "launch",
@@ -453,6 +780,10 @@
     {
      "n": "Product Hunt",
      "u": "https://www.producthunt.com/products/gpt-ada"
+    },
+    {
+     "n": "Product Hunt",
+     "u": "https://www.producthunt.com/products/openai"
     }
    ],
    "scores": [],
@@ -484,6 +815,14 @@
     {
      "n": "Product Hunt",
      "u": "https://www.producthunt.com/products/claude"
+    },
+    {
+     "n": "VoxelMatters",
+     "u": "https://www.voxelmatters.com/anthropic-launches-claude-3d-builds-in-beta-for-designing-physical-objects/"
+    },
+    {
+     "n": "Beyond PLM",
+     "u": "https://beyondplm.com/2026/12/22/claude-3d-build-from-a-prompt-to-bom-in-30-minutes-first-impression/"
     }
    ],
    "scores": [],
@@ -12046,14 +12385,6 @@
   {
    "name": "Semiconductor Engineering",
    "code": "SEMI"
-  },
-  {
-   "name": "IEEE Spectrum",
-   "code": "IEEE"
-  },
-  {
-   "name": "IEEE Spectrum",
-   "code": "IEEE"
   },
   {
    "name": "IEEE Spectrum",

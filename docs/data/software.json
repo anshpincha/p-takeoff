@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-23T04:54:15Z",
+   "since": "2026-12-22T15:43:15Z",
+   "added": 6,
+   "merged": 0,
+   "headlines": 69,
+   "secs": 234,
+   "cut": 1,
+   "failed": []
+  },
+  {
    "at": "2026-12-22T15:43:15Z",
    "since": "2026-11-22T00:00:00Z",
    "added": 195,
@@ -71,6 +81,63 @@
    "r": "2026-12-22T15:43:15Z"
   },
   {
+   "id": "2d111a128eaa",
+   "d": "2026-12-22",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "infra",
+   "mat": "production",
+   "head": "Replit says AI agents cut billing database statements by 77%",
+   "facts": "Replit used swarms of AI agents to speed up and verify Bookie, its in-house billing system. The changes introduced a potential billing error that Replit's benchmark would not have detected.",
+   "ev": "company claim",
+   "cos": [
+    "Replit"
+   ],
+   "topics": [
+    "coding agents",
+    "databases",
+    "AI-written code quality"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/replit-billing-agent-swarms/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "df1863f28ecd",
+   "d": "2026-12-22",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Shopify launches Shell, an app where AI agents build merchants' custom software",
+   "facts": "Shell gives merchants a team of AI agents connected to live data to build pages, apps and automations, the company says. It is the first release from Shopify Labs, Shopify's incubator for experimental products.",
+   "ev": "company claim",
+   "cos": [
+    "Shopify"
+   ],
+   "topics": [
+    "app builders",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/retail/2026/shopify-gives-merchants-ai-agents-to-build-custom-software/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
    "id": "ec0e51085151",
    "d": "2026-12-22",
    "type": "company",
@@ -124,6 +191,86 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "4e6b9eae0df2",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "research",
+   "head": "EvolveMul-0: High-Speed Cryptographic Arithmetic across Arm Microarchitectures, An Engineering Report",
+   "facts": "An engineering report on EvolveMul-0, where an LLM rewrites symbolic assembly for cryptographic arithmetic and SLOTHY handles register allocation. It reports up to 68.35% fewer SQIsign verification cycles.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "code models"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3539"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "e673e174d217",
+   "d": "2026-12-22",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "production",
+   "head": "GitHub adds two automated learning loops to its Qubot data analytics agent",
+   "facts": "GitHub describes two automated learning loops that run between requests to pull lessons from query history and Qubot session logs. Each context artifact must be actionable, generalizable and non-obvious.",
+   "ev": "",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "coding agents",
+    "databases"
+   ],
+   "src": [
+    {
+     "n": "GitHub",
+     "u": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "2e28dc2f11c7",
+   "d": "2026-12-22",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Cognition brings Devin AI coding agent to iPhone and iPad with PR review and merge",
+   "facts": "Cognition launches Devin's iOS app, letting developers start coding sessions, get push notifications, and review and merge pull requests from a phone. An Android version is in open testing on Google Play.",
+   "ev": "",
+   "cos": [
+    "Cognition",
+    "Apple",
+    "Google"
+   ],
+   "topics": [
+    "coding agents",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
   },
   {
    "id": "a055bfd02507",
@@ -392,6 +539,33 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "d179d4939ea5",
+   "d": "2026-12-20",
+   "type": "paper",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+   "facts": "The paper says its fine-tuned 7B model beats the strongest baseline by 4.6 points.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "code models"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.33656"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 76
+   },
+   "r": "2026-12-23T04:54:15Z"
   },
   {
    "id": "4a1774412d32",

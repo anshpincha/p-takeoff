@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-23T04:54:15Z",
+   "since": "2026-12-22T15:43:15Z",
+   "added": 4,
+   "merged": 1,
+   "headlines": 10,
+   "secs": 234,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-22T15:43:15Z",
    "since": "2026-11-22T00:00:00Z",
    "added": 52,
@@ -12,6 +22,87 @@
   }
  ],
  "items": [
+  {
+   "id": "04ebd0c1c0bc",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "Science reports automated research dominated attention at world's biggest AI conference",
+   "facts": "Science reports that automated research, including recursive self-improvement in AI, drew heavy interest at a major AI conference. It asks whether other scientific fields can follow.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "Science",
+     "u": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "80146756dbec",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "main",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Mathematicians ask OpenAI and Anthropic to explain their claimed maths results",
+   "facts": "The Verge reports mathematicians want the labs to present and contextualise claimed results, including OpenAI's announcement on X about the Birch and Swinnerton-Dyer conjecture. Illinois assistant professor Deniz Genlik offered to pay Sam Altman's airfare to present it.",
+   "ev": "reported",
+   "cos": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "topics": [
+    "open maths problems",
+    "theorem proving",
+    "research integrity"
+   ],
+   "src": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "3346aa43057d",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "main",
+   "stage": "earth",
+   "mat": "research",
+   "head": "Skeptical Science article says AI is worse for climate than previously known",
+   "facts": "An article on skepticalscience.com argues, according to its title, that AI's harm to the climate is greater than was previously known.",
+   "ev": "opinion",
+   "cos": [],
+   "topics": [
+    "climate"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51013474"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 226
+   },
+   "r": "2026-12-23T04:54:15Z"
+  },
   {
    "id": "8adfbc898aa9",
    "d": "2026-12-22",
@@ -115,11 +206,41 @@
     {
      "n": "Mistral",
      "u": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51008586"
     }
    ],
    "scores": [],
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "c07ffbfac091",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "Environmental Research retracts paper after authorship swapped to different 11 people",
+   "facts": "Retraction Watch reports that Environmental Research retracted a paper on AI-designed energy-efficient buildings and silver nanoparticles in rainwater. The authors were swapped for a different group during review, and the journal cited an unauthorised authorship change.",
+   "ev": "",
+   "cos": [
+    "Environmental Research"
+   ],
+   "topics": [
+    "research integrity"
+   ],
+   "src": [
+    {
+     "n": "Retraction Watch",
+     "u": "https://retractionwatch.com/2026/12/22/environmental-research-elsevier-authorship-changes/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
   },
   {
    "id": "a9a0830cd796",

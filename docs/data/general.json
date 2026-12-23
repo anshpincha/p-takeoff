@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-23T04:54:15Z",
+   "since": "2026-12-22T15:43:15Z",
+   "added": 2,
+   "merged": 1,
+   "headlines": 136,
+   "secs": 234,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-22T15:43:15Z",
    "since": "2026-11-22T00:00:00Z",
    "added": 265,
@@ -65,6 +75,10 @@
     {
      "n": "The Decoder",
      "u": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
+    },
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/"
     }
    ],
    "scores": [
@@ -159,6 +173,35 @@
    "major": false,
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "88d9bc4f8bfb",
+   "d": "2026-12-22",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "production",
+   "head": "Anthropic says AI agents now handle roughly half its AI research work",
+   "facts": "Internal documents show agents have taken over much programming, analysis and operations work, The Decoder reports. Anthropic expects AI to start improving itself as early as next summer and is delaying its next major training run as a precaution.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "AI doing AI research",
+    "agents",
+    "forecasting"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
   },
   {
    "id": "338d64c86340",
@@ -956,6 +999,36 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "a5a380d47276",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+   "facts": "A training-free full-duplex agent for real-time computer use that decouples audio-visual perception from action, unifies fast and slow reasoning, and uses rolling context with recall. On OSWorld-Verified it matches deliberative CUAs with 18.4% fewer steps and surpasses Freefall by 28.1%, per the authors.",
+   "ev": "preprint",
+   "cos": [
+    "MiniCPM"
+   ],
+   "topics": [
+    "agents",
+    "computer use",
+    "inference speed and cost"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.35593"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 47
+   },
+   "r": "2026-12-23T04:54:15Z"
   },
   {
    "id": "d1e63d53aa5c",

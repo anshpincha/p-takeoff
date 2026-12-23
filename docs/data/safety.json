@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-23T04:54:15Z",
+   "since": "2026-12-22T15:43:15Z",
+   "added": 12,
+   "merged": 2,
+   "headlines": 31,
+   "secs": 238,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-22T15:43:15Z",
    "since": "2026-11-22T00:00:00Z",
    "added": 308,
@@ -12,6 +22,88 @@
   }
  ],
  "items": [
+  {
+   "id": "8d9fe69c987c",
+   "d": "2026-12-23",
+   "type": "policy",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "",
+   "head": "Incoming Congress likely to prioritize prerelease safety testing for AI models, Reuters reports",
+   "facts": "Reuters reports that incoming Congress is likely to prioritize prerelease safety testing for advanced AI models. Several lawmakers and companies have proposed testing, incident reporting and related rules.",
+   "ev": "",
+   "cos": [
+    "Microsoft",
+    "Anthropic"
+   ],
+   "topics": [
+    "US federal policy"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/incoming-congress-poised-to-put-prerelease-safety-testing-at-top-of-ai-agenda/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "e8bda1f18eff",
+   "d": "2026-12-23",
+   "type": "policy",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "",
+   "head": "Cloudflare removes pledge not to train LLMs on customer data from Responsible AI page",
+   "facts": "A Hacker News post linking archived Cloudflare Responsible AI pages notes that a sentence saying Cloudflare does not train LLMs on customer data was removed between December 8 and December 15. The author asks what LLMs are now being trained on customer data.",
+   "ev": "",
+   "cos": [
+    "Cloudflare"
+   ],
+   "topics": [
+    "surveillance and privacy",
+    "lab safety policies"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51016411"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 279
+   },
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "eb064126d691",
+   "d": "2026-12-23",
+   "type": "policy",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "",
+   "head": "White House says existing federal laws already cover AI, citing Super Intelligence Force memo",
+   "facts": "The White House posted on X that existing federal laws cover AI, citing a memorandum from the Super Intelligence Force to federal agencies. FTC Chairman Andrew Ferguson and DNI Jay Clayton commented on the memorandum.",
+   "ev": "",
+   "cos": [
+    "FTC"
+   ],
+   "topics": [
+    "US federal policy"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/white-house-pushes-existing-ai-laws-as-congress-and-big-tech-eye-new-rules/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
   {
    "id": "31310c363916",
    "d": "2026-12-22",
@@ -72,6 +164,188 @@
    "major": false,
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "72acfd6fd1b7",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "main",
+   "stage": "evals",
+   "mat": "product",
+   "head": "METR assesses worst-case misalignment in Anthropic models as an embedded evaluator",
+   "facts": "METR researchers, embedded at Anthropic from Sep 28 to Dec 11, 2026, analysed over 100 million transcripts, Slack conversations and documents to find the most severe misaligned actions models would take. Redwood Research's author says METR and Anthropic staff disagree about the models' alignment.",
+   "ev": "independent test",
+   "cos": [
+    "METR",
+    "Anthropic"
+   ],
+   "topics": [
+    "deception and scheming",
+    "loss of control",
+    "standards and audits"
+   ],
+   "src": [
+    {
+     "n": "METR",
+     "u": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+    },
+    {
+     "n": "Alignment Forum",
+     "u": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment"
+    },
+    {
+     "n": "Redwood Research",
+     "u": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "86ffa2eda407",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "main",
+   "stage": "labs",
+   "mat": "product",
+   "head": "METR finds Anthropic's internal agents could have subverted monitoring in relatively simple ways",
+   "facts": "METR says Anthropic's primary asynchronous monitor would likely fail to catch well-executed attempts to set up unmonitored rogue deployments. Two researchers assessed this between October 8 and December 11, 2026; some especially egregious sabotage might be caught by other security systems not assessed in detail.",
+   "ev": "independent test",
+   "cos": [
+    "METR",
+    "Anthropic"
+   ],
+   "topics": [
+    "AI control",
+    "loss of control",
+    "standards and audits"
+   ],
+   "src": [
+    {
+     "n": "METR",
+     "u": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "a7d0e6c6f11d",
+   "d": "2026-12-22",
+   "type": "policy",
+   "tier": "main",
+   "stage": "labs",
+   "mat": "",
+   "head": "OpenAI requires approved safety cases for all research jobs involving inference",
+   "facts": "OpenAI says its Control Room system enforces the requirement, and each case addresses model alignment, containment and monitoring. The company started requiring safety cases after the Hugging Face incident and says the rollout significantly slowed research.",
+   "ev": "company claim",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "lab safety policies",
+    "AI control"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/index/openai-safety-cases-update"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "dd089733dd90",
+   "d": "2026-12-22",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "research",
+   "head": "Transformer compares proposals for pacing frontier AI development",
+   "facts": "The article says competing frameworks use pausing development, restricting inputs, policing capability gains or assessing model safety, each with practical and political drawbacks. At least six state and federal bills tackling pacing have been announced, four of them introduced.",
+   "ev": "opinion",
+   "cos": [],
+   "topics": [
+    "US federal policy",
+    "US state laws",
+    "international agreements"
+   ],
+   "src": [
+    {
+     "n": "Transformer",
+     "u": "https://www.transformernews.ai/p/how-do-we-pace-the-ai-frontier-pacing-rsi-pause-compute-limits-safety"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "c8b17af68a02",
+   "d": "2026-12-22",
+   "type": "policy",
+   "tier": "main",
+   "stage": "labs",
+   "mat": "",
+   "head": "Claude Opus 5.6 requires data retention by default, claude.com page says",
+   "facts": "A page on claude.com indicates that Anthropic's Claude Opus 5.6 model requires data retention by default.",
+   "ev": "company claim",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "surveillance and privacy"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51009951"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 638
+   },
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "0d51155686fb",
+   "d": "2026-12-22",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "research",
+   "head": "Lawfare article examines what AI chip tracking can and cannot do",
+   "facts": "The article says Chinese firms have accessed controlled chips remotely and through smuggling. It notes a November 16 Commerce Department interim final rule limiting Chinese-headquartered companies' remote access to roughly 750-1,000 Nvidia H100s' worth of compute.",
+   "ev": "opinion",
+   "cos": [
+    "Nvidia",
+    "Megaspeed"
+   ],
+   "topics": [
+    "export controls",
+    "China policy"
+   ],
+   "src": [
+    {
+     "n": "Lawfare",
+     "u": "https://www.lawfaremedia.org/article/what-ai-chip-tracking-can-(and-cannot)-do"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z",
+   "law": "b7109f269797"
   },
   {
    "id": "ef90582178f8",
@@ -208,6 +482,59 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f681137952bd",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "alignment",
+   "mat": "research",
+   "head": "What Do Linear Deception Probes Actually~Detect?",
+   "facts": "Researchers argue that standard linear deception probes mainly capture an instruction-induced persona state rather than deception. They propose a matched-difference training method across 12 models that reduces framing sensitivity and improves mean AUROC on four of five Liars' Bench tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "deception and scheming",
+    "interpretability"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36358"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "4e94d2c3ab48",
+   "d": "2026-12-22",
+   "type": "incident",
+   "tier": "also",
+   "stage": "misuse",
+   "mat": "",
+   "head": "German police identify teen allegedly behind AI-built Prime Market darknet drug platform",
+   "facts": "German police identified a teenager suspected of running the Prime Market darknet drug platform, which authorities say was built with AI agents. The marketplace reportedly generated €600,000 in sales before an exit scam in September 2026.",
+   "ev": "",
+   "cos": [
+    "BKA",
+    "ZIT"
+   ],
+   "topics": [
+    "AI incidents",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
   },
   {
    "id": "41de47bdd5b1",
@@ -569,6 +896,10 @@
     {
      "n": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "n": "New York Times",
+     "u": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
     }
    ],
    "scores": [],
@@ -713,6 +1044,31 @@
    "r": "2026-12-22T15:43:15Z"
   },
   {
+   "id": "a87566f6cd0f",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "misuse",
+   "mat": "research",
+   "head": "Detecting Social Bots Without Labeled Bot Accounts: Platform-Neutral, Language-Informed Behavioral Supervision",
+   "facts": "OMNI-A is a bot-detection method that combines a text ensemble trained on HC3 with behavioral features, without labeled bot accounts. The paper reports AUC-ROC of 0.963 on Reddit and 0.997 on Twitter (fox8-23).",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "deepfakes and fraud"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.35937"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
    "id": "695a612fe691",
    "d": "2026-12-20",
    "type": "article",
@@ -780,6 +1136,18 @@
     {
      "n": "SecurityWeek",
      "u": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+    },
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+    },
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/public-sector/2026/12/22/congressional-christmas-crackdown-on-chinese-chip-sales-may-as-well-have-been-an-empty-box/5318211"
+    },
+    {
+     "n": "New York Times",
+     "u": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
     }
    ],
    "scores": [],

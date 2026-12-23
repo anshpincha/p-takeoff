@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-23T04:54:15Z",
+   "since": "2026-12-22T15:43:15Z",
+   "added": 4,
+   "merged": 0,
+   "headlines": 28,
+   "secs": 234,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-22T15:43:15Z",
    "since": "2026-11-22T00:00:00Z",
    "added": 100,
@@ -12,6 +22,60 @@
   }
  ],
  "items": [
+  {
+   "id": "930948c4fac2",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "main",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Study finds Google's AMIE raised ophthalmologists' top-1 diagnostic accuracy to 87.3%",
+   "facts": "AMIE, a Gemini-based medical conversational system, scored 83.0% top-1 accuracy on clinical vignettes. After seeing its answers, ophthalmologists rose from 83.7% to 87.3% top-1 and changed management plans in 34% of cases.",
+   "ev": "peer reviewed",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "clinical decision support",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "npj Digital Medicine",
+     "u": "https://www.nature.com/articles/s41746-026-03530-4"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "96d2356032b5",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "main",
+   "stage": "care",
+   "mat": "product",
+   "head": "ASSURE platform predicts 24 postoperative outcomes for New Zealand surgical patients",
+   "facts": "The machine-learning tool uses 11 preoperative inputs and is freely accessible online. In temporal external validation, the preprint reports mortality AUROC of 0.92-0.95, specific complications 0.74-0.94 and readmission 0.68-0.69.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "clinical decision support",
+    "health records"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371151v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
   {
    "id": "4837f3cbc568",
    "d": "2026-12-22",
@@ -58,6 +122,58 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "f36a1d48c12f",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Agentic vs Conventional Retrieval-Augmented Generation for Recommending Support Resources in Cancer Navigation",
+   "facts": "Evaluates an agentic retrieval-augmented generation assistant that considers cancer type and phase of care when recommending support resources. The study compares it with conventional RAG on patient questions.",
+   "ev": "preprint",
+   "cos": [
+    "BC Cancer"
+   ],
+   "topics": [
+    "patient-facing chatbots",
+    "cancer",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371203v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "f93f02693a8b",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Zero-Shot Fall Detection With a Vision-Language Model for Camera-Based Monitoring: A Retrospective Benchmark on Three Public Video Datasets",
+   "facts": "Tests a pretrained vision-language model, prompted in natural language with no task-specific training, on 360 clips from three public fall datasets. It reports sensitivity 0.99 and specificity 0.98, missing 2 falls and raising 3 false alarms.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.21.26371192v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
   },
   {
    "id": "b6c4bbfed26f",

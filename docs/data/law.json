@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-23T04:54:15Z",
+   "since": "2026-12-22T15:43:15Z",
+   "added": 1,
+   "merged": 0,
+   "headlines": 13,
+   "secs": 234,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-22T15:43:15Z",
    "since": "2026-11-22T00:00:00Z",
    "added": 90,
@@ -12,6 +22,34 @@
   }
  ],
  "items": [
+  {
+   "id": "1ce4eff9d271",
+   "d": "2026-12-22",
+   "type": "policy",
+   "tier": "main",
+   "stage": "courts",
+   "mat": "",
+   "head": "Superhuman settles authors' lawsuit over Grammarly's AI Expert Review for $3–3.5 million",
+   "facts": "Journalist Julia Angwin's class action alleged the feature used experts' names without permission. If Superhuman revives such a feature, experts can opt in with compensation agreed in advance, its CEO says.",
+   "ev": "reported",
+   "cos": [
+    "Superhuman",
+    "Grammarly"
+   ],
+   "topics": [
+    "privacy lawsuits"
+   ],
+   "src": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
   {
    "id": "3c7162199667",
    "d": "2026-12-21",

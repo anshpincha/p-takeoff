@@ -1,6 +1,21 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-23T04:54:15Z",
+   "since": "2026-12-22T16:39:34Z",
+   "added": 30,
+   "merged": 10,
+   "headlines": 186,
+   "secs": 234,
+   "cut": 1,
+   "failed": [
+    "CISA",
+    "CISA",
+    "CISA",
+    "arXiv"
+   ]
+  },
+  {
    "at": "2026-12-22T16:39:34Z",
    "since": "2026-11-22T00:00:00Z",
    "added": 818,
@@ -149,6 +164,10 @@
     {
      "n": "Google DeepMind",
      "u": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/deepmind-security-oversight-agent/"
     }
    ],
    "scores": [],
@@ -220,6 +239,10 @@
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+    },
+    {
+     "n": "CyberScoop",
+     "u": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
     }
    ],
    "scores": [],
@@ -253,12 +276,188 @@
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    },
+    {
+     "n": "CyberScoop",
+     "u": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/"
     }
    ],
    "scores": [],
    "major": false,
    "sig": {},
    "r": "2026-12-22T16:39:34Z"
+  },
+  {
+   "id": "cad422ba5e50",
+   "d": "2026-12-22",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "UK Labour Party says hackers accessed some member and supporter data",
+   "facts": "Labour says a limited amount of personal data on digital party systems was accessed, forcing campaigning and membership tools offline; main membership, donation and financial systems were not improperly accessed. It did not say how many people were affected.",
+   "ev": "reported",
+   "cos": [
+    "Labour Party"
+   ],
+   "topics": [
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/uk-labor-party-data-breach"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "278a405fc553",
+   "d": "2026-12-22",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "W3C resets all passwords after attacker steals password hashes via HTML validator",
+   "facts": "The web standards body says the attacker broke in through its public HTML validator, copied its store of hashed account passwords and moved through internal systems for 32 hours before being cut off.",
+   "ev": "reported",
+   "cos": [
+    "W3C"
+   ],
+   "topics": [
+    "data breaches",
+    "software vulnerabilities",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "203bd5c871fd",
+   "d": "2026-12-22",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Wyoming says AI-assisted attack disrupted several state government websites",
+   "facts": "Officials say preliminary forensics indicate attackers used automated, AI-assisted tools to find and exploit web application and server weaknesses. The state is investigating whether personal information was accessed and has given no restoration timeline.",
+   "ev": "reported",
+   "cos": [
+    "Wyoming Enterprise Technology Services"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "government systems",
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "StateScoop",
+     "u": "https://statescoop.com/wyoming-links-weekend-cyberattack-to-ai-assisted-exploitation-of-server-vulnerabilities/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "b7b96e782d2d",
+   "d": "2026-12-22",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Cyberattack forces Japan's Suntory to halt alcohol and food shipments",
+   "facts": "A report on japannews.yomiuri.co.jp says a cyberattack forced Suntory, a Japanese drinks and food company, to stop shipments.",
+   "ev": "reported",
+   "cos": [
+    "Suntory"
+   ],
+   "topics": [
+    "ransomware"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51010736"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 133
+   },
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "a2186c17f667",
+   "d": "2026-12-22",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Hackers breach Dicker Data's Microsoft partner environments, targeting 62 tenancies",
+   "facts": "The Australian distributor says intruders used stolen credentials and bypassed multi-factor authentication with Temporary Access Passes, then created accounts and reset passwords. Several tenancies were accessed between December 19 and 20; no data theft has been found yet.",
+   "ev": "reported",
+   "cos": [
+    "Dicker Data",
+    "Microsoft"
+   ],
+   "topics": [
+    "supply chain attacks",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "034b9bd40db9",
+   "d": "2026-12-22",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Sompo Japan says breach may have exposed 27.57 million customer records",
+   "facts": "The insurer says unauthorized access hit its \"i-entry\" survey system, run by Scala Communications. No bank, card or national ID numbers were exposed, and it has found no evidence so far of publication or misuse.",
+   "ev": "reported",
+   "cos": [
+    "Sompo Japan",
+    "Scala Communications"
+   ],
+   "topics": [
+    "data breaches",
+    "supply chain attacks"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
   },
   {
    "id": "f540fb1d2bf1",
@@ -480,6 +679,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+    },
+    {
+     "n": "Microsoft Security",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
     }
    ],
    "scores": [],
@@ -532,6 +735,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51006467"
     }
    ],
    "scores": [],
@@ -704,6 +911,455 @@
    "r": "2026-12-22T16:39:34Z"
   },
   {
+   "id": "73a358b5295f",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Inert Index-NFS: Single-Field Discrete Logarithms and a Kilobit Trapdoor in $\\mathbb{F}_{p^2}$",
+   "facts": "A preprint proposes Inert Index-NFS for discrete logarithms in large-characteristic F_p² fields. Conditionally on heuristics, it says general-prime DLP reaches L_Q[1/3, (48/9)^{1/3} ≈ 1.7472], and validates primes up to 136-bit.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3521"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "185c6f99042c",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Nonce-Respecting Forgeries on $\\textsf{COLM}_0$",
+   "facts": "An ePrint paper says COLM0 fails its claimed 64-bit integrity against a standard nonce-respecting, encryption-only adversary. The authors build two deterministic two-query forgery families using only encryption queries.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3525"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "43973a33824b",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Clock Glitching based Fault Injection Attack on ML-KEM Key Generation",
+   "facts": "An ePrint paper reports a clock-glitch attack on ML-KEM key generation on an STM32F303 using ChipWhisperer-Lite. Skipping one instruction allowed full secret recovery via Gaussian elimination in 4.07% of 2,041 trials.",
+   "ev": "preprint",
+   "cos": [
+    "STMicroelectronics",
+    "NewAE"
+   ],
+   "topics": [
+    "post-quantum cryptography"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3527"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "d698bc3709cd",
+   "d": "2026-12-22",
+   "type": "company",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Satorus Group offers AI-powered intelligence investigations for risk and security",
+   "facts": "Satorus Group, a Y Combinator Winter 2027 company, sells AI-powered intelligence investigations for risk and security, per its listing.",
+   "ev": "",
+   "cos": [
+    "Satorus Group"
+   ],
+   "topics": [
+    "security companies and funding"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/satorus-group"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "a0623d7bf47d",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "When AI Sees Ghosts: Laser-Induced Misclassification on an NVIDIA AI Accelerator",
+   "facts": "An ePrint paper reports laser fault injection on an NVIDIA Jetson Nano SoC after silicon thinning to about 160 µm, causing reproducible misclassification of MNIST digits. It also proposes a dummy-layer obfuscation countermeasure.",
+   "ev": "preprint",
+   "cos": [
+    "NVIDIA"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3536"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "815aed17eb83",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "A Practical Semi-Free-Start Collision for 40-Step SHA-256",
+   "facts": "A paper on IACR ePrint says it presents the first practical semi-free-start collision for 40-step SHA-256 with full 256-bit output, extending the previous 39-step record by one step. Full details are said to follow in a later version.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "encryption",
+    "vulnerability discovery"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3538"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "e6a5ee203eb2",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Cloudflare reports 3,000% rise in incident response calls since December 1",
+   "facts": "Cloudflare says AI-enabled attacks surged, with threat actors using agentic offensive frameworks mainly against non-production environments. Its REACT Incident Response Unit reports a 3,000% increase in incident response calls since December 1.",
+   "ev": "",
+   "cos": [
+    "Cloudflare"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "Cloudflare",
+     "u": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "f07aa779a5c8",
+   "d": "2026-12-22",
+   "type": "incident",
+   "tier": "also",
+   "stage": "outages",
+   "mat": "",
+   "head": "Xbox sign-in outage resolved after gamers locked out of games",
+   "facts": "Xbox says sign-in and other online services have recovered after an outage that left some players unable to log in or launch digital games. Downdetector reports thousands of problems from 1030 GMT on Tuesday; the cause is unclear.",
+   "ev": "",
+   "cos": [
+    "Xbox"
+   ],
+   "topics": [
+    "cloud outages"
+   ],
+   "src": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "f04353ce9818",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Demon Cookies phishing kit steals Microsoft 365 access despite MFA",
+   "facts": "ZeroBEC reports a new adversary-in-the-middle phishing kit, Demon Cookies, that steals Microsoft 365 access even with MFA enabled. It found a campaign on December 11, 2026 disguised as an Adobe Sign request.",
+   "ev": "",
+   "cos": [
+    "ZeroBEC",
+    "Microsoft",
+    "Adobe"
+   ],
+   "topics": [
+    "phishing and scams",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "f33169657c3b",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Anthropic says OSS Scanner sent 85,077 vulnerability reports, 25% patched",
+   "facts": "Anthropic says its OSS Scanner enrolled 594 open-source projects and sent them 85,077 vulnerability reports between October and December 15. It says 25 percent have been patched, and 84 percent of reports included at least one Claude-generated, vetted patch.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "vulnerability discovery",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "Wired",
+     "u": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "0712c2181fc4",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Cyberattacks hit nearly 40 state unemployment sites, aided by AI agents",
+   "facts": "StateScoop reports a wave of attacks affected nearly 40 state unemployment sites, with attackers using AI agents across multiple routes into systems. As of Dec. 22, at least seven states still had disrupted unemployment insurance systems.",
+   "ev": "",
+   "cos": [
+    "Center for Internet Security"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "StateScoop",
+     "u": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "da09e9e16060",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Google says its security oversight agent blocks attacks four times more often",
+   "facts": "Google says its DeepMind built-in security oversight agent inspects actions before an autonomous agent acts, and is rolling out for individuals in Antigravity's Auto mode.",
+   "ev": "",
+   "cos": [
+    "Google",
+    "DeepMind"
+   ],
+   "topics": [
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/google-deploys-new-agents-to-catch-adversarial-ai/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "d7bd01acae25",
+   "d": "2026-12-22",
+   "type": "launch",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "OpenAI's GPT-6.2 Cyber scores 82.7% on ExploitBench Plus",
+   "facts": "OpenAI says its GPT-6.2 Cyber model succeeded 82.7 percent of the time on ExploitBench Plus, versus 63.5 percent for Gemini Titanium and 36.5 percent for Mythos 5.2. It is expanding the Daybreak security program.",
+   "ev": "",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "vulnerability discovery",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "3b628abfa7f7",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "defence",
+   "mat": "",
+   "head": "ECB says bank cyber incidents doubled from 45 to 90 in 2026",
+   "facts": "ECB supervisory board member Anneli Tuominen says cyber incidents banks reported to the ECB doubled from 45 to 90 in 2026, with the sharpest rise in the second half. She calls for a dedicated EU agency for systemic cyberattacks.",
+   "ev": "",
+   "cos": [
+    "European Central Bank",
+    "Anthropic"
+   ],
+   "topics": [
+    "banks and payments",
+    "cyber policy"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "a38df3fc503a",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Unit 42 finds DNSSEC flaw letting forged answers pass validation",
+   "facts": "Unit 42 researchers say a formal model of 10 DNSSEC RFCs shows protections can hold within each RFC yet fail where they meet. The main flaw lets a signed child zone's registrant make vulnerable resolvers return forged answers for nonexistent parent-zone names.",
+   "ev": "",
+   "cos": [
+    "Unit 42"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "Unit 42",
+     "u": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "041b517a3a6c",
+   "d": "2026-12-22",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Paribu halts withdrawals after hot wallet incident, founder says funds safe",
+   "facts": "Paribu founder Yasin Oral says customer funds are safe and most assets are held in cold wallets. The exchange has halted withdrawals after a hot wallet incident.",
+   "ev": "",
+   "cos": [
+    "Paribu"
+   ],
+   "topics": [
+    "banks and payments"
+   ],
+   "src": [
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "03fb1a74a93e",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "datasette-export-database 0.3a3 fixes code execution bug from malicious filenames",
+   "facts": "A release note on simonwillison.net says version 0.3a3 of datasette-export-database fixes a bug where exporting a database with a malicious filename could trigger code execution. The bug was spotted by Claude Opus 5.6.",
+   "ev": "",
+   "cos": [
+    "Datasette"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "Simon Willison",
+     "u": "https://simonwillison.net/2026/Dec/22/datasette-export-database/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
    "id": "26540eb1601c",
    "d": "2026-12-21",
    "type": "launch",
@@ -840,6 +1496,10 @@
     {
      "n": "SecurityWeek",
      "u": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
     }
    ],
    "scores": [],
@@ -897,6 +1557,10 @@
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
     }
    ],
    "scores": [],
@@ -1590,6 +2254,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+    },
+    {
+     "n": "Dark Reading",
+     "u": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages"
     }
    ],
    "scores": [],
@@ -1705,6 +2373,184 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T16:39:34Z"
+  },
+  {
+   "id": "8b0873b3225a",
+   "d": "2026-12-21",
+   "type": "article",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Solving Concealed ILWE by Graduated Non-Convexity",
+   "facts": "An ePrint paper proposes graduated non-convexity solvers for Concealed ILWE, the noisy-equation problem behind recovering ML-DSA secret keys. It says the solver outperforms state-of-the-art solvers, reducing the noisy equations needed.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "post-quantum cryptography",
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3504"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "ac915cb1b9f2",
+   "d": "2026-12-21",
+   "type": "article",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Cross-Correlation Attack on Rhyme Signature Scheme",
+   "facts": "An ePrint paper presents a statistical key-recovery method against the first version of the Rhyme lattice signature scheme. Its Python implementation recovers the main signing secret for all ten tested keys across the three parameter sets.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "post-quantum cryptography",
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3505"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "38dd16e4a00e",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Wrap-Around Attacks on Private Neural Network Inference",
+   "facts": "An ePrint paper says finite-modulus wrap-around in BFV/2PC and CKKS private inference reintroduces flat discontinuities into smooth neural networks. A black-box client can recover weight directions, biases and signs layer by layer.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3508"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "ed3e5ee5f35d",
+   "d": "2026-12-21",
+   "type": "article",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Two-Sided Full-Round Erasure on Poseidon2: Improved Algebraic Collision, Preimage, and Gröbner-Basis Attacks on Poseidon2-64 ($t = 8$) and…",
+   "facts": "An ePrint paper describes algebraic weaknesses in the Poseidon2 external linear layer for widths t=8 and t=16, 24. It says the attacks erase the final S-box layer, targeting 248-bit outputs of Plonky3 constructions.",
+   "ev": "preprint",
+   "cos": [
+    "Plonky3"
+   ],
+   "topics": [
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3510"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "79598ae3a88e",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+   "facts": "The paper introduces FinMAS, a benchmark of 57 finance agent tasks for indirect prompt injection. It says delegated agent teams lower reach but raise obedience, lifting attack success on Claude Sonnet 4 from 36% to 73%.",
+   "ev": "preprint",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "jailbreaks and prompt injection",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.35728"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "710a375187fa",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Prompting Strategies and Confidence Filtering in Agentic LLM Vulnerability Detection: An Empirical Study",
+   "facts": "An arXiv study tests prompting strategies and confidence filters on an LLM vulnerability scanner over 11 Python repositories. Checklist filtering of exploit evidence scores ROC-AUC 0.68 to 0.70, against 0.47 to 0.54 for self-reported confidence.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "vulnerability discovery",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.35982"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "2d6a05ab649f",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "HoneyAgent: When Do Deception Tripwires Reveal Hijacked LLM Agents?",
+   "facts": "An arXiv paper tests HoneyAgent, which adds decoy tools and planted data to AgentDojo agents across 8,832 runs. Lure-described honey-tools raised detection to 47% of hijacks, versus 17% with honey-data alone, and fired on up to 16% of clean runs.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI agent security",
+    "jailbreaks and prompt injection"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36015"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
   },
   {
    "id": "e6c91e6e40fb",
@@ -1832,6 +2678,10 @@
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+    },
+    {
+     "n": "Dark Reading",
+     "u": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
     }
    ],
    "scores": [],
@@ -4140,6 +4990,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+    },
+    {
+     "n": "Microsoft Security",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/"
     }
    ],
    "scores": [],

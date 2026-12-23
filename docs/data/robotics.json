@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-23T04:54:15Z",
+   "since": "2026-12-22T15:43:15Z",
+   "added": 9,
+   "merged": 0,
+   "headlines": 46,
+   "secs": 234,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-22T15:43:15Z",
    "since": "2026-11-22T00:00:00Z",
    "added": 159,
@@ -12,6 +22,179 @@
   }
  ],
  "items": [
+  {
+   "id": "955f24aee90d",
+   "d": "2026-12-23",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "service",
+   "mat": "production",
+   "head": "The Vitamin Shoppe deploys Robust.AI Carter robots in Arizona distribution center",
+   "facts": "The Vitamin Shoppe selected Robust.AI's Carter collaborative mobile robots for its Arizona distribution center. A single fleet will serve both business-to-business store replenishment and business-to-consumer order picking, according to a December 22 Robust.AI announcement.",
+   "ev": "",
+   "cos": [
+    "The Vitamin Shoppe",
+    "Robust.AI"
+   ],
+   "topics": [
+    "warehouse robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/23/the-vitamin-shoppe-selects-robust-ai-robots-for-warehouse-automation/109317/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "14c729724aa3",
+   "d": "2026-12-22",
+   "type": "company",
+   "tier": "main",
+   "stage": "vehicles",
+   "mat": "product",
+   "head": "Uber and WeRide to map and test self-driving vehicles in London",
+   "facts": "Chinese developer WeRide is expected to bring GXR autonomous vehicles to London in the coming weeks, the sixth city announced under the partnership. No date has been announced for paid driverless rides.",
+   "ev": "reported",
+   "cos": [
+    "Uber",
+    "WeRide"
+   ],
+   "topics": [
+    "robotaxis"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+    },
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/23/weride-and-uber-select-london-as-sixth-city-in-autonomous-taxi-partnership/109327/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "b29cc721c80f",
+   "d": "2026-12-22",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "humanoids",
+   "mat": "production",
+   "head": "Figure introduces The Loop, with 400 humanoid robots learning dishwashing in one facility",
+   "facts": "Figure says the robots run continuously at sink and dishwasher stations, uploading successes and failures every five minutes. The data is used to fine-tune its largest models, and updated policies are sent back to the fleet over the air.",
+   "ev": "company claim",
+   "cos": [
+    "Figure"
+   ],
+   "topics": [
+    "robot learning",
+    "humanoid robots",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "Figure",
+     "u": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "ee5c7a36b1bd",
+   "d": "2026-12-22",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "service",
+   "mat": "production",
+   "head": "Gausium rolls out Mira cleaning robots to 1,300 more Tesco Express stores",
+   "facts": "The autonomous floor-cleaning robots are being installed with UK distributor ICE, in a program that began in November. It follows 600 earlier stores; The Grocer reports the total will reach 1,900. Financial terms were not disclosed.",
+   "ev": "reported",
+   "cos": [
+    "Gausium",
+    "Tesco",
+    "ICE"
+   ],
+   "topics": [
+    "warehouse robots"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/22/gausium-rolls-out-cleaning-robots-across-1300-more-tesco-express-stores/109260/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "9430c1b3be62",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "HomeBody: A Humanoid That Explores, Remembers, and Acts on Its Own",
+   "facts": "Introduces HomeBody, an open-source platform where a Unitree G1 humanoid explores, maps and reuses robot skills with frontier vision-language models for open-ended household tasks. The authors say it outperforms a vision-language-action baseline on diverse multi-step tasks.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "humanoid robots",
+    "home robots",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36163"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "8e31faa814ab",
+   "d": "2026-12-22",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "CoMeBench: A Contract-Structured Benchmark for Memory-Dependent Humanoid Loco-Manipulation",
+   "facts": "Introduces CoMeBench, a benchmark of 2.8k humanoid loco-manipulation trajectories over 40 hours across 20 tasks, with skill contracts and memory-dependent tasks. The authors evaluated 13 VLA and WAM policies on the Unitree G1.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "robot benchmarks",
+    "humanoid robots",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36576"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
+  },
   {
    "id": "3e1099d34c06",
    "d": "2026-12-21",
@@ -191,6 +374,86 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "70174901d2c6",
+   "d": "2026-12-21",
+   "type": "launch",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "product",
+   "head": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+   "facts": "Describes LLScenes, a set of editable 3D Blender scenes reconstructed from real environment images, with a coding agent building each scene and checking renders against source views. The first release has 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot simulation",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.34577"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 42
+   },
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "16b6ffde5cec",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Keep Moving, Robot",
+   "facts": "Proposes AsyncRUA, an asynchronous framework for vision-language robot-use agents that forecasts the next end-effector command while the robot moves.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.35234"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 41
+   },
+   "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "1e5a2a390a69",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "FOVI-Dex: Foveation enables efficient perceptive learning of dexterous manipulation in simulation",
+   "facts": "Presents FOVI-Dex, a foveated ray tracing and active perception method for training dexterous grasping policies in simulation. The authors report 8.8x fewer rays, 4.4x higher training throughput, and about 3x better zero-shot sim2real transfer than uniform resolution baselines.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot hands",
+    "robot learning",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.35975"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-23T04:54:15Z"
   },
   {
    "id": "74bb77c36473",

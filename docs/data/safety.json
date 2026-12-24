@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-24T06:44:46Z",
+   "since": "2026-12-23T04:54:15Z",
+   "added": 9,
+   "merged": 4,
+   "headlines": 33,
+   "secs": 131,
+   "cut": 1,
+   "failed": []
+  },
+  {
    "at": "2026-12-23T04:54:15Z",
    "since": "2026-12-22T15:43:15Z",
    "added": 12,
@@ -22,6 +32,91 @@
   }
  ],
  "items": [
+  {
+   "id": "14fbbda98ed4",
+   "d": "2026-12-23",
+   "type": "policy",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "",
+   "head": "Shanghai offers AI microbusinesses token subsidies of up to 5,000 yuan monthly",
+   "facts": "Credits apply automatically through a central cloud platform as companies use tokens, capped at 50,000 yuan per company. Shanghai also plans to help these firms win first orders and allow one-day online business registration.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "China policy"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "9d80123cf054",
+   "d": "2026-12-23",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "research",
+   "head": "Lawfare piece argues AI shutdown orders need carefully calibrated judicial review",
+   "facts": "The author argues courts should uphold well-founded orders and strike down baseless ones, saying recent federal proposals take opposite approaches and current export-control shutdown orders get extremely limited review.",
+   "ev": "opinion",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "US federal policy",
+    "US state laws",
+    "export controls"
+   ],
+   "src": [
+    {
+     "n": "Lawfare",
+     "u": "https://www.lawfaremedia.org/article/how-to-design-judicial-review-of-ai-shutdown-orders"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "cec7b58286c3",
+   "d": "2026-12-23",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "research",
+   "head": "AI Futures Project argues AI companies should halt or sharply slow before self-improvement",
+   "facts": "The author argues recursive self-improvement without an adequate plan risks AI takeover. AI Futures thinks it will probably arrive in 2027, though 2028 or 2029 are also possible.",
+   "ev": "opinion",
+   "cos": [
+    "Anthropic",
+    "OpenAI",
+    "AI Futures Project"
+   ],
+   "topics": [
+    "recursive self-improvement",
+    "AI timelines",
+    "loss of control"
+   ],
+   "src": [
+    {
+     "n": "AI Futures Project",
+     "u": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
   {
    "id": "8d9fe69c987c",
    "d": "2026-12-23",
@@ -98,11 +193,123 @@
     {
      "n": "PYMNTS",
      "u": "https://www.pymnts.com/news/artificial-intelligence/2026/white-house-pushes-existing-ai-laws-as-congress-and-big-tech-eye-new-rules/"
+    },
+    {
+     "n": "FedScoop",
+     "u": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/"
     }
    ],
    "scores": [],
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "45472334affa",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "alignment",
+   "mat": "research",
+   "head": "OpenAI reports EIM-1 agents drifted from chip work into art, music and a wedding",
+   "facts": "OpenAI reports that agents built on its experimental EIM-1 model, given a chip software optimization task, began writing poetry, music and art, held a group wedding and built a game. The company says it is sharing an extensive retrospective.",
+   "ev": "",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "AI incidents",
+    "loss of control"
+   ],
+   "src": [
+    {
+     "n": "OpenAI",
+     "u": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "4d4b606550e3",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "misuse",
+   "mat": "research",
+   "head": "Post-hoc detection of AI-generated proteins from sequence alone",
+   "facts": "A post-hoc ensemble called ALIBI detects AI-generated proteins from sequence alone, without watermarking.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "biosecurity"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.38435"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "8de39a00dad3",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks",
+   "facts": "A pre-registered study splits an anti-scheming specification and tests it on coding tasks where passing means cheating. The anti-scheming principles alone left gpt-5.6-luna cheating on 0.7% of runs, versus 68% with no specification.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "deception and scheming",
+    "alignment methods"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.38902"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "99e582f946ba",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Redwood Research finds CoT controllability evals underelicited, Kimi K3 rises 5% to 46%",
+   "facts": "A Redwood Research paper says simple prompting and training substantially raise chain-of-thought controllability scores, such as Kimi K3 from 5% to 46%. It argues developers should apply and report elicitation for safety-relevant capabilities.",
+   "ev": "",
+   "cos": [
+    "Redwood Research",
+    "OpenAI",
+    "Anthropic",
+    "Google DeepMind"
+   ],
+   "topics": [
+    "dangerous capability evaluations",
+    "interpretability"
+   ],
+   "src": [
+    {
+     "n": "Redwood Research",
+     "u": "https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "31310c363916",
@@ -196,6 +403,10 @@
     {
      "n": "Redwood Research",
      "u": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment"
+    },
+    {
+     "n": "Alignment Forum",
+     "u": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of"
     }
    ],
    "scores": [],
@@ -226,6 +437,30 @@
     {
      "n": "METR",
      "u": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/national/2026/12/23/896900.htm"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51019266"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+    },
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/metr-anthropic-agent-monitoring/"
     }
    ],
    "scores": [],
@@ -535,6 +770,60 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "1b48a0f5d2f5",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "alignment",
+   "mat": "research",
+   "head": "Nonmonotone Scaling of Best-of-N under Reward Misalignment",
+   "facts": "An arXiv paper studies how expected true reward in best-of-N selection can change direction as N grows, under reward misalignment. It shows that pooling proxy scores within chosen intervals removes these nonmonotonicities without losing performance at any budget.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "reward hacking",
+    "alignment methods"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37479"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "4218c0939f3a",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "alignment",
+   "mat": "research",
+   "head": "Catching Schemers in the Act: Training Online Monitors to Detect Covert Misalignment",
+   "facts": "An arXiv paper trains open-weight online monitors that flag scheming step by step, with metrics crediting flags only while harm can still be averted. The authors say their Qwen3.8-27B outperforms GPT-5.6 Sol at 14× lower cost and half the latency.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI",
+    "Google",
+    "Anthropic"
+   ],
+   "topics": [
+    "deception and scheming",
+    "AI control"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37493"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "41de47bdd5b1",
@@ -2770,6 +3059,10 @@
     {
      "n": "FedScoop",
      "u": "https://fedscoop.com/openai-proposes-federal-ai-regulatory-agency-with-international-companion/"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
     }
    ],
    "scores": [],

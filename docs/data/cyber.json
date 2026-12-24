@@ -1,6 +1,20 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-24T06:44:46Z",
+   "since": "2026-12-23T04:54:15Z",
+   "added": 39,
+   "merged": 9,
+   "headlines": 185,
+   "secs": 128,
+   "cut": 1,
+   "failed": [
+    "CISA",
+    "CISA",
+    "CISA"
+   ]
+  },
+  {
    "at": "2026-12-23T04:54:15Z",
    "since": "2026-12-22T16:39:34Z",
    "added": 30,
@@ -27,6 +41,1001 @@
   }
  ],
  "items": [
+  {
+   "id": "7b90f22d134a",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Evernode shuts network after hack, citing missing emergency pause function",
+   "facts": "Evernode says it will shut its network down and relaunch after a hack. It says its smart contracts lack an emergency pause function, and it warns users against buying EVR.",
+   "ev": "",
+   "cos": [
+    "Evernode"
+   ],
+   "topics": [
+    "smart contract exploits",
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "3230af116a7a",
+   "d": "2026-12-24",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "CISA adds four Movable Type and CatDV flaws to exploited list",
+   "facts": "CISA added four vulnerabilities in Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities catalog, citing evidence of active exploitation. Two of the flaws are CatDV zero-days used to create admin accounts and write files.",
+   "ev": "",
+   "cos": [
+    "CISA",
+    "Six Apart",
+    "Quantum"
+   ],
+   "topics": [
+    "zero-days",
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "a131a548844d",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "Duke and Carnegie Mellon restrict online access after AI-assisted cyberattacks",
+   "facts": "Duke says incidents hit its online store, Fuqua School of Business, Trinity College and GitLab; it is adopting a \"default deny\" approach blocking web traffic not expressly approved. Both universities are overhauling security defaults.",
+   "ev": "reported",
+   "cos": [
+    "Duke University",
+    "Carnegie Mellon University"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/"
+    },
+    {
+     "n": "Dark Reading",
+     "u": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "cbb28d75bad7",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "CISA gives agencies until December 25 to fix exploited ServiceNow zero-day",
+   "facts": "CVE-2026-138442, rated 9.3, is an AI Platform sandbox escape letting unauthenticated attackers run code. ServiceNow says it detected limited exploitation before remediation and notified affected customers.",
+   "ev": "reported",
+   "cos": [
+    "ServiceNow",
+    "CISA"
+   ],
+   "topics": [
+    "zero-days",
+    "software vulnerabilities",
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "ff20280f56f0",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Trellix patches three critical HX appliance flaws linked to zero-day attacks",
+   "facts": "The cybersecurity firm has fixed three flaws in its HX appliance. SecurityWeek reports it is unclear how many were exploited before fixes arrived.",
+   "ev": "reported",
+   "cos": [
+    "Trellix"
+   ],
+   "topics": [
+    "zero-days",
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "a90818538788",
+   "d": "2026-12-23",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "encryption",
+   "mat": "",
+   "head": "WhatsApp begins rolling out hybrid post-quantum encryption for one-on-one chats",
+   "facts": "Meta says the upgrade, on mobile and web, pairs existing end-to-end encryption with methods designed to withstand future quantum computers, addressing the risk that chats recorded today could be decrypted years from now.",
+   "ev": "company claim",
+   "cos": [
+    "WhatsApp",
+    "Meta"
+   ],
+   "topics": [
+    "post-quantum cryptography",
+    "private messaging",
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "aa938cdf69cb",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Scylla Cloud attacker returned using stolen credentials ScyllaDB had deleted from Jenkins",
+   "facts": "NebuSec, the incident response firm ScyllaDB hired, says the attacker got back in on Saturday because the services that issued the credentials still accepted them. The first intrusion was last week.",
+   "ev": "reported",
+   "cos": [
+    "ScyllaDB",
+    "NebuSec"
+   ],
+   "topics": [
+    "data breaches",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "60b0f8f5e5b0",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Nine news sites served Coruna and DarkSword iPhone exploit chains",
+   "facts": "The sites are in the U.A.E., Turkey, Argentina, Venezuela, Nigeria and Georgia, and include Khaleej Times. The attacks aim to steal iPhone passwords, messages and crypto wallets.",
+   "ev": "reported",
+   "cos": [
+    "Khaleej Times"
+   ],
+   "topics": [
+    "spyware",
+    "malware",
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "8f660e397038",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Linux kernel project announces 548 CVEs in a single day",
+   "facts": "The total is 71% more than the previous two weeks combined. It includes a 14-year-old TUN driver flaw letting unprivileged local users read kernel memory on some systems; the fix is already in stable kernels.",
+   "ev": "reported",
+   "cos": [
+    "Linux kernel project"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "408ae1981571",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Hackers planted card skimmer on DigiCert checkout, compromised scripts hitting Barnes & Noble",
+   "facts": "Sansec attributes the campaign to QuickFetch, active since at least June. The DigiCert skimmer, injected through TransPerfect's OneLink service, captured card numbers, CVVs and personal details; Barnes & Noble was affected via Clarip-hosted scripts.",
+   "ev": "reported",
+   "cos": [
+    "DigiCert",
+    "Barnes & Noble",
+    "Sansec",
+    "TransPerfect",
+    "Clarip"
+   ],
+   "topics": [
+    "supply chain attacks",
+    "data breaches",
+    "banks and payments"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "5703e5c62c6a",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "INC ransomware gang claims attack on Omaha, a city of nearly 500,000",
+   "facts": "Omaha and Douglas County confirm data was stolen in an attack that emerged December 13 and took down government internet, phone and police systems. INC threatens to leak the data unless an undisclosed ransom is paid; services remain limited.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "ransomware",
+    "government systems",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "13952cfabf61",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "main",
+   "stage": "outages",
+   "mat": "",
+   "head": "Australian federal agencies take some online services offline over holidays as precaution",
+   "facts": "ASIC and the employment department are suspending selected services until January 4, after Australian Signals Directorate advice; no incidents at government agencies have occurred. The directorate received 1,089 cyber incident reports from July 1 to December 21, up 70%.",
+   "ev": "reported",
+   "cos": [
+    "ASIC",
+    "DEWR",
+    "Australian Signals Directorate"
+   ],
+   "topics": [
+    "government systems",
+    "cyber policy"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "1c479a4034de",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Voya Financial discloses breach of advisor data via two online portals",
+   "facts": "Voya Financial says attackers breached two of its online portals in late October and stole personal data of a significant number of financial advisors, including Social Security numbers. The company says customer funds were not affected.",
+   "ev": "",
+   "cos": [
+    "Voya Financial"
+   ],
+   "topics": [
+    "data breaches",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "2268f2468b62",
+   "d": "2026-12-23",
+   "type": "company",
+   "tier": "also",
+   "stage": "defence",
+   "mat": "",
+   "head": "Palo Alto Networks to acquire Terra Security, reportedly for $550 million",
+   "facts": "Palo Alto Networks says it intends to acquire Terra Security, an agentic offensive security platform, to add offensive testing tools. Financial terms were not disclosed; Calcalist reported a $550 million price.",
+   "ev": "",
+   "cos": [
+    "Palo Alto Networks",
+    "Terra Security"
+   ],
+   "topics": [
+    "security companies and funding",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "CyberScoop",
+     "u": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "5f470b4c9fb3",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Testing Security Conditions for Bitcoin's Post-Quantum Migration: Spending Paths, Adoption and Residual Access",
+   "facts": "An arXiv paper models Bitcoin's transition to post-quantum signatures, finding no fixed spending policy both resists a joint curve break and keeps a usable signing set. Replaying historical fees, it estimates 45.20 per cent of original outputs would move under assumed conditions.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "post-quantum cryptography",
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.38273"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "86bcd0404f29",
+   "d": "2026-12-23",
+   "type": "policy",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Alexander Gurevich pleads guilty to laundering $3 million from Nomad Bridge hack",
+   "facts": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million stolen in the August 2022 Nomad Bridge heist, according to court documents. He was arrested in May 2025 at Ben Gurion Airport; TRM Labs helped identify him.",
+   "ev": "",
+   "cos": [
+    "TRM Labs"
+   ],
+   "topics": [
+    "cryptocurrency theft",
+    "arrests and takedowns"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "e5b578f5b014",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+   "facts": "Kaspersky Securelist walks through the 23 July 2026 Verus-Ethereum bridge attack, which public sources put at about $7.32 million to $7.54 million. The attacker exploited differing interpretations of one signed notarization, without breaking any signature or validator key.",
+   "ev": "",
+   "cos": [
+    "Kaspersky",
+    "Verus",
+    "Ethereum"
+   ],
+   "topics": [
+    "smart contract exploits",
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "Kaspersky Securelist",
+     "u": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "c3080b5b2878",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Paribu says hackers drained $13.6 million from hot wallets in 12 minutes",
+   "facts": "Paribu CEO Yasin Oral says hackers stole $13.6 million from the exchange's hot wallets in 12 minutes before its security system blocked further unauthorized requests. Withdrawals are resuming.",
+   "ev": "",
+   "cos": [
+    "Paribu"
+   ],
+   "topics": [
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "f63ab2856f4b",
+   "d": "2026-12-23",
+   "type": "launch",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Trail of Bits releases Cryptogrep to inventory cryptography in codebases",
+   "facts": "Trail of Bits releases Cryptogrep, a static analysis tool that finds cryptographic use across a codebase and builds a CycloneDX inventory. It supports 26 libraries across nine languages.",
+   "ev": "",
+   "cos": [
+    "Trail of Bits"
+   ],
+   "topics": [
+    "post-quantum cryptography",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "Trail of Bits",
+     "u": "https://blog.trailofbits.com/2026/12/23/its-10-p.m.-do-you-know-what-your-crypto-is-doing/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "b216af7aad78",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "itch.io discloses breach of pre-2015 account data and old source code",
+   "facts": "Indie game marketplace itch.io says attackers stole data on accounts registered before April 2015 and old website source code. Founder Leaf Corcoran says current infrastructure was not accessed and 575 old purchases were claimed.",
+   "ev": "",
+   "cos": [
+    "itch.io"
+   ],
+   "topics": [
+    "data breaches",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "3176e082fa8a",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Cegid takes bank-link platforms offline after cyberattack; Qonto sees testing attempts",
+   "facts": "Cegid, a French accounting software maker, says it took two bank-connection platforms offline as a precaution. Qonto reports low-value testing attempts on a very limited number of customer accounts.",
+   "ev": "",
+   "cos": [
+    "Cegid",
+    "Qonto"
+   ],
+   "topics": [
+    "supply chain attacks",
+    "banks and payments"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "6270150f135a",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "CloudSEK uncovers MOTT.ADB botnet with 2,720 infected-device IPs across 83 countries",
+   "facts": "CloudSEK describes MOTT.ADB, a botnet that searches for Android devices with ADB exposed online and installs bots to launch DDoS attacks. CloudSEK found no proof that a software flaw was involved.",
+   "ev": "",
+   "cos": [
+    "CloudSEK"
+   ],
+   "topics": [
+    "malware",
+    "denial-of-service attacks"
+   ],
+   "src": [
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "6542215b9ef8",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Eclypsium counts 4,499 vulnerabilities in 141 advisories, 49 rated critical",
+   "facts": "Eclypsium's December InfraTrust report counts 141 new advisories from 18 infrastructure vendors, covering 4,499 distinct vulnerabilities, 49 rated critical. It also highlights AI agents being used to exploit flaws.",
+   "ev": "",
+   "cos": [
+    "Eclypsium",
+    "Fortinet",
+    "F5",
+    "Cisco",
+    "Palo Alto Networks"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "b008f8a1c474",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Russian-language operator uses AI pentest tool to hijack five download sites",
+   "facts": "Cybersecurity researchers disclosed a campaign in which a Russian-language operator used an AI-powered penetration testing tool to hijack five gaming and software download sites. Replaced downloads give the attacker remote access to visitors' computers.",
+   "ev": "",
+   "cos": [
+    "Vimm's Lair",
+    "MyRealGames",
+    "Ziperto"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "malware",
+    "supply chain attacks"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "127eee7e00f5",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Grafana patches critical SQL Expressions flaw allowing possible arbitrary code execution",
+   "facts": "Grafana Labs says it patched a critical flaw in its monitoring software that could crash a server and be used to execute arbitrary code. Any user with the Viewer role can reach the flaw.",
+   "ev": "",
+   "cos": [
+    "Grafana Labs"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "5bd8aabcacf6",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Orlando Health reports cyber event disrupting phones and electronic systems since Monday",
+   "facts": "Orlando Health says a cyber event is affecting its electronic systems and phone lines, and it is working to restore them. It has not said how many of its locations were affected.",
+   "ev": "",
+   "cos": [
+    "Orlando Health"
+   ],
+   "topics": [
+    "hospitals"
+   ],
+   "src": [
+    {
+     "n": "Cybersecurity Dive",
+     "u": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "9b5e1a1ddb27",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "MongoDB Ops Manager flaw lets unauthenticated attackers reset admin passwords",
+   "facts": "MongoDB disclosed CVE-2026-155101, a critical flaw letting an unauthenticated attacker reset passwords of local users, including the Global Owner. It affects installations with self-registration, which the company calls the default.",
+   "ev": "",
+   "cos": [
+    "MongoDB"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "fc29895cb470",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Fidelity International warns UK customers after hackers obtain personal data",
+   "facts": "Fidelity International says hackers obtained names, email addresses, dates of birth and postcodes of customers of its UK personal investing business through a platform used to email customers.",
+   "ev": "",
+   "cos": [
+    "Fidelity International"
+   ],
+   "topics": [
+    "data breaches",
+    "phishing and scams"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/fidelity-uk-investment-platform-data-breach"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "a6021d5eeebb",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Wiz reports 4.5× rise in incident response requests in three weeks",
+   "facts": "Wiz CIRT says it received 4.5× as many incident response requests per week in the past 3 weeks as before, much of it from a single mass-exploitation event, NemesIIS. The analysis is still ongoing.",
+   "ev": "",
+   "cos": [
+    "Wiz"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "Wiz",
+     "u": "https://www.wiz.io/blog/ai-cyber-incident-trends-data"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "52d8d02db3a0",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "WA Sync malware hijacks corporate WhatsApp accounts to send fake invoices",
+   "facts": "Cybersecurity researchers disclosed WA Sync malware, used in a large WhatsApp account-theft operation targeting small and medium businesses in Asia-Pacific. The operation sends fake invoices to customers, researchers say.",
+   "ev": "",
+   "cos": [
+    "WhatsApp"
+   ],
+   "topics": [
+    "malware",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "e64feb02cf5d",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "SyncPress campaign combines credential theft, ClickFix and payment skimming on WordPress",
+   "facts": "Dark Reading reports a single campaign called SyncPress combines credential-stealing malware, ClickFix attacks and payment skimming to profit from compromised WordPress admins, visitors and shoppers.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "malware",
+    "phishing and scams"
+   ],
+   "src": [
+    {
+     "n": "Dark Reading",
+     "u": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "04781419ea25",
+   "d": "2026-12-23",
+   "type": "policy",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "House leaders urge financial firms to speed post-quantum encryption transition",
+   "facts": "Leaders of two House committees, from both parties, sent a letter to 48 trade associations urging financial institutions to speed their move to post-quantum cryptography. The letter asks firms to flag any barriers they face.",
+   "ev": "",
+   "cos": [
+    "American Bankers Association",
+    "Electronic Payments Coalition",
+    "SWIFT"
+   ],
+   "topics": [
+    "post-quantum cryptography",
+    "cyber policy",
+    "banks and payments"
+   ],
+   "src": [
+    {
+     "n": "CyberScoop",
+     "u": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "b870741a917d",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Casio says Yotpo breach exposed 1,350,867 customer records",
+   "facts": "Casio says a breach at third-party provider Yotpo potentially exposed 1,350,867 customer records from its Japan, US and UK online stores, including names, emails and phone numbers. Casio says credit card data was not affected.",
+   "ev": "",
+   "cos": [
+    "Casio",
+    "Yotpo"
+   ],
+   "topics": [
+    "data breaches",
+    "supply chain attacks"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "4fa56b85a222",
+   "d": "2026-12-23",
+   "type": "policy",
+   "tier": "also",
+   "stage": "defence",
+   "mat": "",
+   "head": "MoneyGram agrees to pay $5 million to New York over 2024 cyberattack",
+   "facts": "MoneyGram agreed to pay $5 million to New York's Department of Financial Services over its 2024 cyberattack. The regulator said MoneyGram violated several cybersecurity rules before the attack, including MFA reset procedures and risk assessment policy.",
+   "ev": "",
+   "cos": [
+    "MoneyGram"
+   ],
+   "topics": [
+    "cyber policy",
+    "banks and payments"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/moneygram-new-york-state-5-million-settlement"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "f6f275c722ad",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Microsoft analyzes attackers' AI agent conversations from exposed servers",
+   "facts": "Microsoft Security Research examined exposed attacker-controlled servers hosting Agentic Offensive Frameworks, reviewing work files and conversations with AI agents. One case describes an agent reporting it had emptied a merchant's wallet.",
+   "ev": "",
+   "cos": [
+    "Microsoft"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "Microsoft Security",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
   {
    "id": "9f92282729fd",
    "d": "2026-12-22",
@@ -66,6 +1075,14 @@
     {
      "n": "CyberScoop",
      "u": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+    },
+    {
+     "n": "Cybersecurity Dive",
+     "u": "https://www.cybersecuritydive.com/news/ivanti-suspends-itsm-cloud-services-ai-attacker-steals-creden/886566/"
+    },
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/"
     }
    ],
    "scores": [],
@@ -137,6 +1154,10 @@
     {
      "n": "The Record",
      "u": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
     }
    ],
    "scores": [],
@@ -336,6 +1357,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
     }
    ],
    "scores": [],
@@ -452,6 +1477,10 @@
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
     }
    ],
    "scores": [],
@@ -683,6 +1712,10 @@
     {
      "n": "Microsoft Security",
      "u": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
     }
    ],
    "scores": [],
@@ -1084,6 +2117,10 @@
     {
      "n": "Cloudflare",
      "u": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     }
    ],
    "scores": [],
@@ -1166,6 +2203,14 @@
     {
      "n": "Wired",
      "u": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
     }
    ],
    "scores": [],
@@ -1301,6 +2346,10 @@
     {
      "n": "Unit 42",
      "u": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
     }
    ],
    "scores": [],
@@ -1358,6 +2407,81 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "b74a09a809b1",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Beyond the Trust Boundary: A Large-Scale Security Measurement of gRPC Deployments in the Wild",
+   "facts": "An arXiv paper reports an Internet-wide scan finding over 1.16 million reachable gRPC endpoints. Of 3,953 endpoints assessed, 1,171 (29.6%) accepted the probe without credentials, and 83.8% were reachable over plaintext.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software vulnerabilities",
+    "vulnerability discovery"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36058"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "9f80fe22798f",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+   "facts": "An arXiv paper describes self-persisting prompt injection in context language models, where deleted malicious text still influences the model through reused GPU cache. Tests report 95.8% attack success on compressed models and a fix with under 0.32% runtime overhead.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "jailbreaks and prompt injection",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36131"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "bb9298fdcb04",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents",
+   "facts": "An arXiv paper tests whether entropy-based change-point monitoring can catch adversarial suffixes in indirect prompt injection against tool-using LLM agents. It reports added recall of 21 and 30 percentage points over perplexity screening on Llama3.1 and Ministral3.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "jailbreaks and prompt injection",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.36512"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "26540eb1601c",
@@ -2551,6 +3675,31 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "95b2544528ea",
+   "d": "2026-12-21",
+   "type": "article",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Can You Track Your Post-Quantum Migration? Lessons from a Ground-Truth Testbed for PQC Readiness Tools",
+   "facts": "An arXiv study tests common post-quantum migration assessment tools against a testbed of 16 TLS, SSH and MQTT server configurations. It finds that 13 of 16 services support post-quantum key exchange, but the tools identified none among 66 algorithm entries.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "post-quantum cryptography",
+    "vulnerability discovery"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.35590"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "e6c91e6e40fb",
@@ -6542,6 +7691,10 @@
     {
      "n": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=50957204"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
     }
    ],
    "scores": [],

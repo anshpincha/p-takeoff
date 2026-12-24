@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-24T06:44:46Z",
+   "since": "2026-12-23T04:54:15Z",
+   "added": 2,
+   "merged": 0,
+   "headlines": 57,
+   "secs": 128,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-23T04:54:15Z",
    "since": "2026-12-22T15:43:15Z",
    "added": 1,
@@ -22,6 +32,61 @@
   }
  ],
  "items": [
+  {
+   "id": "fed4aff00964",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "accounting",
+   "mat": "research",
+   "head": "OneStream CEO urges CFOs to use AI beyond efficiency gains; 6% lead",
+   "facts": "A CFO Dive article reports OneStream CEO Tom Shea saying CFOs should use AI for business decisions and scenario planning, not just efficiency. A OneStream survey of 1,300 finance executives found 6% are \"forward finance leaders\" and 52% are \"followers\".",
+   "ev": "",
+   "cos": [
+    "OneStream",
+    "Gartner"
+   ],
+   "topics": [
+    "AI spending and bubble risk",
+    "accounting"
+   ],
+   "src": [
+    {
+     "n": "CFO Dive",
+     "u": "https://www.cfodive.com/news/cfos-need-look-beyond-ai-efficiency-gains-2027-onestream-ceo-says/886756/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "74c09d381b6e",
+   "d": "2026-12-23",
+   "type": "company",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "product",
+   "head": "Cross River Bank partners with Preql to power internal AI platform CRBi",
+   "facts": "Cross River Bank and agentic AI company Preql announced a partnership to power CRBi, Cross River's internal intelligence platform, part of a company-wide AI initiative, according to a news release.",
+   "ev": "",
+   "cos": [
+    "Cross River Bank",
+    "Preql"
+   ],
+   "topics": [
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/banking/2026/cross-river-bank-teams-with-preql-to-advance-ai-initiatives/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
   {
    "id": "c92f034bc159",
    "d": "2026-12-22",

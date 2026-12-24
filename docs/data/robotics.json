@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-24T06:44:46Z",
+   "since": "2026-12-23T04:54:15Z",
+   "added": 9,
+   "merged": 0,
+   "headlines": 54,
+   "secs": 128,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-23T04:54:15Z",
    "since": "2026-12-22T15:43:15Z",
    "added": 9,
@@ -22,6 +32,60 @@
   }
  ],
  "items": [
+  {
+   "id": "cdfbc0d14dc0",
+   "d": "2026-12-23",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "hands",
+   "mat": "research",
+   "head": "DexGauge benchmark tests dexterous manipulation policies beyond task success across seven tasks",
+   "facts": "The simulation benchmark tracks task progress, contact forces, object motion and deformation, with 700 scripted demonstrations. The authors report that across 11 controllers on the O6 hand, only cup stacking and ball grasping yielded successful trials.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot benchmarks",
+    "robot hands",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.38303"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "76392e047ca0",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "main",
+   "stage": "hands",
+   "mat": "research",
+   "head": "PrintTac is a 3D-printed tactile robot fingertip costing under USD 35",
+   "facts": "The design pairs a magnetometer board with a printed flexure and assembles in five minutes. The authors report that PrintTac-conditioned policies consistently outperformed vision-only baselines in real-robot insertion, grasping and surface-interaction tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot parts and sensors",
+    "robot training data",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.39576"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
   {
    "id": "955f24aee90d",
    "d": "2026-12-23",
@@ -48,6 +112,57 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "a14964083fc1",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "drones",
+   "mat": "research",
+   "head": "VZLU tests autonomous tilt-wing drone transition in MiYa project",
+   "facts": "Czech aerospace research organization VZLU AEROSPACE says it successfully tested autonomous tilt-wing technology in the MiYa project, a flight transition step for unmanned cargo transport.",
+   "ev": "",
+   "cos": [
+    "VZLU AEROSPACE"
+   ],
+   "topics": [
+    "drones"
+   ],
+   "src": [
+    {
+     "n": "DroneLife",
+     "u": "https://dronelife.com/2026/12/23/czech-autonomous-tilt-wing-drone-technology/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "16397577c7e8",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation",
+   "facts": "A language-conditioned visual-tactile policy that anchors scene and fingertip tactile data to the hand's 3D geometry. Across six real-world contact-rich tasks, a single multi-task policy achieves 77.8% mean success, 13.4 points above the strongest baseline.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot hands",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.39639"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "14c729724aa3",
@@ -140,6 +255,33 @@
    "r": "2026-12-23T04:54:15Z"
   },
   {
+   "id": "79e30da28aa3",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "main",
+   "stage": "hands",
+   "mat": "research",
+   "head": "AgenDexGrasp uses a coding agent to build reusable dexterous grasping policies",
+   "facts": "The framework has a coding agent write and refine closed-loop code policies using simulation feedback. The authors say a single policy per task generalizes zero-shot to unseen hands, arms and mounting configurations, with optional few-shot adaptation.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot hands",
+    "robot manipulation",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37328"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
    "id": "9430c1b3be62",
    "d": "2026-12-22",
    "type": "paper",
@@ -194,6 +336,58 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "33d83c3900ce",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "service",
+   "mat": "research",
+   "head": "Human-Inspired Perception Memory for Service Robots: Learning Places and Exit Views from a Single Guided Tour",
+   "facts": "A perception memory built from one guided tour, storing places and exit views, with requests planned by Dijkstra's algorithm. In three real environments, 100 of 128 instructed tasks reached the goal (78.1%, SPL 0.68).",
+   "ev": "preprint",
+   "cos": [
+    "Clearpath"
+   ],
+   "topics": [
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37427"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "11d1fb6310fc",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Keep-In-Touch (KIT): Preserving Task-Critical Contact in Humanoid Loco-Manipulation Using Generated Human Video",
+   "facts": "Keep-In-Touch uses contacts in a generated human video to guide reconstruction, retargeting and policy training for a humanoid with dexterous hands. Across three multi-object tasks, it achieves 83.8-92.5% success, with 2.7 GPU hours per policy.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot training data",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37691"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "3e1099d34c06",
@@ -456,6 +650,33 @@
    "r": "2026-12-23T04:54:15Z"
   },
   {
+   "id": "8c00a3b82c85",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+   "facts": "CoSiT lets a policy evolve through varied simulated trials built from camera views of the real scene. On four real tasks, using the simulated trial record cut total action segments by 62.0% and active execution time by 39.7%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot simulation",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.34071"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 40
+   },
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
    "id": "74bb77c36473",
    "d": "2026-12-20",
    "type": "company",
@@ -701,6 +922,34 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "cc1b60b105d2",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "also",
+   "stage": "service",
+   "mat": "research",
+   "head": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+   "facts": "Presents AstraBrain-Agent, an agentic robotics architecture with a dual-rate runtime that lets robots run standing roles, such as greeting passersby, while handling live speech and safety stops.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot safety",
+    "home robots"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.30173"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 56
+   },
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "86df4870d845",

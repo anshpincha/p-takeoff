@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-24T06:44:46Z",
+   "since": "2026-12-23T04:54:15Z",
+   "added": 15,
+   "merged": 0,
+   "headlines": 42,
+   "secs": 128,
+   "cut": 0,
+   "failed": [
+    "bioRxiv"
+   ]
+  },
+  {
    "at": "2026-12-23T04:54:15Z",
    "since": "2026-12-22T15:43:15Z",
    "added": 4,
@@ -22,6 +34,324 @@
   }
  ],
  "items": [
+  {
+   "id": "26b6f70984ad",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "main",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Nature paper describes detecting hypertension signs with a consumer smartwatch",
+   "facts": "Di Achille and colleagues report a method that uses AI on smartwatch signals to opportunistically detect signs of hypertension. The summary text gives no measured results.",
+   "ev": "peer reviewed",
+   "cos": [],
+   "topics": [
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "Nature",
+     "u": "https://www.nature.com/articles/d41586-026-03871-w"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "3f5e444383e7",
+   "d": "2026-12-23",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "neuro",
+   "mat": "production",
+   "head": "Neuralink completes first implant surgery in its LINK pivotal study",
+   "facts": "The study explores computer control through the implant for people with ALS. Surgeons at The Miami Project to Cure Paralysis and University of Miami performed it, following 10 earlier early-feasibility implantations at the site, Neuralink says.",
+   "ev": "company claim",
+   "cos": [
+    "Neuralink"
+   ],
+   "topics": [
+    "brain-computer interfaces",
+    "clinical trials"
+   ],
+   "src": [
+    {
+     "n": "Neuralink",
+     "u": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "055f3f8b8be4",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "main",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "EEG foundation model pretrained on 250,000 hours from one epilepsy center",
+   "facts": "A vision transformer trained on EEG from 8,352 patients scored 0.531 mean balanced accuracy on 21 public tasks, versus 0.528 for REVE; a variant adding generated data scored 0.533. The authors release weights and code.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "neuroscience",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.38557"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "6ac64ba5fd55",
+   "d": "2026-12-23",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "care",
+   "mat": "production",
+   "head": "CVS says AI and automation free over 1 million pharmacist hours yearly",
+   "facts": "CVS says AI supports the workflow for 85% of its prescriptions, and its insurer Aetna has accelerated payments for 35 million claims. A pill-checking vision tool, reported more than 98% accurate, is in 52 stores.",
+   "ev": "company claim",
+   "cos": [
+    "CVS Health",
+    "Aetna"
+   ],
+   "topics": [
+    "health insurance and billing"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/cvs-gives-pharmacists-1-million-hours-back-with-ai/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "32aed3c6e8c1",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "cells",
+   "mat": "research",
+   "head": "NetworkVI adds biological network priors to single-cell multi-omics integration",
+   "facts": "Authors present NetworkVI, a variational autoencoder that embeds gene co-regulation networks and Gene Ontology structure for single-cell multi-omics integration. The authors report state-of-the-art integration, imputation and label transfer across bimodal and trimodal datasets.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "single-cell biology",
+    "genomics"
+   ],
+   "src": [
+    {
+     "n": "Nature Machine Intelligence",
+     "u": "https://www.nature.com/articles/s42256-026-01346-1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "02769954f13a",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Dual-ASPP ultrasound model separates testicular torsion from tumours, accuracy 0.810 externally",
+   "facts": "Authors report Dual-ASPP, a deep model fusing paired grayscale and color Doppler ultrasound to separate testicular torsion from malignant tumours. Internal accuracy was 0.940 and external accuracy 0.810; AI assistance improved junior physicians' reads in a multi-reader study.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "medical imaging",
+    "cancer",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "npj Digital Medicine",
+     "u": "https://www.nature.com/articles/s41746-026-03604-3"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "f6595149e5b0",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "LiR-MAgent agentic pipeline raises GPT-5 LI-RADS accuracy from 0.793 to 0.905",
+   "facts": "Authors describe LiR-MAgent, a five-agent LLM pipeline for LI-RADS recategorization from CT reports. On the internal test set, GPT-5 category accuracy rose from 0.793 to 0.905 with the pipeline.",
+   "ev": "",
+   "cos": [
+    "OpenAI",
+    "DeepSeek"
+   ],
+   "topics": [
+    "clinical decision support",
+    "cancer",
+    "health records"
+   ],
+   "src": [
+    {
+     "n": "npj Digital Medicine",
+     "u": "https://www.nature.com/articles/s41746-026-03607-0"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "990466d09d2d",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "AI uroflowmetry device shows Qmax concordance CCC of 0.990 across smartphones",
+   "facts": "Authors validate an AI uroflowmetry device that uses smartphone video and deep learning to estimate urinary flow without load cells. In 50 men, Qmax agreement with the standard device was reported, and same-void cross-device reliability for Qmax had a CCC of 0.990.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "medical device approval",
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "npj Digital Medicine",
+     "u": "https://www.nature.com/articles/s41746-026-03669-0"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "4e22374a1c89",
+   "d": "2026-12-23",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "GlobalDentBench: 12 LLMs drop from 81.34% to 22.34% on dental case questions",
+   "facts": "Authors introduce GlobalDentBench, a benchmark of 8978 dental questions, and test 12 frontier LLMs. Mean accuracy fell from 81.34% on multiple-choice to 22.34% on case-based questions, and 31.01% of case-based responses contained errors.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "medical benchmarks",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "npj Digital Medicine",
+     "u": "https://www.nature.com/articles/s41746-026-03572-8"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "7730ea5afde8",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Clinician-Induced Diagnostic Anchoring in Large Language Models: A Pre-Registered Pilot Study",
+   "facts": "Pre-registered pilot testing whether a clinician's diagnostic impression makes three LLMs miss dangerous diagnoses in 22 podiatric vignettes. Gemini's capture rate fell from 1.000 to 0.727 under biased framing, but this did not survive exact-test correction.",
+   "ev": "preprint",
+   "cos": [
+    "Anthropic",
+    "OpenAI",
+    "Google"
+   ],
+   "topics": [
+    "medical benchmarks",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371350v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "fc7f2b1e5be0",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Radiologist-Rated Source-Report Fidelity of LLM-Generated Hindi Summaries of English CT Reports: An Exploratory Retrospective Two-Rater Pilot Study",
+   "facts": "Two radiologists rated GPT-4o Hindi summaries of 137 English CT reports from the Aarogya app on an eight-domain rubric. Mean scores were 15.50 and 15.77 out of 16, with a small significant difference between raters.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "medical benchmarks",
+    "patient-facing chatbots"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.22.26371268v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "2c2d8f2e9e9a",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "AI shows promise in diagnosing lymphoma in dogs by counting abnormal cells",
+   "facts": "Phys.org reports on AI for diagnosing lymphoma in dogs by counting abnormal-looking cells in samples. The source excerpt is too short to name the method or results.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "cancer",
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "Phys.org",
+     "u": "https://phys.org/news/2026-12-ai-lymphoma-dogs.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
   {
    "id": "930948c4fac2",
    "d": "2026-12-22",
@@ -174,6 +504,85 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "c9fece1b1344",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "BioSerenity-H1: Pretraining EEG Foundation Models with Entropy-Based Deep Clustering",
+   "facts": "Authors introduce BioSerenity-H1, EEG foundation models pretrained with masked reconstruction plus an entropy-based clustering loss. The clustering loss reportedly gains up to +0.024 AUPRC over reconstruction alone for the largest model.",
+   "ev": "preprint",
+   "cos": [
+    "BioSerenity"
+   ],
+   "topics": [
+    "brain-computer interfaces",
+    "neuroscience",
+    "clinical trials"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37439"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "524ed585b30d",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Non-parametric diffusion models for proteins",
+   "facts": "Authors present OracleDiff, a protein diffusion model that builds its denoiser from known structures by retrieving and averaging fragments, without training. It reportedly generates designable, novel, and diverse backbones, sampling a chain in seconds on a CPU.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein design",
+    "protein structure",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37480"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "e19e336b5c71",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "genomes",
+   "mat": "research",
+   "head": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+   "facts": "Authors describe BG-AGT, a natural-language agent that picks from fixed pipelines for bacterial genomics tasks like assembly and pan-genome analysis. In tests with 15 LLMs, 84.1% of case-model combinations were addressed correctly in all three trials.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "genomics",
+    "synthetic biology"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.38052"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "b6c4bbfed26f",

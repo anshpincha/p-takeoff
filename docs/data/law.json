@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-24T06:44:46Z",
+   "since": "2026-12-23T04:54:15Z",
+   "added": 4,
+   "merged": 0,
+   "headlines": 19,
+   "secs": 128,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-23T04:54:15Z",
    "since": "2026-12-22T15:43:15Z",
    "added": 1,
@@ -22,6 +32,115 @@
   }
  ],
  "items": [
+  {
+   "id": "b8e220d86310",
+   "d": "2026-12-23",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "More than 280 book authors file five copyright suits against SpaceX Super Intelligence",
+   "facts": "Law firms Stris & Maher and Freedman Normand Friedland filed the suits, dated December 22 in the Northern District of California. By the author's unofficial count, SpaceX now faces 10 copyright suits, and Stris & Maher ties Susman Godfrey at 22 against AI companies.",
+   "ev": "reported",
+   "cos": [
+    "SpaceX",
+    "xAI",
+    "Stris & Maher",
+    "Freedman Normand Friedland"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/23/elon-musks-spacex-super-intelligence-slammed-with-5-copyright-suits-for-280-plus-book-authors-stris-maher-ties-for-lead-in-filing-ai-copyright-suits/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "2c5b13f671a7",
+   "d": "2026-12-23",
+   "type": "policy",
+   "tier": "main",
+   "stage": "courts",
+   "mat": "",
+   "head": "UK tribunal judge suggests better prompts as AI-written complaints surge",
+   "facts": "Judge Barry Clarke, President of the Employment Tribunals in England and Wales, says AI-powered complaints are swamping judges. Across Great Britain, applications for rarely granted interim relief have risen from 20 a year to \"dozens each week.\"",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "court rules on AI",
+    "access to justice"
+   ],
+   "src": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "3adfc45dd19d",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "research",
+   "mat": "research",
+   "head": "Towards Optimal Rule-Compliant Legal Decisions: Pairing Large Language Models with Numerical Solvers",
+   "facts": "An arXiv paper comparing an LLM answering legal allocation problems directly with an LLM translating rules into a mixed-integer solver. On 270 problems, the LLM plus solver met every rule and reached the optimum in 92.5% of runs.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "legal benchmarks",
+    "legal agents",
+    "contract review"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.38286"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "7be5f3f07c74",
+   "d": "2026-12-23",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Texas judge dismisses securities fraud suit against Applied Digital",
+   "facts": "Law.com reports that a Texas federal judge dismissed a securities fraud suit against Applied Digital. The judge said the plaintiff ignored most of the defense's arguments and did not show new information or fraudulent intent.",
+   "ev": "",
+   "cos": [
+    "Applied Digital"
+   ],
+   "topics": [
+    "court rules on AI"
+   ],
+   "src": [
+    {
+     "n": "Law.com",
+     "u": "http://www.law.com/2026/12/23/judge-tosses-investor-lawsuit-against-applied-digital-wonders-if-ai-played-role-in-filing/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
   {
    "id": "1ce4eff9d271",
    "d": "2026-12-22",

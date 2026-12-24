@@ -6,7 +6,7 @@
 // While action is empty the form says that signup is not open yet, and nothing is sent or saved.
 const SIGNUP = { action: "", email: "email" };
 
-function drawHome(heads) { // heads = the latest main headlines of each field
+function drawHome(heads) { // heads = the latest headlines of each field
   const was = $("#home nav .lit")?.hash.slice(1) || "major", typed = $("#home input")?.value || "";
   const all = ["major", ...IDS], say = h("p", { role: "status" }, "Newsletter published every morning. Completely free.");
   const lists = Object.fromEntries(all.map(f => [f, h("ol", {}, heads[f].map(i => h("li", {}, link(i.src[0].u, i.head), h("small", {}, day(i.d)))))]));

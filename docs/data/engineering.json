@@ -1,6 +1,19 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-24T06:44:46Z",
+   "since": "2026-12-23T04:54:15Z",
+   "added": 23,
+   "merged": 0,
+   "headlines": 160,
+   "secs": 68,
+   "cut": 0,
+   "failed": [],
+   "tokens": 332090,
+   "searches": 12,
+   "list_cost": 0.25
+  },
+  {
    "at": "2026-12-23T04:54:15Z",
    "since": "2026-12-22T09:39:38Z",
    "added": 12,
@@ -42,6 +55,59 @@
  ],
  "items": [
   {
+   "id": "68410f1a9a0e",
+   "d": "2026-12-24",
+   "type": "company",
+   "tier": "main",
+   "stage": "production",
+   "mat": "product",
+   "head": "Mayter, in Y Combinator Winter 2027, builds robot-powered mechanic shops",
+   "facts": "The company says it automates vehicle maintenance with robots, starting with tires and fluids and building towards more complicated jobs. It also collects teleoperation and egocentric data from shop work.",
+   "ev": "company claim",
+   "cos": [
+    "Mayter"
+   ],
+   "topics": [
+    "automotive",
+    "robot manipulation",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/mayter"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "d6c8a1accf4a",
+   "d": "2026-12-24",
+   "type": "launch",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "product",
+   "head": "Danio: Agent-Based Evacuation Simulation for Rhino and Grasshopper",
+   "facts": "Danio is an agent-based evacuation simulation tool for Rhino and Grasshopper that converts floor plans into grid environments and simulates occupants moving to exits. It includes a browser dashboard for evacuation timing, density and comparative performance.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "BIM and building design"
+   ],
+   "src": [
+    {
+     "n": "McNeel Forum",
+     "u": "https://discourse.mcneel.com/t/danio-agent-based-evacuation-simulation-for-rhino-and-grasshopper/226154"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
    "id": "2927d3edbd25",
    "d": "2026-12-23",
    "type": "company",
@@ -68,6 +134,81 @@
    "acc": "YC",
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "a93090986827",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "main",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "University of Illinois researchers develop AI that turns 2D images into 3D measurements",
+   "facts": "The AI approach for manufacturing inspection reconstructs high-precision 3D geometry from 2D images. It aims to deliver dimensional measurement significantly faster and more cheaply than established optical metrology systems.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "metrology",
+    "quality inspection"
+   ],
+   "src": [
+    {
+     "n": "Metrology News",
+     "u": "https://metrology.news/university-of-illinois-develops-ai-approach-to-high-speed-3d-metrology/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "24e4bb26006e",
+   "d": "2026-12-23",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "cad",
+   "mat": "research",
+   "head": "Code2Object benchmark tests AI agents writing 3D code across 1,104 tasks",
+   "facts": "The benchmark covers 368 artist-authored assets. The authors report their agent harness, with GPT-6.1 Sol and Claude Opus 5.5 on multi-view input, improves geometric fidelity by 1.32-2.87 points over native agents using 41.86-64.00% fewer tokens.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "image-to-3D",
+    "engineering benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.39734"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "851719359371",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "main",
+   "stage": "production",
+   "mat": "research",
+   "head": "SchedAgent LLM workflow closes 10 open flexible job shop scheduling instances",
+   "facts": "Agents write programs for schedules and lower bounds, checked by an independent certification layer. From 150 open benchmark instances, the authors report 70 strictly better schedules and 25 strictly stronger lower bounds.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "factory automation",
+    "design optimisation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.38480"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "891fcde1993f",
@@ -98,6 +239,246 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "61f9f964deb0",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "research",
+   "head": "Keysight and NVIDIA demonstrate agentic AI for 6G research",
+   "facts": "Keysight says it worked with NVIDIA on an agent-driven RF testbed for 6G research, linking a channel emulator and ray-tracing digital twin to NVIDIA Aerial software-defined RAN on DGX Spark.",
+   "ev": "",
+   "cos": [
+    "Keysight",
+    "NVIDIA"
+   ],
+   "topics": [
+    "analog and RF design",
+    "digital twins"
+   ],
+   "src": [
+    {
+     "n": "engineering.com",
+     "u": "https://www.engineering.com/keysight-and-nvidia-demonstrate-agentic-ai-for-6g-research/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "de756552c4c5",
+   "d": "2026-12-23",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "production",
+   "mat": "production",
+   "head": "Parallax Buys Two Velo3D Sapphire XC Printers to Build Gas Turbines for AI Data Centers",
+   "facts": "Parallax, a California energy start-up, has bought two Velo3D Sapphire XC large-format metal 3D printers. It plans to use them to develop and make gas turbine components for on-site AI data-centre power.",
+   "ev": "",
+   "cos": [
+    "Parallax",
+    "Velo3D"
+   ],
+   "topics": [
+    "additive manufacturing",
+    "energy and utilities"
+   ],
+   "src": [
+    {
+     "n": "3D Printing Industry",
+     "u": "https://3dprintingindustry.com/news/parallax-buys-two-velo3d-sapphire-xc-printers-to-build-gas-turbines-for-ai-data-centers-290568/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "7b9d8e2ed437",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "research",
+   "head": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
+   "facts": "Axiomise presents a revised ADEPT FV formal verification flow for the AI era. It keeps five phases and makes explicit which AI and human tasks sit in each phase and where human review decides.",
+   "ev": "",
+   "cos": [
+    "Axiomise"
+   ],
+   "topics": [
+    "chip verification",
+    "RTL and Verilog"
+   ],
+   "src": [
+    {
+     "n": "Semiconductor Engineering",
+     "u": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "419a863644f9",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "research",
+   "head": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+   "facts": "A paper on Siemens Calibre Monotonic Machine Learning for mask synthesis. It reports 30X to 100X acceleration versus rigorous full-chip ILT and a 38% critical dimension uniformity improvement in a validated retargeting case.",
+   "ev": "",
+   "cos": [
+    "Siemens"
+   ],
+   "topics": [
+    "semiconductor manufacturing",
+    "chip layout"
+   ],
+   "src": [
+    {
+     "n": "Semiconductor Engineering",
+     "u": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "3df7fb122fcd",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "A harness for evaluating coding agents that build surrogate models",
+   "facts": "Authors propose a harness that fixes the task, time limit, session isolation and hidden test grading when evaluating coding agents that build surrogate models. They test ten problems at three tooling levels, ten runs each.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "engineering benchmarks",
+    "physics surrogates"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.39727"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "28d0327b794b",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "Robust Operator Learning under Realistic Noise",
+   "facts": "Authors train neural operators to match the distribution of a batch of predictions to noisy targets. They say this cuts test error by up to 30% under heavy-tailed noise across fluid flow, hemodynamics and grid data.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "physics surrogates",
+    "finite element analysis"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.38722"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "2157a501fb85",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "endtoend",
+   "mat": "research",
+   "head": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "facts": "WorldRUA is a zero-shot robot-use agent that rehearses programs in a persistent world model and runs only certified-safe steps. The authors report 90.6% episode success on RoboTwin 2.0 versus 85.0% for the strongest baseline.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "world models"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.38306"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 10
+   },
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "76c27ce8c698",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "endtoend",
+   "mat": "research",
+   "head": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "facts": "JevBot is a robot-use agent built on a decision model that outputs choices without text, trained with simulation rollouts. The authors report 59.1% success on RLBench-18 at 0.331 s per round and 100 of 120 real-robot trials.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.38446"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 7
+   },
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "f493bab75a5d",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "endtoend",
+   "mat": "research",
+   "head": "The Geometry of Action-Induced Change in World Models",
+   "facts": "Locally Linear World Model (L^2WM) keeps the full latent state and adds history-conditioned low-rank action updates. The authors report 93.3% average planning success across three seeds, 10.0 points above LeWM, with mean planning latency cut by a factor of 9.66.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "world models"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.39633"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 1
+   },
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "7c8ec02c6b1c",
@@ -752,6 +1133,161 @@
    "r": "2026-12-23T04:54:15Z"
   },
   {
+   "id": "633c3821270f",
+   "d": "2026-12-22",
+   "type": "launch",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "product",
+   "head": "Bob",
+   "facts": "A Product Hunt listing for Bob, an open-source 3D engine that an AI agent can drive.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "Product Hunt",
+     "u": "https://www.producthunt.com/products/bob-6"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "09d4d92a2896",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
+   "facts": "HAT-RAG is a hierarchical agentic retrieval-augmented generation framework that turns industrial technical documents into a queryable knowledge base. Four LLM agents handle organisation, retrieval and answer synthesis, with no model training.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "PLM and engineering data",
+    "engineering benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37492"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "43dfccc761fb",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "research",
+   "head": "From Detection to Fixing: A Root-Cause-Driven Agentic Repair Framework for RTL Power Side-Channel Leakage",
+   "facts": "Authors present a root-cause-driven agentic framework that repairs RTL power side-channel leakage. They say repaired designs pass whole-core TVLA and use 4.4%-38.9% less mapped area than the smallest compared TVLA-passing baseline.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "RTL and Verilog",
+    "chip verification"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37414"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "12ea5f0e56c4",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "endtoend",
+   "mat": "research",
+   "head": "Mira-Action: Canonical Visual Action Maps for Robotic World Models",
+   "facts": "Mira-Action represents robot motion as pixel-aligned canonical coordinate maps, usable for action-conditioned world modelling and action prediction. Experiments on RoboTwin2.0 show improved video prediction, action recovery and policy performance, according to the authors.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "world models",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.36781"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 8
+   },
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "273910e893c7",
+   "d": "2026-12-22",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "endtoend",
+   "mat": "research",
+   "head": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+   "facts": "RUA-Arena is a benchmark comparing seven harnesses on three base models across four robots and eight indoor scenes, with 4,410 evaluation episodes. The best adaptive harness reaches 68.9% held-out success on capable base models, but self-improvement stalls on weaker ones.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "engineering benchmarks",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.37516"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 4
+   },
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "8eb3a9de1808",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
+   "facts": "Scaling study of ISLA, a transformer neural PDE surrogate trained on AeroZoo 3D flow cases. The authors report error stops improving near 38M parameters at every training-set size, and that the case, not the mesh point, is the unit of data.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "physics surrogates",
+    "CFD"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.25545"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 1
+   },
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
    "id": "4aec189971ba",
    "d": "2026-12-21",
    "type": "launch",
@@ -1279,6 +1815,32 @@
     "CFD",
     "physics surrogates"
    ]
+  },
+  {
+   "id": "40e5325fcd11",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+   "facts": "DMap is a framework that extracts dense multi-view correspondences from a frozen backbone and runs dense bundle adjustment on regular pixel grids. The authors report 88.6% relative-pose AUC@1° on ETH3D, with state-of-the-art accuracy on listed benchmarks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "image-to-3D"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.35478"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 2
+   },
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "ac9ed70fed34",
@@ -2056,6 +2618,32 @@
     "text-to-CAD",
     "metals and alloys"
    ]
+  },
+  {
+   "id": "a3927d538380",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "also",
+   "stage": "endtoend",
+   "mat": "research",
+   "head": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+   "facts": "AuroRUA is an open-source robot-use agent trained in LIBERO simulation with reflection-guided self-training (ReF²T). The authors report an 80.9% success rate on all four LIBERO-PRO suites and execution 5-50 times faster than prior methods.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.31345"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 21
+   },
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "f8b11d8e7a3c",
@@ -4217,6 +4805,32 @@
    "topics": [
     "analog and RF design"
    ]
+  },
+  {
+   "id": "860ab392b440",
+   "d": "2026-12-12",
+   "type": "paper",
+   "tier": "also",
+   "stage": "endtoend",
+   "mat": "research",
+   "head": "Understanding Active Perception in MLLM-Based Robot Policies",
+   "facts": "Study of MLLM-based robot policies that choose whether and from which viewpoints to request more observations, without extra training. With full environment state, the authors report task success rising from 22.4% to 56.5% on 17 RoboLab tasks; RGB-D view generation reached 49.4%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.20083"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 5
+   },
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "9beebea55aec",

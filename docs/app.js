@@ -196,9 +196,9 @@ async function data() {
   codes = Object.fromEntries(IDS.flatMap(f => D[f].sources.map(s => [s.name, s.code]))); index(every());
   landing();
 }
-function landing() { // the latest day first, and within a day what the last refresh found
-  const news = f => f === "major" ? every().filter(i => major(i) && !i.twin && i.type !== "law") : D[f].items.filter(i => i.tier === "main" && i.type !== "law");
-  drawHome(Object.fromEntries(["major", ...IDS].map(f => [f, news(f).sort((a, b) => b.d.localeCompare(a.d) || !!a.undated - !!b.undated || b.r.localeCompare(a.r)).slice(0, 5)])));
+function landing() { // the latest day first; within a day main stories before minor ones, then what the last refresh found
+  const news = f => f === "major" ? every().filter(i => major(i) && !i.twin && i.type !== "law") : D[f].items.filter(i => i.type !== "law");
+  drawHome(Object.fromEntries(["major", ...IDS].map(f => [f, news(f).sort((a, b) => b.d.localeCompare(a.d) || !!a.undated - !!b.undated || (b.tier === "main") - (a.tier === "main") || b.r.localeCompare(a.r)).slice(0, 5)])));
 }
 async function renew() { // a landing page left open takes in a refresh run in Terminal, or a newly published one, on returning to it
   if (listed() || busy || !Object.keys(saved).length) return;

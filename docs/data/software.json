@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-24T06:44:46Z",
+   "since": "2026-12-23T04:54:15Z",
+   "added": 8,
+   "merged": 1,
+   "headlines": 64,
+   "secs": 128,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-23T04:54:15Z",
    "since": "2026-12-22T15:43:15Z",
    "added": 6,
@@ -22,6 +32,203 @@
   }
  ],
  "items": [
+  {
+   "id": "ce76716df546",
+   "d": "2026-12-23",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "work",
+   "mat": "production",
+   "head": "Anthropic's Boris Cherny says Claude now writes nearly 100% of Anthropic's merged code",
+   "facts": "Cherny argues software development is shifting fast: Claude wrote over 80% of merged code fifteen months after Claude Code's February 2025 launch, and his team has given up long-term roadmapping to focus on faster iteration.",
+   "ev": "opinion",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "coding agents",
+    "programming jobs",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "Simon Willison",
+     "u": "https://simonwillison.net/2026/Dec/23/boris-cherny/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "e128ffd5fcb5",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Microsoft and university researchers propose Boxbox, letting coding agents rewrite their own harness",
+   "facts": "Boxbox lets coding agents decide when to revise their instructions and rework their tools mid-task. In tests on real-world software projects, the agents produced faster code at a lower cost.",
+   "ev": "preprint",
+   "cos": [
+    "Microsoft"
+   ],
+   "topics": [
+    "coding agents",
+    "long-running tasks",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "aef2568f643e",
+   "d": "2026-12-23",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "production",
+   "head": "Databricks describes software factory where a lead agent coordinates role-based coding agents",
+   "facts": "Built on Databricks' open-source Omnigent, the factories use a ticket board and human approval rules. The speakers said cloud sandbox sessions rose from near 0% to over 70% in five months, while median AI spend grew 10x.",
+   "ev": "company claim",
+   "cos": [
+    "Databricks"
+   ],
+   "topics": [
+    "coding agents",
+    "long-running tasks",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "616027167bbc",
+   "d": "2026-12-23",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Immortal Protocols sells $99 Violet Phone with vibe-codable VioletOS",
+   "facts": "The Verge reports on the $99 Violet Phone from Immortal Protocols, which runs an open-source VioletOS on the seL4 microkernel and is designed so users can vibe-code its apps. It ships with six preinstalled apps.",
+   "ev": "",
+   "cos": [
+    "Immortal Protocols",
+    "The Verge"
+   ],
+   "topics": [
+    "app builders",
+    "open-source software"
+   ],
+   "src": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "49d39e9a4a90",
+   "d": "2026-12-23",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Anthropic updates Claude Code playbook toward automated harness controls",
+   "facts": "InfoQ reports on an updated Anthropic playbook for Claude Code. It moves guidance from manual prompt crafting toward automated environment configuration, permission classification and continuous verification, and suggests keeping CLAUDE.md limited to facts the model cannot infer from the codebase.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/claude-code-playbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "f75c0647abf1",
+   "d": "2026-12-23",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Inferrax, a Rust and Metal 4.1 engine, claims to run a 95B MoE in 23 GiB",
+   "facts": "A Show HN post links to a GitHub project, Inferrax, described as a Rust and Metal 4.1 LLM engine that runs a 95B mixture-of-experts model in 23 GiB.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "code models"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51022963"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 316
+   },
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "83377b39d1c9",
+   "d": "2026-12-23",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "YC-launched 21st aims to give coding agents design taste",
+   "facts": "YC Launches lists 21st, a tool that gives a coding agent design taste, taking it from inspiration to a finished design.",
+   "ev": "",
+   "cos": [
+    "21st"
+   ],
+   "topics": [
+    "app builders",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "YC Launches",
+     "u": "https://www.ycombinator.com/launches/abI-21st-a-home-for-your-taste"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
   {
    "id": "ece359beb10f",
    "d": "2026-12-22",
@@ -271,6 +478,32 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "6c28b845e3a6",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+   "facts": "Researchers introduce PurpAgent Harness, a scaffold that adds security reasoning to coding agents, and PurpAgent 27B, a fine-tuned model. On SusVibes, the harness raises joint functional and security pass rate (SecPass) by 2.15-14.52 points over mini-SWE-agent across seven LLM backends.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "coding agents",
+    "code security",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37651"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "a055bfd02507",
@@ -1694,6 +1927,10 @@
     {
      "n": "Pragmatic Engineer",
      "u": "https://newsletter.pragmaticengineer.com/p/exact-deepdive"
+    },
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
     }
    ],
    "scores": [],

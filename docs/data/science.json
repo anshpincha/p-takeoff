@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-24T06:44:46Z",
+   "since": "2026-12-23T04:54:15Z",
+   "added": 7,
+   "merged": 0,
+   "headlines": 17,
+   "secs": 128,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-23T04:54:15Z",
    "since": "2026-12-22T15:43:15Z",
    "added": 4,
@@ -22,6 +32,64 @@
   }
  ],
  "items": [
+  {
+   "id": "9d1990667a9f",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "main",
+   "stage": "method",
+   "mat": "research",
+   "head": "Study estimates over 100,000 hallucinated citations in scientific papers in 2025",
+   "facts": "The study of 5.5 million papers from arXiv, bioRxiv, SSRN and PubMed Central found references to non-existent articles rose sharply after LLMs spread. Preprint moderation, peer review and journal editing screen out only a fraction, the authors say.",
+   "ev": "peer reviewed",
+   "cos": [],
+   "topics": [
+    "research integrity",
+    "AI-written papers",
+    "peer review"
+   ],
+   "src": [
+    {
+     "n": "Nature",
+     "u": "https://www.nature.com/articles/d41586-026-03957-5"
+    },
+    {
+     "n": "Nature",
+     "u": "https://www.nature.com/articles/s41586-026-11457-9"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "bb031e9d9b3a",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "main",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Anthropic-published essay argues formalising mathematics depends on getting definitions right",
+   "facts": "The author, a mathematician, argues AI-assisted formalisation in Lean, through community initiatives such as Formal Commons and Tau Ceti, could ease concerns about rigour in AI-generated mathematics, provided its failure modes are addressed. A faulty definition can make a formal proof meaningless.",
+   "ev": "opinion",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "theorem proving"
+   ],
+   "src": [
+    {
+     "n": "Anthropic",
+     "u": "https://www.anthropic.com/research/tools-for-a-golden-library"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
   {
    "id": "04ebd0c1c0bc",
    "d": "2026-12-23",
@@ -45,6 +113,112 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "ef1856fece47",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "research",
+   "head": "REEF: Self-Configuring Laboratories for Autonomous Scientific Discovery",
+   "facts": "Paper presents REEF, a framework that simulates equipment, material flows and schedules to choose lab configurations for AI-driven discovery. Replays of iPS and CRISPR-Cas9 discoveries found the best policy depended on the path, assuming two-hour moves.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "autonomous labs",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.38216"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "43d018b084d9",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Stanford researcher Tuomo Kiiskinen uses Lean 4 to verify satirical Claude Conjecture proof",
+   "facts": "According to The Decoder, Tuomo Kiiskinen used Lean 4 to verify a satirical interpretation of Anthropic's first \"Claude Conjecture\" through computation alone, by defining \"may\" as epistemic possibility.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "theorem proving",
+    "open maths problems"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "86ecf0a0ad6c",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "chemistry",
+   "mat": "research",
+   "head": "Google Research unveils AI system turning raw NMR spectra into molecular structures",
+   "facts": "Google Research introduces a scientist-guided AI system that combines rule-based chemistry, 3D machine learning and Antigravity's /teamwork multi-agent harness to decode raw NMR spectra into molecular structures.",
+   "ev": "",
+   "cos": [
+    "Google Research",
+    "Antigravity"
+   ],
+   "topics": [
+    "chemistry",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "Google Research",
+     "u": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "42560c291b1b",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Authors claim conditional Yang–Mills mass gap proof, with every result Lean-verified",
+   "facts": "Authors report a conditional proof of the Yang–Mills mass gap, a Clay Millennium Prize Problem, in an arXiv preprint. They say every numbered result is machine-verified in Lean.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "open maths problems",
+    "theorem proving",
+    "physics"
+   ],
+   "src": [
+    {
+     "n": "Phys.org",
+     "u": "https://phys.org/news/2026-12-ai-conditional-proof-yangmills-mass.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "80146756dbec",
@@ -241,6 +415,36 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "2ec158c99624",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "AI-generated text in published peer review reports in rheumatology",
+   "facts": "Study classifies rheumatology peer review reports from BMC Rheumatology and PLOS ONE for AI-generated text using Pangram 4.1. Reports flagged were 34.7% for 2024-2026 and none before ChatGPT; 60.5% in 2026 (to 19 November).",
+   "ev": "preprint",
+   "cos": [
+    "BMC Rheumatology",
+    "PLOS ONE",
+    "Pangram",
+    "GPTZero"
+   ],
+   "topics": [
+    "peer review",
+    "research integrity"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37923"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "a9a0830cd796",

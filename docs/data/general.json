@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-24T06:44:46Z",
+   "since": "2026-12-23T04:54:15Z",
+   "added": 8,
+   "merged": 1,
+   "headlines": 166,
+   "secs": 128,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-23T04:54:15Z",
    "since": "2026-12-22T15:43:15Z",
    "added": 2,
@@ -22,6 +32,168 @@
   }
  ],
  "items": [
+  {
+   "id": "4cfe86031482",
+   "d": "2026-12-23",
+   "type": "post",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "Notebookcheck reports Claude 5.6 removes guaranteed JSON outputs and bills failures",
+   "facts": "A notebookcheck.net article's title says Claude 5.6 ends guaranteed JSON outputs and charges users when output fails.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "frontier models"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51022703"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 574
+   },
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "d1716c0ed217",
+   "d": "2026-12-23",
+   "type": "launch",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "Mathematicians say Claude Opus 5.6 safeguards block much of their research",
+   "facts": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with what it calls conservative safeguards in biology and mathematics, and blocked help with pretraining new models. Mathematicians told The Verge the limits make Opus 5.6 practically useless for their work.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "frontier models",
+    "reasoning"
+   ],
+   "src": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "b49c631cf77c",
+   "d": "2026-12-23",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Google Creative Lab open-sources GemJam, eight skills for music-making AI agents",
+   "facts": "Google Creative Lab released GemJam, an Apache 2.0 GitHub package of eight skills that teach AI agents music theory, Web Audio, harmony analysis and MIDI. It includes five Next.js sample apps; Gemini requests need an API key.",
+   "ev": "",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "agents"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "a72071b058e4",
+   "d": "2026-12-23",
+   "type": "launch",
+   "tier": "also",
+   "stage": "models",
+   "mat": "product",
+   "head": "New Stack tests Claude Opus 5.6 against Opus 5.5 on bug fixing and code review",
+   "facts": "The New Stack runs hands-on tests of Claude Opus 5.6 against Opus 5.5 on NetworkX bug fixes and Rich code review, each run once through Anthropic's API. Haiku 4.5 was used to calibrate test difficulty, scoring 33 on the bug-fix test.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "frontier models",
+    "benchmarks"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/claude-opus-5-6-tested/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "d8361566e7a1",
+   "d": "2026-12-23",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Friend rebuilds AI pendant as $999-per-month assistant that texts first",
+   "facts": "Friend CEO Avi Schiffmann says the company rebuilt its AI pendant software from the ground up. He says the product will text users first, browse the internet and make purchases for them.",
+   "ev": "",
+   "cos": [
+    "Friend"
+   ],
+   "topics": [
+    "agents"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "3a623a264340",
+   "d": "2026-12-23",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Realtime Harness adds voice to existing agents via one API, under Apache 2.0",
+   "facts": "Realtime Harness is an open-source Apache 2.0 project that adds a voice to an existing agent, keeping its tools, memory and skills. It works with any realtime model through one API.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "voice and audio",
+    "agents"
+   ],
+   "src": [
+    {
+     "n": "YC Launches",
+     "u": "https://www.ycombinator.com/launches/aai-realtime-harness-assemble-voice-agents-like-lego-bricks"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
+  },
   {
    "id": "7d3efed3e390",
    "d": "2026-12-22",
@@ -196,6 +368,14 @@
     {
      "n": "The Decoder",
      "u": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/"
     }
    ],
    "scores": [],
@@ -505,6 +685,63 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "71c08d36dfcf",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+   "facts": "Researchers present WorkX, a desktop agent that switches between on-device and cloud models per turn. Across nine simulated conversations, hybrid inference cut cloud tokens by 42.61% versus cloud-only, with the composite score falling from 95.53 to 86.44.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "agents",
+    "inference speed and cost",
+    "small models"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.36899"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 97
+   },
+   "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "a7d02766ebad",
+   "d": "2026-12-22",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+   "facts": "AlienLab is a benchmark of 348 ray-traced 3D laboratories where agents must discover alien versions of scientific laws through their own experiments. GPT-6.3-Astra completes 80.2% of instances, while the best open-weight model completes 14.7%.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI",
+    "DeepSeek"
+   ],
+   "topics": [
+    "benchmarks",
+    "agents",
+    "reasoning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.37602"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-24T06:44:46Z"
   },
   {
    "id": "c371055745f6",
@@ -2789,6 +3026,10 @@
     {
      "n": "TechCrunch",
      "u": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+     "n": "New York Times",
+     "u": "https://www.nytimes.com/2026/12/23/technology/personaltech/google-gemini-ai-agent.html"
     }
    ],
    "scores": [],

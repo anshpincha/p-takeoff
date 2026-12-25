@@ -44,6 +44,36 @@ SOURCES = [
     f("aviationweek", "Aviation Week", "AVWK", "aviationweek.com", "ai", type="bing"),
     f("businesswire", "Business Wire", "BWIR", "businesswire.com", "both", type="bing", q="AI engineering"),
     f("venturebeat", "VentureBeat", "VNTB", "venturebeat.com", "both", type="bing", q="AI engineering"),
+    # Manufacturing: factories, machining, automation, maintenance and quality
+    f("mfgtomorrow", "Manufacturing Tomorrow", "MFGT", "https://www.manufacturingtomorrow.com/rss/news/", "ai"),
+    f("mannet", "Manufacturing.net", "MNET", "https://www.manufacturing.net/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D", "ai"),
+    f("smartindustry", "Smart Industry", "SMIN", "https://www.smartindustry.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D", "ai"),
+    f("automationworld", "Automation World", "AUTW", "https://www.automationworld.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D", "ai"),
+    f("controlglobal", "Control Global", "CGLB", "https://www.controlglobal.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D", "ai"),
+    f("controldesign", "Control Design", "CDSN", "https://www.controldesign.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D", "ai"),
+    f("planteng", "Plant Engineering", "PLEN", "https://www.plantengineering.com/feed/", "ai", paged=True),
+    f("plantservices", "Plant Services", "PLSV", "https://www.plantservices.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D", "ai"),
+    f("newequipment", "New Equipment Digest", "NEQD", "https://www.newequipment.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D", "ai"),
+    f("iiotworld", "IIoT World", "IIOT", "https://www.iiot-world.com/feed/", "ai", paged=True),
+    f("visionsystems", "Vision Systems Design", "VSYS", "https://www.vision-systems.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D", "ai"),
+    f("mtdcnc", "MTDCNC", "MTDC", "https://mtdcnc.com/feed/", "ai", paged=True),
+    f("americanmachinist", "American Machinist", "AMMA", "https://www.americanmachinist.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D", "ai"),
+    f("foundrymag", "Foundry", "FNDR", "https://www.foundrymag.com/__rss/website-scheduled-content.xml?input=%7B%22sectionAlias%22%3A%22home%22%7D", "ai"),
+    f("emsnow", "EMSNow", "EMSN", "https://www.emsnow.com/feed/", "ai", paged=True),
+    f("drives", "Drives & Controls", "DRVC", "https://drivesncontrols.com/feed/", "ai", paged=True),
+    f("canmfg", "Canadian Manufacturing", "CNMF", "https://www.canadianmanufacturing.com/feed/", "ai", paged=True),
+    f("mfgautomation", "Manufacturing Automation", "MFAU", "https://www.automationmag.com/feed/", "ai", paged=True),
+    f("mitmfg", "MIT News", "MITN", "https://news.mit.edu/rss/topic/manufacturing", "ai"),
+    f("nistmfg", "NIST", "NIST", "https://www.nist.gov/news-events/manufacturing/rss.xml", "ai"),
+    f("themanufacturer", "The Manufacturer", "TMFR", "themanufacturer.com", "ai", type="bing"),
+    f("fabricator", "The Fabricator", "FABR", "thefabricator.com", "ai", type="bing"),
+    f("mmsonline", "Modern Machine Shop", "MMSH", "mmsonline.com", "ai", type="bing"),
+    f("a3", "A3 Automate", "A3AU", "automate.org", "ai", type="bing"),
+    f("automationcom", "Automation.com", "ATMC", "automation.com", "ai", type="bing"),
+    f("mfgmgmt", "Manufacturing Management", "MFMG", "manufacturingmanagement.co.uk", "ai", type="bing"),
+    f("ams", "Automotive Manufacturing Solutions", "AMSO", "automotivemanufacturingsolutions.com", "ai", type="bing"),
+    f("amdesign", "Aerospace Manufacturing and Design", "AMDN", "aerospacemanufacturinganddesign.com", "ai", type="bing"),
+    f("businesswire-mfg", "Business Wire", "BWIR", "businesswire.com", "both", type="bing", q="AI manufacturing"),
     # Startup and technology press
     f("techcrunch", "TechCrunch", "TCRN", "https://techcrunch.com/feed/", "both", paged=True),
     f("techeu", "Tech.eu", "TCEU", "https://tech.eu/feed/", "both", paged=True),
@@ -94,14 +124,19 @@ SOURCES = [
     f("freecad", "FreeCAD Forum", "FCAD", "https://forum.freecad.org/app.php/feed", "ai"),
     # Found with Claude's web search, limited to these domains
     f("x", "X", "XCOM", "x.com", "none", type="search", domains=["x.com"], queries=[
-        "CAD agent", "autonomous factory", "AI CNC machining", "AI simulation CFD", "AI PCB design agent", "hardware startup out of stealth"]),
+        "CAD agent", "autonomous factory", "AI CNC machining", "AI simulation CFD", "AI PCB design agent", "hardware startup out of stealth",
+        "AI factory floor", "AI machining welding robot"]),
     f("linkedin", "LinkedIn", "LNKD", "linkedin.com", "none", type="search", domains=["linkedin.com"], search_in=["linkedin.com/posts"], queries=[
-        "AI CAD agent mechanical engineering", "emerging from stealth hardware engineering AI manufacturing"]),
+        "AI CAD agent mechanical engineering", "emerging from stealth hardware engineering AI manufacturing",
+        "AI agents factory floor production deployment"]),
     f("companysites", "Company sites", "CORP", "company sites", "none", type="search", queries=[
         "AI engineering agent announcement", "AI CAD simulation new release", "AI manufacturing customer deployment",
         "mechanical engineering benchmark AI results"],
       domains=["physicsx.ai", "ansys.com", "synopsys.com", "ptc.com", "onshape.com", "autodesk.com", "press.siemens.com",
                "hexagon.com", "joinhandshake.com", "epoch.ai", "neuralconcept.com", "hadrian.co", "nominal.io", "cadence.com"]),
+    f("mfgsites", "Manufacturing company sites", "MFGC", "manufacturing company sites", "none", type="search", queries=[
+        "AI factory customer results", "AI machining CAM welding assembly launch", "predictive maintenance quality inspection AI agent release"],
+      domains=["machinalabs.ai", "path-robotics.com", "cloudnc.com", "toolpath.com", "augury.com", "tulip.co", "sightmachine.com", "instrumental.com", "flexxbotics.com", "mujin-corp.com", "fanucamerica.com"]),
 ]
 
 # Every item gets one to three of these. They drive Related and the topic filter, so keep them specific.
@@ -110,28 +145,37 @@ TOPICS = ["text-to-CAD", "CAD agents", "B-rep and geometry", "CAD assemblies", "
           "PCB design", "analog and RF design", "RTL and Verilog", "chip verification", "chip layout", "semiconductor manufacturing", "photonics",
           "materials discovery", "crystal structure", "metals and alloys", "chemical and process engineering", "additive manufacturing", "CNC and CAM", "sheet metal and forming", "welding",
           "manufacturability and quoting", "robotic assembly", "robot manipulation", "robot training data", "robot simulation", "robot programming", "humanoid robots", "factory automation",
-          "autonomous factory", "predictive maintenance", "quality inspection", "metrology", "construction robotics", "BIM and building design", "structural engineering", "energy and utilities",
+          "autonomous factory", "industrial control and PLCs", "production planning and scheduling", "shop-floor assistants", "casting and moulding", "electronics assembly", "process optimisation", "predictive maintenance", "quality inspection", "metrology", "construction robotics", "BIM and building design", "structural engineering", "energy and utilities",
           "aerospace", "automotive", "defence", "autonomous engineer", "engineering benchmarks", "tool integrations and MCP", "world models", "AI progress and forecasting"]
 
 SITE_NAMES = {"physicsx.ai": "PhysicsX", "ansys.com": "Ansys", "synopsys.com": "Synopsys", "ptc.com": "PTC", "onshape.com": "Onshape",
               "autodesk.com": "Autodesk", "press.siemens.com": "Siemens", "hexagon.com": "Hexagon", "joinhandshake.com": "Handshake AI",
-              "epoch.ai": "Epoch AI", "neuralconcept.com": "Neural Concept", "hadrian.co": "Hadrian", "nominal.io": "Nominal", "cadence.com": "Cadence"}
+              "epoch.ai": "Epoch AI", "neuralconcept.com": "Neural Concept", "hadrian.co": "Hadrian", "nominal.io": "Nominal", "cadence.com": "Cadence",
+              "machinalabs.ai": "Machina Labs", "path-robotics.com": "Path Robotics", "cloudnc.com": "CloudNC", "toolpath.com": "Toolpath", "augury.com": "Augury", "tulip.co": "Tulip",
+              "sightmachine.com": "Sight Machine", "instrumental.com": "Instrumental", "flexxbotics.com": "Flexxbotics", "mujin-corp.com": "Mujin", "fanucamerica.com": "FANUC America"}
 
 # Optional. Used only when X_BEARER_TOKEN is set (see README). X charges $0.005 per post read.
 X_API = dict(max_posts=40, min_likes_opinion=1000, query='("text-to-CAD" OR "AI CAD" OR "AI mechanical engineer" OR "autonomous factory" OR '
              '"AI for engineering" OR "AI simulation" OR "generative design" OR "AI PCB" OR "physical engineering") -is:retweet lang:en')
 
-HN_QUERIES = ["CAD", "mechanical engineering", "manufacturing", "CFD", "finite element", "3D printing", "PCB design", "factory", "robotics", "hardware engineering", "chip design"]
+HN_QUERIES = ["CAD", "mechanical engineering", "manufacturing", "CFD", "finite element", "3D printing", "PCB design", "factory", "robotics", "hardware engineering", "chip design", "CNC", "machining", "welding", "assembly line"]
 HN_MIN_POINTS = 5
 OPINION_MIN = dict(hn=200, bluesky=500, x=1000)
-BLUESKY_QUERIES = ["text-to-CAD", "AI CAD engineering", "AI manufacturing factory", "generative design AI"]
+BLUESKY_QUERIES = ["text-to-CAD", "AI CAD engineering", "AI manufacturing factory", "generative design AI", "AI machining CNC"]
 
+# arXiv shortens words, so "machining" alone would also find every paper on machine learning
 ARXIV_ENG = ['"computer-aided design"', "CAD", '"finite element"', "CFD", '"engineering design"', '"mechanical design"', '"mechanical engineering"', "manufacturing",
              '"topology optimization"', '"circuit board"', '"analog circuit"', '"chip design"', "Verilog", '"B-rep"', "CNC", '"robotic assembly"',
-             '"surrogate model"', '"digital twin"', '"materials discovery"', '"structural design"', '"physics simulation"', '"aerodynamic"']
+             '"surrogate model"', '"digital twin"', '"materials discovery"', '"structural design"', '"physics simulation"', '"aerodynamic"',
+             '"CNC machining"', '"machine tool"', '"tool wear"', "welding", '"process planning"', '"G-code"', '"production scheduling"', '"job shop"', '"shop floor"', '"production line"', '"assembly line"', '"industrial automation"', '"PLC programming"', '"IEC 61131"',
+             '"predictive maintenance"', '"injection molding"', '"industrial inspection"', '"industrial anomaly detection"']
 ARXIV_AI = ["LLM", '"language model"', '"language models"', "agentic", '"foundation model"', '"neural operator"', '"generative model"', '"vision-language"', '"AI agents"', '"text-to-CAD"']
 ARXIV = {"arxiv": f"(abs:{' OR abs:'.join(ARXIV_ENG)}) AND (abs:{' OR abs:'.join(ARXIV_AI)})"}
 
 RULES, STATE = "rules.md", "state.json"
-FIELDS = {"engineering": dict(about="AI in physical engineering", topics=TOPICS,
+# tag: a yes or no question asked of every item. A yes adds the name to the item's topics, whatever its stage, and the Engineering page has a button for it (tag in docs/fields.js).
+MANUFACTURING = ("true if the item is mainly about making physical things: planning, programming, running, maintaining or checking production. That covers process planning, CAM and toolpaths, quoting and manufacturability, machining, forming, welding, casting, moulding, "
+                 "additive manufacturing, assembly, robots given a factory task, industrial control and PLCs, scheduling, predictive maintenance, shop-floor assistants, process control in plants, inspection of made parts, chip fabrication, "
+                 "and companies that build or run factories or sell to them. False for design, simulation, materials discovery or chip design on its own, for building sites, and for general robot learning with no production task.")
+FIELDS = {"engineering": dict(about="AI in physical engineering", topics=TOPICS, tag=dict(name="manufacturing", test=MANUFACTURING),
                               areas=["concept", "cad", "sim", "electronics", "materials", "process", "production", "inspect", "endtoend", "build"])}

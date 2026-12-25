@@ -59,7 +59,7 @@
   {
    "at": "2026-12-22T09:35:41Z",
    "since": "2026-11-22T00:00:00Z",
-   "added": 451,
+   "added": 496,
    "merged": 0,
    "headlines": 1383,
    "secs": 161,
@@ -166,6 +166,7 @@
    "ev": "preprint",
    "cos": [],
    "topics": [
+    "manufacturing",
     "metrology",
     "digital twins",
     "materials discovery"
@@ -420,6 +421,7 @@
     "McNeel"
    ],
    "topics": [
+    "manufacturing",
     "CAD agents",
     "tool integrations and MCP",
     "CNC and CAM"
@@ -491,6 +493,31 @@
    "r": "2026-12-25T06:52:28Z"
   },
   {
+   "id": "23e6b14bc748",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "AnomalyPruning: Crop-Adaptive and Attention-Distilled Token Pruning for Industrial Anomaly Detection with Large Multimodal Models",
+   "facts": "AnomalyPruning is a two-stage visual token pruning method for large multimodal models used in industrial anomaly detection. With LLaVA-OneVision-7B at a 70% pruning ratio, it reports 91.01% on MVTec AD and cuts latency by 67.63%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "quality inspection"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40326"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "2927d3edbd25",
    "d": "2026-12-23",
    "type": "company",
@@ -530,6 +557,7 @@
    "ev": "reported",
    "cos": [],
    "topics": [
+    "manufacturing",
     "metrology",
     "quality inspection"
    ],
@@ -580,6 +608,7 @@
    "ev": "preprint",
    "cos": [],
    "topics": [
+    "manufacturing",
     "factory automation",
     "design optimisation"
    ],
@@ -605,6 +634,7 @@
    "ev": "preprint",
    "cos": [],
    "topics": [
+    "manufacturing",
     "robot manipulation",
     "robotic assembly",
     "robot simulation"
@@ -618,6 +648,35 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "f2ab277b822a",
+   "d": "2026-12-23",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "production",
+   "mat": "production",
+   "head": "GE Appliances runs more than 800 AI agents across factories and supply chain",
+   "facts": "The agents are built on Google Cloud's Gemini Enterprise platform and share one data platform. IIoT World reports one supply chain agent cut backorders by 25% by automating routine communication with more than 600 suppliers.",
+   "ev": "reported",
+   "cos": [
+    "GE Appliances",
+    "Google Cloud"
+   ],
+   "topics": [
+    "manufacturing",
+    "factory automation",
+    "production planning and scheduling"
+   ],
+   "src": [
+    {
+     "n": "IIoT World",
+     "u": "https://www.iiot-world.com/smart-manufacturing/agent-silos-to-swarms-manufacturing/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
   },
   {
    "id": "891fcde1993f",
@@ -692,6 +751,7 @@
     "Velo3D"
    ],
    "topics": [
+    "manufacturing",
     "additive manufacturing",
     "energy and utilities"
    ],
@@ -699,6 +759,10 @@
     {
      "n": "3D Printing Industry",
      "u": "https://3dprintingindustry.com/news/parallax-buys-two-velo3d-sapphire-xc-printers-to-build-gas-turbines-for-ai-data-centers-290568/"
+    },
+    {
+     "n": "Manufacturing Tomorrow",
+     "u": "http://www.ManufacturingTomorrow.com/news/2026/12/17/velo3d-to-support-parallaxs-development-of-gas-turbine-technology-for-ai-infrastructure/28742"
     }
    ],
    "scores": [],
@@ -746,6 +810,7 @@
     "Siemens"
    ],
    "topics": [
+    "manufacturing",
     "semiconductor manufacturing",
     "chip layout"
    ],
@@ -926,6 +991,7 @@
    "ev": "preprint",
    "cos": [],
    "topics": [
+    "manufacturing",
     "quality inspection",
     "welding"
    ],
@@ -967,6 +1033,33 @@
    "r": "2026-12-25T06:52:28Z"
   },
   {
+   "id": "0b877674a37c",
+   "d": "2026-12-23",
+   "type": "company",
+   "tier": "also",
+   "stage": "endtoend",
+   "mat": "product",
+   "head": "Physicl helps companies create data to fill in their training gaps",
+   "facts": "Physicl, founded by Alex de Vigan, uses 3D visualisation platforms to help companies create data that fills gaps in physical AI training. The article describes de Vigan building such platforms since 2017.",
+   "ev": "",
+   "cos": [
+    "Physicl"
+   ],
+   "topics": [
+    "robot training data",
+    "world models"
+   ],
+   "src": [
+    {
+     "n": "A3 Automate",
+     "u": "https://www.automate.org/robotics/news/physicl-helps-companies-create-data-to-fill-in-their-training-gaps"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "7c8ec02c6b1c",
    "d": "2026-12-22",
    "type": "company",
@@ -991,6 +1084,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "chemical and process engineering",
     "factory automation"
    ]
@@ -1180,6 +1274,7 @@
     "Octave"
    ],
    "topics": [
+    "manufacturing",
     "digital twins",
     "predictive maintenance"
    ],
@@ -1207,6 +1302,7 @@
     "Mujin"
    ],
    "topics": [
+    "manufacturing",
     "factory automation",
     "robot programming",
     "digital twins"
@@ -1215,6 +1311,10 @@
     {
      "n": "Pulse 2.0",
      "u": "https://pulse2.com/mujin-raises-168-million-in-series-d-extension-to-expand-physical-ai-and-robotics/"
+    },
+    {
+     "n": "Manufacturing Tomorrow",
+     "u": "http://www.ManufacturingTomorrow.com/news/2026/12/22/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation/28756"
     }
    ],
    "scores": [],
@@ -1273,6 +1373,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "robot manipulation"
    ]
@@ -1298,6 +1399,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "semiconductor manufacturing",
     "physics surrogates"
    ]
@@ -1356,6 +1458,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation"
    ]
   },
@@ -1384,6 +1487,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "defence",
     "autonomous factory"
    ]
@@ -1459,6 +1563,7 @@
     "Tractian"
    ],
    "topics": [
+    "manufacturing",
     "predictive maintenance"
    ],
    "src": [
@@ -1654,6 +1759,7 @@
    "ev": "preprint",
    "cos": [],
    "topics": [
+    "manufacturing",
     "PLM and engineering data",
     "engineering benchmarks"
    ],
@@ -1772,6 +1878,88 @@
     "up": 1
    },
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "44f14417eeac",
+   "d": "2026-12-22",
+   "type": "company",
+   "tier": "also",
+   "stage": "process",
+   "mat": "product",
+   "head": "Daimler Truck Finalizes SinterCast Investment",
+   "facts": "Daimler Truck completed the purchase of a 10% minority stake in SinterCast, which licenses its process control technology for compacted graphite iron. A System 4000 Plus package is to be installed at Atlantis Foundries in early 2027.",
+   "ev": "",
+   "cos": [
+    "Daimler Truck",
+    "SinterCast",
+    "Atlantis Foundries"
+   ],
+   "topics": [
+    "manufacturing",
+    "casting and moulding",
+    "process optimisation"
+   ],
+   "src": [
+    {
+     "n": "Foundry",
+     "u": "https://www.foundrymag.com/melt-pour/news/55426712/truck-builder-finalizes-sintercast-investment-daimler-truck-ag"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "81cd59fbdc0d",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+   "facts": "MIT researchers say an AI approach based on reinforcement learning controls water electrolyzers to reduce wear from ramping. In a Nature Chemical Engineering paper, it cut material degradation by about 60 percent compared with a model using electricity cost alone.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "process optimisation",
+    "chemical and process engineering"
+   ],
+   "src": [
+    {
+     "n": "MIT News",
+     "u": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "a3d1e267eb56",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "production",
+   "mat": "product",
+   "head": "Rhoda AI's Jagdeep Singh on 'Real' Robot Deployment",
+   "facts": "Published on automate.org under the title “Rhoda AI's Jagdeep Singh on 'Real' Robot Deployment”.",
+   "ev": "",
+   "cos": [
+    "Rhoda AI"
+   ],
+   "topics": [
+    "robot manipulation",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "A3 Automate",
+     "u": "https://www.automate.org/ai/news/rhoda-ais-jagdeep-singh-on-real-robot-deployment"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
   },
   {
    "id": "4aec189971ba",
@@ -2040,6 +2228,61 @@
    ]
   },
   {
+   "id": "53f9abadb1f5",
+   "d": "2026-12-21",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "production",
+   "mat": "production",
+   "head": "SEG Solar plans fully automated, AI-enabled 4 GW solar module factory in Texas",
+   "facts": "SEG says Tomball #3, its fourth U.S. module factory and first AI-enabled smart plant, will produce heterojunction modules at its Tomball Industrial Campus in the Greater Houston area.",
+   "ev": "company claim",
+   "cos": [
+    "SEG Solar"
+   ],
+   "topics": [
+    "manufacturing",
+    "autonomous factory",
+    "factory automation",
+    "semiconductor manufacturing"
+   ],
+   "src": [
+    {
+     "n": "Manufacturing Tomorrow",
+     "u": "http://www.ManufacturingTomorrow.com/news/2026/12/21/seg-solar-to-build-ai-powered-fully-automated-4-gw-module-factory-in-texas/28750"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "51d29ae0c54c",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "main",
+   "stage": "process",
+   "mat": "research",
+   "head": "Dual-loop agent generates industrial FBD control programs, passing 290 of 294 tasks",
+   "facts": "The framework builds typed Function Block Diagrams, then repairs them using CODESYS compiler and soft-PLC test feedback without human intervention. It passed end-to-end functional evaluation on 98.64% of tasks, averaging 50,240 tokens and 111.65 seconds each.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "industrial control and PLCs",
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.34216"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "e78eec6d27d2",
    "d": "2026-12-21",
    "type": "deployment",
@@ -2063,6 +2306,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "robot manipulation"
    ]
@@ -2091,6 +2335,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "autonomous factory"
    ]
@@ -2329,6 +2574,31 @@
    "r": "2026-12-24T06:44:46Z"
   },
   {
+   "id": "df6c68d9ad3c",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs",
+   "facts": "Authors test whether a full ontology helps five open small language models (at most 10B parameters) map CiP-DMD production log entries to actions and components. They report no detectable gain over ontology term names on the pre-registered claims.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "shop-floor assistants"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.34915"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "ac9ed70fed34",
    "d": "2026-12-20",
    "type": "paper",
@@ -2406,6 +2676,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "robot programming"
    ]
@@ -2612,6 +2883,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "additive manufacturing",
     "manufacturability and quoting"
    ]
@@ -2633,6 +2905,18 @@
     {
      "n": "Metrology News",
      "u": "https://metrology.news/flexxbotics-secures-6-million-to-accelerate-ai-driven-autonomous-manufacturing/"
+    },
+    {
+     "n": "Manufacturing Tomorrow",
+     "u": "http://www.ManufacturingTomorrow.com/news/2026/12/16/flexxbotics-announces-new-investment-round-led-by-momenta-to-accelerate-manufacturing-autonomy/28739"
+    },
+    {
+     "n": "Manufacturing Automation",
+     "u": "https://www.automationmag.com/flexxbotics-announces-new-investment-round-led-by-momenta/"
+    },
+    {
+     "n": "Flexxbotics",
+     "u": "https://flexxbotics.com/news/flexxbotics-new-investment-round-led-by-momenta-to-accelerate-manufacturing-autonomy/"
     }
    ],
    "scores": [],
@@ -2641,6 +2925,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "autonomous factory"
    ]
   },
@@ -2668,6 +2953,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "chip verification",
     "semiconductor manufacturing",
     "autonomous engineer"
@@ -2885,6 +3171,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "additive manufacturing"
    ]
   },
@@ -2912,6 +3199,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation"
    ]
   },
@@ -2939,6 +3227,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "robot programming",
     "quality inspection"
    ]
@@ -3072,6 +3361,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "humanoid robots",
     "robot manipulation"
    ]
@@ -3101,6 +3391,7 @@
    },
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "text-to-CAD",
     "metals and alloys"
    ]
@@ -3132,6 +3423,84 @@
    "r": "2026-12-24T06:44:46Z"
   },
   {
+   "id": "3713ec391723",
+   "d": "2026-12-18",
+   "type": "launch",
+   "tier": "also",
+   "stage": "process",
+   "mat": "product",
+   "head": "Vericut 9.7 Promises Faster CNC Simulation",
+   "facts": "Vericut has promoted version 9.7 of its CNC simulation and verification software, which it says processes large NC programs faster. The update adds an expanded Vericut Assistant, a revised Tool Manager and a refreshed Welcome Panel.",
+   "ev": "",
+   "cos": [
+    "Vericut"
+   ],
+   "topics": [
+    "manufacturing",
+    "CNC and CAM"
+   ],
+   "src": [
+    {
+     "n": "MTDCNC",
+     "u": "https://mtdcnc.com/news/vericut-cgtech-deutschland-gmbh/vericut-9-7-promises-faster-cnc-simulation/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "86e746ab8674",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success",
+   "facts": "A robot system learns an expert's contact-rich process from a few demonstrations and uses tactile events of felt success to end each basic operation. One model per process succeeded in 92% of 125 trials on 16 specimens of six processes. Teaching took 7.4 min of recording.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "robot manipulation",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.30564"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "a9f390135247",
+   "d": "2026-12-18",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "JevSched: Empowering Pre-trained System One Models to Solve Shop Scheduling Problems",
+   "facts": "JevSched converts disjunctive graph states into prompts so pre-trained System One models can schedule job, flexible job and distributed flexible job shops. The paper says it achieves the lowest average gaps to state-of-the-art solutions among compared methods.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "production planning and scheduling"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.30503"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "f8b11d8e7a3c",
    "d": "2026-12-17",
    "type": "funding",
@@ -3160,6 +3529,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "autonomous factory",
     "factory automation"
    ]
@@ -3233,6 +3603,35 @@
    ]
   },
   {
+   "id": "5ee9c14b1f1d",
+   "d": "2026-12-17",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "electronics",
+   "mat": "production",
+   "head": "Cadence says agentic AI cut Renesas engineering effort 94% across 119 use cases",
+   "facts": "The InnoStack AI Super Agent was applied to Renesas automotive design work, with 91 of the 119 use cases achieving reductions of 80% or more, according to the announcement.",
+   "ev": "company claim",
+   "cos": [
+    "Cadence",
+    "Renesas"
+   ],
+   "topics": [
+    "chip verification",
+    "chip layout",
+    "automotive"
+   ],
+   "src": [
+    {
+     "n": "EMSNow",
+     "u": "https://www.emsnow.com/cadence-agentic-ai-claims-to-deliver-major-engineering-productivity-gains-for-renesas-automotive-designs/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "4cfc5b45da64",
    "d": "2026-12-17",
    "type": "launch",
@@ -3255,6 +3654,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "requirements and systems engineering",
     "PLM and engineering data"
    ]
@@ -3283,6 +3683,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "chemical and process engineering",
     "factory automation"
    ]
@@ -3419,6 +3820,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "digital twins",
     "chemical and process engineering",
     "semiconductor manufacturing"
@@ -3499,6 +3901,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "design optimisation"
    ]
@@ -3661,6 +4064,62 @@
    ]
   },
   {
+   "id": "a3a1fbd3d796",
+   "d": "2026-12-17",
+   "type": "article",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "Hear That? A Q&A On Acoustic Simulation, Robotics And Voice AI",
+   "facts": "An interview with Treble Technologies CEO Finnur Pind on acoustic simulation, which models how scenarios sound, and how robots listen on the factory floor.",
+   "ev": "",
+   "cos": [
+    "Treble Technologies"
+   ],
+   "topics": [
+    "robot simulation",
+    "factory automation"
+   ],
+   "src": [
+    {
+     "n": "Automation World",
+     "u": "https://www.automationworld.com/factory/robotics/article/55426025/acoustic-simulation-robotics-and-voice-ai"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "2a2f8b463a93",
+   "d": "2026-12-17",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "production",
+   "mat": "production",
+   "head": "WATCH: How BMW Oxford is putting AI to work | with Tim McGrath, BMW Mini",
+   "facts": "A video in which BMW MINI's Tim McGrath describes how BMW Oxford uses AI, predictive maintenance and Copilot to cut downtime, modernise equipment and support technicians.",
+   "ev": "",
+   "cos": [
+    "BMW",
+    "MINI"
+   ],
+   "topics": [
+    "manufacturing",
+    "predictive maintenance",
+    "shop-floor assistants"
+   ],
+   "src": [
+    {
+     "n": "Automotive Manufacturing Solutions",
+     "u": "https://www.automotivemanufacturingsolutions.com/videos/watch-how-bmw-oxford-is-putting-ai-to-work-with-tim-mcgrath-bmw-mini/2784936"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "1f225e28584b",
    "d": "2026-12-16",
    "type": "launch",
@@ -3687,6 +4146,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "robot programming",
     "tool integrations and MCP",
     "CNC and CAM"
@@ -3720,6 +4180,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "robot training data",
     "robot manipulation",
     "factory automation"
@@ -4132,9 +4593,44 @@
    },
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "construction robotics",
     "factory automation"
    ]
+  },
+  {
+   "id": "c1f3b77c08c7",
+   "d": "2026-12-16",
+   "type": "company",
+   "tier": "also",
+   "stage": "production",
+   "mat": "product",
+   "head": "Keel Partners with Path Robotics to Integrate AI-Powered Welding Cells",
+   "facts": "Keel Holdings, an advanced manufacturer for the U.S. Navy and defence, announced a partnership with Path Robotics to install a new AI-powered weld cell at its Ladson, South Carolina facility. The cell pairs a four-arm setup with a positioner.",
+   "ev": "",
+   "cos": [
+    "Keel Holdings",
+    "Path Robotics"
+   ],
+   "topics": [
+    "manufacturing",
+    "welding",
+    "robotic assembly",
+    "factory automation"
+   ],
+   "src": [
+    {
+     "n": "Manufacturing Tomorrow",
+     "u": "http://www.ManufacturingTomorrow.com/news/2026/12/16/keel-partners-with-path-robotics-to-integrate-ai-powered-welding-cells/28741"
+    },
+    {
+     "n": "The Fabricator",
+     "u": "https://www.thefabricator.com/thewelder/news/automationrobotics/keel-partners-with-path-robotics-to-integrate-ai-powered-welding-cells"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
   },
   {
    "id": "daa32bc4bd85",
@@ -4249,6 +4745,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "robotic assembly",
     "humanoid robots"
    ]
@@ -4363,6 +4860,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "sheet metal and forming",
     "engineering benchmarks"
    ]
@@ -4516,6 +5014,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "robot programming",
     "robot training data",
     "tool integrations and MCP"
@@ -4566,12 +5065,25 @@
     {
      "n": "Robotics & Automation News",
      "u": "https://roboticsandautomationnews.com/2026/12/15/lg-receives-ul-3115-safety-certification-for-robot-ai-software/108740/"
+    },
+    {
+     "n": "Canadian Manufacturing",
+     "u": "https://www.canadianmanufacturing.com/manufacturing/lg-electronics-earns-ul-3115-certification-for-robot-ai-software-323500/"
+    },
+    {
+     "n": "A3 Automate",
+     "u": "https://www.automate.org/ai/industry-insights/lgs-ai-safety-certification-points-to-the-next-challenge-for-industrial-robotics"
+    },
+    {
+     "n": "Business Wire",
+     "u": "https://www.businesswire.com/news/home/20261216572083/en/UL-Solutions-Issues-First-AI-Safety-Certification-for-Software-Used-in-Robots"
     }
    ],
    "scores": [],
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "robot manipulation",
     "factory automation"
    ]
@@ -4600,6 +5112,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "robot manipulation",
     "humanoid robots"
@@ -4631,6 +5144,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "robot training data"
    ]
@@ -4682,6 +5196,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "CNC and CAM",
     "CAD agents"
    ]
@@ -4755,6 +5270,7 @@
     "Silvaco"
    ],
    "topics": [
+    "manufacturing",
     "semiconductor manufacturing",
     "design optimisation",
     "CAD agents"
@@ -4768,6 +5284,90 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "764ffdd340ac",
+   "d": "2026-12-15",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "endtoend",
+   "mat": "production",
+   "head": "CoLab’s AI-powered platform selected by CAE to advance hardware engineering",
+   "facts": "CAE has selected CoLab's AI-powered product development platform for its hardware engineering team. CAE says it will capture design feedback and decisions in one place, streamline design reviews, and explore suggesting previously approved parts.",
+   "ev": "",
+   "cos": [
+    "CAE",
+    "CoLab"
+   ],
+   "topics": [
+    "PLM and engineering data",
+    "aerospace"
+   ],
+   "src": [
+    {
+     "n": "Canadian Manufacturing",
+     "u": "https://www.canadianmanufacturing.com/manufacturing/colabs-ai-powered-platform-selected-by-cae-to-advance-hardware-engineering-323524/"
+    },
+    {
+     "n": "Manufacturing Automation",
+     "u": "https://www.automationmag.com/colabs-ai-powered-product-development-platform-selected-by-cae-to-advance-hardware-engineering/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "74aea6269c5c",
+   "d": "2026-12-15",
+   "type": "company",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "product",
+   "head": "Lam Research Teams Up with Arizona State University to Prepare Future Semiconductor Engineers for the AI Era",
+   "facts": "Lam Research says it is collaborating with Arizona State University on curricula and immersive learning using its Semiverse Solutions virtual fabrication platform. The aim is to prepare semiconductor manufacturing engineers.",
+   "ev": "",
+   "cos": [
+    "Lam Research",
+    "Arizona State University"
+   ],
+   "topics": [
+    "semiconductor manufacturing"
+   ],
+   "src": [
+    {
+     "n": "EMSNow",
+     "u": "https://www.emsnow.com/lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "29cdcf78a109",
+   "d": "2026-12-15",
+   "type": "paper",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "AnoCalib: Unified Anomaly-aware Feature Calibration for Zero-shot Industrial Anomaly Detection",
+   "facts": "AnoCalib is a plug-and-play, test-time learnable method that adapts vision foundation model features for zero-shot industrial anomaly detection. The authors report F1 and AUPRO gains of 22.9% and 11.0% for AnomalyCLIP, and 4.4% and 1.4% for MuSc.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "quality inspection"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.23687"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
   },
   {
    "id": "f252ea70af60",
@@ -4869,6 +5469,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "autonomous factory",
     "factory automation"
    ]
@@ -4894,6 +5495,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "predictive maintenance",
     "physics surrogates"
    ]
@@ -4919,6 +5521,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "digital twins",
     "chemical and process engineering"
    ]
@@ -4940,6 +5543,10 @@
     {
      "n": "Metrology News",
      "u": "https://metrology.news/hexagon-boosts-scan-to-cad-productivity-with-ai-in-geomagic-design-x-2026-2/"
+    },
+    {
+     "n": "Manufacturing Tomorrow",
+     "u": "http://www.ManufacturingTomorrow.com/news/2026/12/10/hexagon-introduces-ai-powered-guidance-and-major-scan-to-cad-productivity-enhancements-in-geomagic-design-x-20262-/28722"
     }
    ],
    "scores": [],
@@ -5265,6 +5872,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "semiconductor manufacturing",
     "quality inspection"
    ]
@@ -5286,12 +5894,17 @@
     {
      "n": "Robotics & Automation News",
      "u": "https://roboticsandautomationnews.com/2026/12/12/comau-advances-industrial-ai-in-battery-manufacturing-and-intralogistics/108623/"
+    },
+    {
+     "n": "Manufacturing Tomorrow",
+     "u": "http://www.ManufacturingTomorrow.com/news/2026/12/10/comau-advances-industrial-ai-for-battery-manufacturing-and-intralogistics-contributing-to-european-research-projects/28725"
     }
    ],
    "scores": [],
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "welding",
     "robot manipulation"
    ]
@@ -5375,6 +5988,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "additive manufacturing",
     "quality inspection"
    ]
@@ -5516,6 +6130,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "chemical and process engineering"
    ]
   },
@@ -5569,6 +6184,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "robot programming"
    ]
   },
@@ -5676,6 +6292,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "quality inspection"
    ]
   },
@@ -5854,9 +6471,65 @@
    },
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "robot training data",
     "robotic assembly"
    ]
+  },
+  {
+   "id": "0fe480f681cc",
+   "d": "2026-12-11",
+   "type": "launch",
+   "tier": "also",
+   "stage": "process",
+   "mat": "product",
+   "head": "Reshoring Initiative introduces free AI-enabled estimator",
+   "facts": "The Reshoring Initiative has launched TCOE 2.0, an updated free, AI-enabled Total Cost of Ownership Estimator. It helps manufacturers and purchasing professionals compare domestic and offshore sourcing costs.",
+   "ev": "",
+   "cos": [
+    "Reshoring Initiative"
+   ],
+   "topics": [
+    "manufacturability and quoting"
+   ],
+   "src": [
+    {
+     "n": "Aerospace Manufacturing and Design",
+     "u": "https://www.aerospacemanufacturinganddesign.com/news/reshoring-initiative-introduces-free-ai-enabled-estimator/"
+    },
+    {
+     "n": "The Fabricator",
+     "u": "https://www.thefabricator.com/thefabricator/news/shopmanagement/reshoring-initiative-launches-free-ai-enabled-sourcing-tool"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "e18099f6ac4d",
+   "d": "2026-12-11",
+   "type": "paper",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection",
+   "facts": "Presents ViPDA, a parameter-efficient method that routes anomaly visual priors into frozen VLMs via prefix reasoning and logit calibration. With 0.682M trainable parameters on average, it improves accuracy on MMAD and AnomalyCoT across 10 VLMs, the authors report.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "quality inspection"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.18297"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
   },
   {
    "id": "caec259ae5df",
@@ -5885,6 +6558,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "semiconductor manufacturing",
     "finite element analysis"
    ]
@@ -6314,6 +6988,31 @@
    ]
   },
   {
+   "id": "45088120d5ab",
+   "d": "2026-12-10",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "The Reset Trap in Reinforcement Learning for Predictive Maintenance",
+   "facts": "Shows that standard deep RL resets units too rarely near failure, and proposes co-optimised action masking with a remaining-life predictor. The authors report the masked agent is cheapest on 16-unit fleets in all four domains.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "predictive maintenance"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.16776"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "875d3c73e1cc",
    "d": "2026-12-09",
    "type": "funding",
@@ -6383,6 +7082,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "robot manipulation",
     "factory automation"
    ]
@@ -6513,6 +7213,30 @@
    "topics": [
     "robot simulation"
    ]
+  },
+  {
+   "id": "7ea4e60cb443",
+   "d": "2026-12-09",
+   "type": "paper",
+   "tier": "main",
+   "stage": "electronics",
+   "mat": "research",
+   "head": "GENIE agent turns plain-English intent into FPGA accelerators; 91% of sessions worked",
+   "facts": "Built on the open-source Coyote v2 shell, it iterates designs using shell-accurate simulation. Across 75 Claude sessions on four datacenter tasks, 72% came within 10% of the throughput target, costing at most a few tens of dollars per session.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "RTL and Verilog"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.15051"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
   },
   {
    "id": "94437e521422",
@@ -6943,6 +7667,31 @@
    ]
   },
   {
+   "id": "a349f8a1a633",
+   "d": "2026-12-08",
+   "type": "paper",
+   "tier": "main",
+   "stage": "production",
+   "mat": "research",
+   "head": "LLM agent drives accelerator tuning at three facilities with operator-approved plans",
+   "facts": "Built with the Osprey framework, the agent ran optimizers at LCLS, FACET-II and ALS, with an operator approving each plan. The authors report beam quality and tuning speed comparable to or better than operator-level performance.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "process optimisation",
+    "design optimisation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.12438"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "f224b70343e0",
    "d": "2026-12-08",
    "type": "company",
@@ -6996,6 +7745,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "chemical and process engineering",
     "factory automation"
    ]
@@ -7156,6 +7906,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "quality inspection",
     "metrology"
    ]
@@ -7183,6 +7934,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "quality inspection"
    ]
   },
@@ -7207,6 +7959,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "semiconductor manufacturing"
    ]
   },
@@ -7233,6 +7986,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "chip verification",
     "engineering benchmarks",
     "semiconductor manufacturing"
@@ -7529,6 +8283,64 @@
    ]
   },
   {
+   "id": "20a36829be35",
+   "d": "2026-12-08",
+   "type": "article",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "product",
+   "head": "AI-Native Inspection Built for Large Complex Boards: Mattia Pacchiana, Delvitech at Electronica 2026",
+   "facts": "An EMSNow interview with Mattia Pacchiana, Head of Corporate Development at Delvitech, about the Swiss company's automated optical inspection for large, complex boards, shown at Electronica 2026.",
+   "ev": "",
+   "cos": [
+    "Delvitech",
+    "EMSNow"
+   ],
+   "topics": [
+    "manufacturing",
+    "quality inspection",
+    "electronics assembly"
+   ],
+   "src": [
+    {
+     "n": "EMSNow",
+     "u": "https://www.emsnow.com/ai-native-inspection-built-for-large-complex-boards-mattia-pacchiana-delvitech-at-electronica-2026/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "54cdf75334c3",
+   "d": "2026-12-08",
+   "type": "article",
+   "tier": "also",
+   "stage": "production",
+   "mat": "product",
+   "head": "UK firm claims first functional safety certification for physical AI machinery",
+   "facts": "Oxa says its NexSys platform for Industrial Mobile Autonomy is the first autonomous mobile machinery certified under the EU Machinery Regulation. The first certified model is a Terberg terminal tractor, available from 20 January 2027.",
+   "ev": "",
+   "cos": [
+    "Oxa",
+    "Terberg",
+    "SHIFFT"
+   ],
+   "topics": [
+    "autonomous factory",
+    "aerospace"
+   ],
+   "src": [
+    {
+     "n": "Drives & Controls",
+     "u": "https://drivesncontrols.com/uk-claims-first-functional-safety-certification-for-physical-ai-machinery/?utm_source=rss&utm_medium=rss&utm_campaign=uk-claims-first-functional-safety-certification-for-physical-ai-machinery"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "1410400004ea",
    "d": "2026-12-07",
    "type": "launch",
@@ -7613,6 +8425,63 @@
     "crystal structure",
     "materials discovery"
    ]
+  },
+  {
+   "id": "a605daf3ac33",
+   "d": "2026-12-07",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "inspect",
+   "mat": "production",
+   "head": "Deloitte case study: manufacturer saved $20 million a year predicting defects",
+   "facts": "Machine learning predicted quality defects in real time on one production line, fed by a digital thread connecting engineering, production and quality data. Panelists argued that data architecture determines whether factory AI produces measurable results.",
+   "ev": "reported",
+   "cos": [
+    "Deloitte"
+   ],
+   "topics": [
+    "manufacturing",
+    "quality inspection",
+    "factory automation",
+    "PLM and engineering data"
+   ],
+   "src": [
+    {
+     "n": "IIoT World",
+     "u": "https://www.iiot-world.com/smart-manufacturing/factory-data-architecture-ai/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "36e430f69ebf",
+   "d": "2026-12-07",
+   "type": "launch",
+   "tier": "main",
+   "stage": "process",
+   "mat": "product",
+   "head": "Vericut releases Optimizer 3.0 NC program optimisation software with AI assistance",
+   "facts": "The update has a redesigned interface, a new control bar and built-in AI assistance opened with the F2 key. Vericut UK says it delivers measurable savings, but the announcement gave no figures or customer case studies.",
+   "ev": "company claim",
+   "cos": [
+    "Vericut"
+   ],
+   "topics": [
+    "manufacturing",
+    "CNC and CAM",
+    "process optimisation"
+   ],
+   "src": [
+    {
+     "n": "MTDCNC",
+     "u": "https://mtdcnc.com/news/vericut-cgtech-deutschland-gmbh/vericut-optimizer-3-0-targets-faster-nc-optimisation/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
   },
   {
    "id": "d365f01252f1",
@@ -7937,6 +8806,63 @@
    ]
   },
   {
+   "id": "b357e68cdd23",
+   "d": "2026-12-07",
+   "type": "article",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "How to adapt Boston Dynamics’ Spot for autonomous power substation inspection",
+   "facts": "Daniela Shchegelskaya wrote Python code to capture Boston Dynamics Spot's odometry for a proof-of-concept autonomous inspection of power substations for National Grid. The goal was autonomous inspection of up to one kilometer of substation terrain.",
+   "ev": "",
+   "cos": [
+    "Elimpus",
+    "National Grid",
+    "Boston Dynamics"
+   ],
+   "topics": [
+    "robot simulation",
+    "energy and utilities"
+   ],
+   "src": [
+    {
+     "n": "Plant Services",
+     "u": "https://www.plantservices.com/safety-and-security/electrical-hazard/article/55423255/how-to-adapt-boston-dynamics-spot-for-autonomous-power-substation-inspection"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "8439c44bf46e",
+   "d": "2026-12-07",
+   "type": "launch",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "HMS Previews On-Device Machine Learning for Anybus ONE",
+   "facts": "HMS Networks is developing Anybus ONE Device Intelligence, machine learning that runs on industrial devices. It uses signals such as current, speed, pressure and temperature to learn each unit's baseline and flag drift.",
+   "ev": "",
+   "cos": [
+    "HMS Networks"
+   ],
+   "topics": [
+    "manufacturing",
+    "predictive maintenance",
+    "industrial control and PLCs"
+   ],
+   "src": [
+    {
+     "n": "New Equipment Digest",
+     "u": "https://www.newequipment.com/product-news/software-computers/news/55423523/hms-industrial-networks-hms-previews-on-device-machine-learning-for-anybus-one"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "4af128b3d418",
    "d": "2026-12-06",
    "type": "paper",
@@ -7965,6 +8891,32 @@
     "chip verification",
     "PCB design"
    ]
+  },
+  {
+   "id": "fdddd8559ff6",
+   "d": "2026-12-06",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "endtoend",
+   "mat": "research",
+   "head": "Battle Robots game tests whether LLM agents can design and fight robots",
+   "facts": "In the physics-based game, agents assemble robots from components and write tactical instructions for simulated combat. A pilot with five LLM agents gives what the authors call preliminary evidence that agents can jointly design robots and develop control strategies.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "engineering benchmarks",
+    "robot simulation",
+    "generative design"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.09300"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
   },
   {
    "id": "cc63613ce808",
@@ -8076,6 +9028,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "CNC and CAM",
     "CAD agents"
    ]
@@ -8134,6 +9087,38 @@
     "AI progress and forecasting",
     "engineering benchmarks"
    ]
+  },
+  {
+   "id": "ce7422cc0c4a",
+   "d": "2026-12-05",
+   "type": "paper",
+   "tier": "main",
+   "stage": "sim",
+   "mat": "research",
+   "head": "ChemFlowAgent builds IDAES process simulations from text, solving 87.06% of 340 requests",
+   "facts": "The multi-agent workflow plans a machine-checkable process specification, then validates and debugs the code. On the authors' new ChemFlowBench it solved 296 cases, 25.59 percentage points more than mini-SWE-agent.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "chemical and process engineering",
+    "engineering benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.08634"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "ChemFlowBench",
+     "system": "ChemFlowAgent",
+     "value": 87.06,
+     "unit": "%"
+    }
+   ],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
   },
   {
    "id": "f97118a7efc2",
@@ -8212,12 +9197,21 @@
     {
      "n": "engineering.com",
      "u": "https://www.engineering.com/abb-launches-low-voltage-motor-with-built-in-intelligence/"
+    },
+    {
+     "n": "Drives & Controls",
+     "u": "https://drivesncontrols.com/worlds-first-motor-with-built-in-intelligence-could-halve-downtime/?utm_source=rss&utm_medium=rss&utm_campaign=worlds-first-motor-with-built-in-intelligence-could-halve-downtime"
+    },
+    {
+     "n": "Manufacturing Automation",
+     "u": "https://www.automationmag.com/abb-releases-intelleqt-motor/"
     }
    ],
    "scores": [],
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "predictive maintenance",
     "factory automation"
    ]
@@ -8286,6 +9280,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "PLM and engineering data"
    ]
@@ -8575,6 +9570,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "chemical and process engineering",
     "tool integrations and MCP"
    ]
@@ -8628,6 +9624,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "PLM and engineering data",
     "digital twins"
    ]
@@ -8656,6 +9653,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "additive manufacturing",
     "defence"
    ]
@@ -8731,6 +9729,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "engineering benchmarks"
    ]
@@ -9027,6 +10026,31 @@
    ]
   },
   {
+   "id": "0a2de8bc6260",
+   "d": "2026-12-03",
+   "type": "paper",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "OWA-LAD: Open-World Agentic Component Modeling for Training-Free Logical Anomaly Detection",
+   "facts": "Presents OWA-LAD, a training-free agentic framework that discovers components and masks for logical and structural anomaly detection on new products. It reports 90.52% mean image-level AUROC on VID-AD.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "quality inspection"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.04956"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "df9cbba7ee02",
    "d": "2026-12-02",
    "type": "launch",
@@ -9221,6 +10245,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "predictive maintenance"
    ]
@@ -9275,6 +10300,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation"
    ]
   },
@@ -9301,6 +10327,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "digital twins"
    ]
@@ -9356,6 +10383,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "physics surrogates",
     "factory automation",
     "robot simulation"
@@ -9487,6 +10515,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "physics surrogates",
     "aerospace",
     "finite element analysis"
@@ -9627,6 +10656,31 @@
     "robot manipulation",
     "AI progress and forecasting"
    ]
+  },
+  {
+   "id": "57a12c55753d",
+   "d": "2026-12-02",
+   "type": "paper",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "SelectIAD: An Expert-Inspired Agent for Task-Adaptive Model Selection in Industrial Anomaly Detection",
+   "facts": "Presents SelectIAD, an agent that selects an industrial anomaly detector for a task using a knowledge base and historical performance. The authors report a mean relative gain of 32.4% over the best agent baseline.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "quality inspection"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.03071"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
   },
   {
    "id": "c0a8ac5bbf9e",
@@ -9816,6 +10870,58 @@
    ]
   },
   {
+   "id": "fbf19180c66c",
+   "d": "2026-12-01",
+   "type": "launch",
+   "tier": "main",
+   "stage": "production",
+   "mat": "product",
+   "head": "Eaton launches Motor Analytics software to predict motor and pump issues",
+   "facts": "It combines Motor Current Signature Analysis with machine learning on existing electrical data. Eaton says it predicts issues up to 30% earlier and 25% more accurately than currently available sensing solutions, as part of its Brightlayer suite.",
+   "ev": "company claim",
+   "cos": [
+    "Eaton"
+   ],
+   "topics": [
+    "manufacturing",
+    "predictive maintenance"
+   ],
+   "src": [
+    {
+     "n": "Plant Engineering",
+     "u": "https://www.plantengineering.com/new-eaton-motor-analytics-software-helps-predict-motor-and-pump-issues-up-to-30-earlier-and-improve-energy-efficiency/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "52cbbc4591e4",
+   "d": "2026-12-01",
+   "type": "paper",
+   "tier": "main",
+   "stage": "production",
+   "mat": "research",
+   "head": "COMPASS agents commission real superconducting linac, tuning ten cavities in under an hour",
+   "facts": "The multi-agent framework adds deterministic checks before tool execution. On the HIAF linac, the ten-cavity phase commissioning took 59 min 58 s without human intervention; in fault-injection experiments, no hazardous actions were executed.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "autonomous engineer",
+    "process optimisation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.01675"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "db4693db4a20",
    "d": "2026-12-01",
    "type": "company",
@@ -9872,6 +10978,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "semiconductor manufacturing",
     "humanoid robots"
    ]
@@ -9894,12 +11001,17 @@
     {
      "n": "Metrology News",
      "u": "https://metrology.news/ai-vision-guidance-moves-onto-ur-robot-controller/"
+    },
+    {
+     "n": "Drives & Controls",
+     "u": "https://drivesncontrols.com/3d-vision-running-on-cobot-controller-avoids-pcs-and-the-need-to-retool/?utm_source=rss&utm_medium=rss&utm_campaign=3d-vision-running-on-cobot-controller-avoids-pcs-and-the-need-to-retool"
     }
    ],
    "scores": [],
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "robot programming",
     "quality inspection"
    ]
@@ -9962,6 +11074,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "humanoid robots",
     "robot simulation",
     "factory automation"
@@ -9998,6 +11111,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "materials discovery",
     "design optimisation"
@@ -10224,6 +11338,31 @@
    ]
   },
   {
+   "id": "631304f1d62d",
+   "d": "2026-12-01",
+   "type": "paper",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "SF-DST: Adapting Vision-Language Models for Anomaly Detection via Asymmetric Modulation and A-LoRA",
+   "facts": "Proposes SF-DST, a vision-language model adaptation for industrial anomaly detection using a spatial-frequency transformer and A-LoRA. The authors say it achieves the best VisA image-level AUROC among protocol-matched methods.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "quality inspection"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.01552"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "76954819e5b7",
    "d": "2026-11-30",
    "type": "deployment",
@@ -10365,6 +11504,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "engineering benchmarks",
     "robot manipulation",
     "robotic assembly"
@@ -10450,6 +11590,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "tool integrations and MCP",
     "additive manufacturing"
    ]
@@ -10528,6 +11669,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "autonomous factory",
     "quality inspection",
     "tool integrations and MCP"
@@ -10558,6 +11700,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "welding",
     "design optimisation"
    ]
@@ -10717,6 +11860,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "welding",
     "robot programming",
     "additive manufacturing"
@@ -10885,6 +12029,31 @@
    ]
   },
   {
+   "id": "43e876e8262a",
+   "d": "2026-11-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis",
+   "facts": "Authors compare a CNN, MOMENT foundation model, an LLM and a bridge model for broken-rotor-bar diagnosis from motor current. The LoRA-adapted bridge reaches 0.82 accuracy on unseen loads, matching the CNN; extrapolating from high to low load fails for every method (0.22-0.40).",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "predictive maintenance"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.39203"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "d5f3c0dcf891",
    "d": "2026-11-28",
    "type": "paper",
@@ -11000,6 +12169,35 @@
    ]
   },
   {
+   "id": "4a0db9325da1",
+   "d": "2026-11-27",
+   "type": "launch",
+   "tier": "main",
+   "stage": "production",
+   "mat": "product",
+   "head": "Schneider Electric links its open software-defined automation platform to AWS",
+   "facts": "Unveiled at SPS 2026, it runs through EcoStruxure Automation Expert and separates control software from hardware. Schneider says it speeds AI and analytics deployment while keeping time-critical control local, and reduces the need for gateways and protocol converters.",
+   "ev": "company claim",
+   "cos": [
+    "Schneider Electric",
+    "AWS"
+   ],
+   "topics": [
+    "manufacturing",
+    "industrial control and PLCs",
+    "factory automation"
+   ],
+   "src": [
+    {
+     "n": "Drives & Controls",
+     "u": "https://drivesncontrols.com/schneider-links-open-sda-to-aws-allowing-manufacturers-to-scale-faster/?utm_source=rss&utm_medium=rss&utm_campaign=schneider-links-open-sda-to-aws-allowing-manufacturers-to-scale-faster"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "a6d0a793bd9a",
    "d": "2026-11-27",
    "type": "paper",
@@ -11046,6 +12244,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "autonomous factory",
     "PLM and engineering data"
    ]
@@ -11177,6 +12376,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "predictive maintenance"
    ]
   },
@@ -11203,6 +12403,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "quality inspection",
     "factory automation"
    ]
@@ -11419,6 +12620,35 @@
    ]
   },
   {
+   "id": "f895f3a21ddd",
+   "d": "2026-11-26",
+   "type": "company",
+   "tier": "also",
+   "stage": "production",
+   "mat": "product",
+   "head": "Kawasaki and Beckhoff sign MOU",
+   "facts": "Kawasaki Heavy Industries and Beckhoff Automation signed an MOU at SPS 2026 to explore PC-based control, EtherCAT and TwinCAT for next-generation open robot control systems. The companies say the aim is greater freedom in choosing hardware and software.",
+   "ev": "",
+   "cos": [
+    "Kawasaki Heavy Industries",
+    "Beckhoff Automation"
+   ],
+   "topics": [
+    "manufacturing",
+    "industrial control and PLCs",
+    "robot programming"
+   ],
+   "src": [
+    {
+     "n": "Manufacturing Automation",
+     "u": "https://www.automationmag.com/kawasaki-and-beckhoff-sign-mou/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "21f26bed8dbf",
    "d": "2026-11-25",
    "type": "launch",
@@ -11435,12 +12665,17 @@
     {
      "n": "engineering.com",
      "u": "https://www.engineering.com/siemens-expands-eigen-ai-agent-into-process-industries/"
+    },
+    {
+     "n": "Drives & Controls",
+     "u": "https://drivesncontrols.com/siemens-says-ai-agent-for-process-sector-performs-tasks-up-to-60-faster/?utm_source=rss&utm_medium=rss&utm_campaign=siemens-says-ai-agent-for-process-sector-performs-tasks-up-to-60-faster"
     }
    ],
    "scores": [],
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "autonomous engineer",
     "factory automation"
    ]
@@ -11664,6 +12899,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "autonomous factory",
     "CNC and CAM",
     "robot manipulation"
@@ -11693,6 +12929,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "additive manufacturing",
     "manufacturability and quoting"
    ]
@@ -11820,6 +13057,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "quality inspection",
     "CAD agents"
    ]
@@ -11870,6 +13108,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "predictive maintenance",
     "CNC and CAM"
    ]
@@ -12214,6 +13453,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "additive manufacturing",
     "finite element analysis",
     "autonomous engineer"
@@ -12271,6 +13511,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "factory automation",
     "robotic assembly"
    ]
@@ -12432,6 +13673,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "robotic assembly",
     "robot programming"
    ]
@@ -12659,6 +13901,60 @@
    ]
   },
   {
+   "id": "c24d79ff1660",
+   "d": "2026-11-24",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "production",
+   "mat": "production",
+   "head": "AI agent-assisted documentation at Fortress Anchors develops standardized work processes",
+   "facts": "Fortress Anchors, a family-owned aluminum boat anchor maker, used SenseiLab's AI-assisted system to capture employee knowledge from phones and convert it into standardized operating procedures. The aim was to keep machine setup knowledge from being lost when staff leave.",
+   "ev": "",
+   "cos": [
+    "Fortress Anchors",
+    "SenseiLab"
+   ],
+   "topics": [
+    "manufacturing",
+    "shop-floor assistants",
+    "PLM and engineering data"
+   ],
+   "src": [
+    {
+     "n": "Plant Services",
+     "u": "https://www.plantservices.com/department/what-works/article/55420548/ai-agent-assisted-documentation-at-fortress-anchors-develops-standardized-work-processes-alongside-operators"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "08ac1c5f06d0",
+   "d": "2026-11-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "process",
+   "mat": "research",
+   "head": "Real Package, Wrong Controller: Static Auditing of Vendor--Protocol Mismatches in LLM-Generated PLC Code",
+   "facts": "Authors present Proteus-OT, a static verifier that flags LLM-generated PLC Python scripts whose imported vendor library does not match the declared protocol target. Across 883 generated scripts, 20.4% carry an import-level mismatch, falling to 14.2% under stricter conditions.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "industrial control and PLCs"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.33227"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "a3ad8f115795",
    "d": "2026-11-23",
    "type": "launch",
@@ -12753,6 +14049,35 @@
    ]
   },
   {
+   "id": "421e83793313",
+   "d": "2026-11-23",
+   "type": "launch",
+   "tier": "main",
+   "stage": "endtoend",
+   "mat": "product",
+   "head": "Anthropic releases Claude for Manufacturing plug-in with 17 preconfigured skills",
+   "facts": "The skills help quote jobs, investigate failed inspections, diagnose stopped machines and source suppliers, using a manufacturer's own records, with human review before work goes out. They do not operate equipment, though Anthropic is working on that possibility.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "manufacturing",
+    "shop-floor assistants",
+    "manufacturability and quoting",
+    "tool integrations and MCP"
+   ],
+   "src": [
+    {
+     "n": "Drives & Controls",
+     "u": "https://drivesncontrols.com/anthropic-releases-17-manufacturing-skills-for-its-claude-ai-assistant/?utm_source=rss&utm_medium=rss&utm_campaign=anthropic-releases-17-manufacturing-skills-for-its-claude-ai-assistant"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "a241c2b6359c",
    "d": "2026-11-23",
    "type": "company",
@@ -12777,6 +14102,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "PLM and engineering data",
     "factory automation",
     "digital twins"
@@ -12808,6 +14134,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "chemical and process engineering",
     "manufacturability and quoting",
     "BIM and building design"
@@ -12946,6 +14273,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "engineering benchmarks",
     "factory automation",
     "PLM and engineering data"
@@ -13197,6 +14525,7 @@
    "sig": {},
    "r": "2026-12-22T09:35:41Z",
    "topics": [
+    "manufacturing",
     "additive manufacturing",
     "autonomous factory",
     "tool integrations and MCP"
@@ -13262,6 +14591,32 @@
    ]
   },
   {
+   "id": "ce5412e74ceb",
+   "d": "2026-11-22",
+   "type": "paper",
+   "tier": "main",
+   "stage": "materials",
+   "mat": "research",
+   "head": "LLM agents run a commercial nanoindenter autonomously through its operator software",
+   "facts": "Agents plan indentations from a plain-English objective, while a deterministic rule engine decides whether to continue. In a three-hour run, blind to composition, they found an Fe-rich steel particle measuring 4.3 GPa hardness and 189 GPa modulus.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "materials discovery",
+    "metrology",
+    "metals and alloys"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.11787"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
+  },
+  {
    "id": "3eb500e70291",
    "d": "2026-11-22",
    "type": "paper",
@@ -13285,6 +14640,32 @@
     "RTL and Verilog",
     "chip verification"
    ]
+  },
+  {
+   "id": "5a13eb4b9a2c",
+   "d": "2026-11-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "Inspect Before You Decide: Evidence-Guided Visual Search for Industrial Anomaly Detection",
+   "facts": "EVAD is an evidence-guided visual search framework that lets multimodal LLMs inspect industrial images. It uses Monte Carlo Tree Search with semantic refinement and spatial expansion to gather fine-grained evidence, and the authors report state-of-the-art performance in most evaluated settings.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "quality inspection",
+    "image-to-3D"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2611.29551"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-22T09:35:41Z"
   },
   {
    "id": "8d84f927da02",
@@ -13567,6 +14948,118 @@
    "code": "VNTB"
   },
   {
+   "name": "Manufacturing Tomorrow",
+   "code": "MFGT"
+  },
+  {
+   "name": "Manufacturing.net",
+   "code": "MNET"
+  },
+  {
+   "name": "Smart Industry",
+   "code": "SMIN"
+  },
+  {
+   "name": "Automation World",
+   "code": "AUTW"
+  },
+  {
+   "name": "Control Global",
+   "code": "CGLB"
+  },
+  {
+   "name": "Control Design",
+   "code": "CDSN"
+  },
+  {
+   "name": "Plant Engineering",
+   "code": "PLEN"
+  },
+  {
+   "name": "Plant Services",
+   "code": "PLSV"
+  },
+  {
+   "name": "New Equipment Digest",
+   "code": "NEQD"
+  },
+  {
+   "name": "IIoT World",
+   "code": "IIOT"
+  },
+  {
+   "name": "Vision Systems Design",
+   "code": "VSYS"
+  },
+  {
+   "name": "MTDCNC",
+   "code": "MTDC"
+  },
+  {
+   "name": "American Machinist",
+   "code": "AMMA"
+  },
+  {
+   "name": "Foundry",
+   "code": "FNDR"
+  },
+  {
+   "name": "EMSNow",
+   "code": "EMSN"
+  },
+  {
+   "name": "Drives & Controls",
+   "code": "DRVC"
+  },
+  {
+   "name": "Canadian Manufacturing",
+   "code": "CNMF"
+  },
+  {
+   "name": "Manufacturing Automation",
+   "code": "MFAU"
+  },
+  {
+   "name": "MIT News",
+   "code": "MITN"
+  },
+  {
+   "name": "NIST",
+   "code": "NIST"
+  },
+  {
+   "name": "The Manufacturer",
+   "code": "TMFR"
+  },
+  {
+   "name": "The Fabricator",
+   "code": "FABR"
+  },
+  {
+   "name": "Modern Machine Shop",
+   "code": "MMSH"
+  },
+  {
+   "name": "A3 Automate",
+   "code": "A3AU"
+  },
+  {
+   "name": "Automation.com",
+   "code": "ATMC"
+  },
+  {
+   "name": "Manufacturing Management",
+   "code": "MFMG"
+  },
+  {
+   "name": "Automotive Manufacturing Solutions",
+   "code": "AMSO"
+  },
+  {
+   "name": "Aerospace Manufacturing and Design",
+   "code": "AMDN"
+  },
+  {
    "name": "TechCrunch",
    "code": "TCRN"
   },
@@ -13749,6 +15242,10 @@
   {
    "name": "Company sites",
    "code": "CORP"
+  },
+  {
+   "name": "Manufacturing company sites",
+   "code": "MFGC"
   }
  ]
 }

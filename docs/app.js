@@ -11,6 +11,7 @@ const cap = s => s && s[0].toUpperCase() + s.slice(1);
 
 let D = {}, CH = { series: [] }, codes = {}, list = [], over = [], local = false, busy = "", page = "home", S = null;
 const states = {}, SITE = $("h1").textContent, every = () => IDS.flatMap(f => D[f].items), laws = () => page === "safety" && S.scope === "laws";
+const scopes = f => f === "safety" ? { news: "News", laws: "Laws" } : FIELDS[f]?.tag ? { [FIELDS[f].tag]: cap(FIELDS[f].tag) } : {}; // parts of a field with their own button and address
 const major = i => i.major ?? (i.tier === "main" && (i.src.length > 1 || i.sig.hn >= 150 || i.amt >= 100)); // two or more outlets, 150 Hacker News points or a $100M round
 const nameOf = f => f === "major" ? "Major news" : FIELDS[f].name, low = s => s.toLowerCase().replace(/\bai\b/g, "AI");
 const isoToday = () => { const n = new Date(); return `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`; };
@@ -32,7 +33,7 @@ const signal = i => [i.sig?.hn && `${i.sig.hn} Hacker News points`, i.sig?.likes
 const kind = i => laws() ? i.status : i.type, area = i => page === "major" ? i.f : laws() ? i.place : i.stage;
 function pool() {
   if (page === "major") return S.q || S.tag ? every() : every().filter(i => major(i) && !i.twin && i.type !== "law"); // searching here covers every field
-  const l = D[page].items; return S.scope === "all" ? l : l.filter(i => (i.type === "law") === (S.scope === "laws"));
+  const l = D[page].items; return S.scope === "all" ? l : S.scope === FIELDS[page].tag ? l.filter(i => i.topics.includes(S.scope)) : l.filter(i => (i.type === "law") === (S.scope === "laws"));
 }
 function items(anyType) {
   const law = laws(), cut = +S.per ? daysAgo(S.per) : "", q = S.q.toLowerCase().split(/\s+/).filter(Boolean), order = Object.keys(STATUS), next = i => nextDate(i)?.d || "9";
@@ -170,10 +171,10 @@ function render() {
   const press = (on, fn, ...t) => h("button", { "aria-pressed": String(on), onclick: () => { fn(); go(); } }, ...t), law = laws(), all = page === "major";
   const some = items(true), kinds = law ? Object.entries(STATUS) : Object.entries(TYPES).map(([k, t]) => [k, t[2]]);
   const areas = all ? IDS.map(f => [f, FIELDS[f].name]) : law ? [...new Set(pool().map(i => i.place))].sort().map(p => [p, p]) : Object.entries(FIELDS[page].areas);
-  const scope = [["all", "Everything"], ["news", "News"], ["laws", "Laws"]].map(([k, n]) => h("button", { "aria-pressed": String(S.scope === k), onclick: () => location.hash = k === "all" ? page : `${page}/${k}` }, n));
+  const parts = Object.entries(scopes(page)), scope = (parts.length > 1 ? [["all", "Everything"], ...parts] : parts).map(([k, n]) => h("button", { "aria-pressed": String(S.scope === k), onclick: () => location.hash = k === "all" || (S.scope === k && parts.length < 2) ? page : `${page}/${k}` }, n)); // a single part is a button that turns on and off
   const periods = PERIODS.filter(([k]) => k !== "last" || (!all && D[page].refreshes.length)), what = all ? "All fields" : law ? "All places" : `All ${FIELDS[page].area.toLowerCase()}s`;
   if ($("#q").value !== S.q) $("#q").value = S.q; $("#q").placeholder = all ? "Search all fields  /" : `Search ${low(nameOf(page))}  /`;
-  $("#filters").replaceChildren(...[page === "safety" && h("div", { class: "scope", role: "group", "aria-label": "Show" }, scope), !law && h("div", { class: "seg" }, periods.map(([k, n]) => press(S.per === k, () => S.per = k, n))),
+  $("#filters").replaceChildren(...[scope.length > 0 && h("div", { class: "scope", role: "group", "aria-label": "Show" }, scope), !law && h("div", { class: "seg" }, periods.map(([k, n]) => press(S.per === k, () => S.per = k, n))),
     h("div", { class: "seg" }, press(!S.type, () => S.type = "", `${law ? "All" : "All types"} ${some.length}`), kinds.map(([k, n]) => [k, n, some.filter(i => kind(i) === k).length]).filter(([k, , c]) => c || S.type === k).map(([k, n, c]) => press(S.type === k, () => S.type = k, `${n} ${c}`))),
     h("select", { "aria-label": what, onchange: e => { S.area = e.target.value; go(); } }, h("option", { value: "" }, what), areas.map(([k, n]) => h("option", { value: k, selected: S.area === k }, n))),
     !law && !all && h("div", { class: "seg" }, press(S.also, () => S.also = !S.also, "Minor items")),
@@ -211,8 +212,9 @@ function route() {
   document.body.dataset.page = page; document.documentElement.style.setProperty("--acc", known ? `var(--c-${f})` : "var(--brand)"); document.title = known ? `${nameOf(f)} | ${SITE}` : SITE; hideTip();
   $("#tabs").replaceChildren(...["major", ...IDS].map(x => h("a", { href: "#" + x, style: `--acc:var(--c-${x})`, "aria-current": x === f && "page" }, nameOf(x)))); const a = $("#tabs [aria-current]"); if (a) $("#tabs").scrollLeft = a.offsetLeft - (innerWidth - a.offsetWidth) / 2;
   if (!known) { scrollTo(0, 0); return fitHome(); }
-  S = states[f] ||= fresh(f); over = []; const scope = f === "safety" && ["news", "laws"].includes(sub) ? sub : "all";
+  S = states[f] ||= fresh(f); over = []; const scope = Object.keys(scopes(f)).includes(sub) ? sub : "all";
   if (S.scope !== scope) Object.assign(S, { scope, type: "", area: "", sel: 0 });
+  if (S.per === "last" && scope !== "all" && !laws() && !pool().some(i => i.r === D[f].refreshes[0].at)) S.per = "7"; // the last refresh found nothing for this part
   $("#pane").classList.remove("open"); status(); drawTick(); render(); $("#rows").scrollTop = 0; $("#r" + S.sel)?.scrollIntoView({ block: "nearest" }); if (innerWidth <= 900 && !S.sel) scrollTo(0, 0);
 }
 const listed = () => page !== "home";

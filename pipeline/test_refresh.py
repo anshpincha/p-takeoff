@@ -14,6 +14,26 @@ def e(headline="", facts="", **k):
 
 
 class Checks(unittest.TestCase):
+    def test_manufacturing_tag_is_asked_in_engineering_only_and_added_to_the_topics(self):
+        self.assertIn("manufacturing", R.tags("engineering"))
+        self.assertIn("manufacturing: true if", R.labels("engineering"))
+        self.assertNotIn("manufacturing", R.S.TOPICS)  # only the question decides it
+        yes, no = (R.finish([c("A tool")], e("A tool", "It cuts.", topics=["welding", "CNC and CAM", "metrology"], manufacturing=m))[0]["topics"] for m in (True, False))
+        self.assertEqual((yes, no), (["manufacturing", "welding", "CNC and CAM", "metrology"], ["welding", "CNC and CAM", "metrology"]))
+        R.use(R.sources_fields)
+        try:
+            self.assertNotIn("manufacturing", R.tags("robotics"))
+            self.assertNotIn("manufacturing: true", R.labels("robotics"))
+        finally:
+            R.use(R.sources)
+        page = (R.ROOT / "docs" / "fields.js").read_text()
+        self.assertIn(f'tag: "{R.sources.FIELDS["engineering"]["tag"]["name"]}"', page)
+
+    def test_serial_predictions_and_year_reviews_in_the_trade_press_are_dropped(self):
+        for bad in ("Crystal Ball 2027: Why enterprise AI will demand a chief governance officer", "2026 spotlight #6: Honeywell, Nvidia chart new path for industrial autonomy"):
+            self.assertFalse(R.passes(c(bad), "ai"), bad)
+        self.assertTrue(R.passes(c("Siemens says AI agent for process sector can perform tasks 60% faster"), "ai"))
+
     def test_wrong_number_in_a_fact_is_removed_and_the_rest_kept(self):
         it, cut = R.finish([c("A tool", "It scored 60.3% on 50 tasks.")], e("Tool scores 60.3%", "It ran 50 tasks. It beat rivals by 12.5 points."))
         self.assertEqual((it["head"], it["facts"], cut), ("Tool scores 60.3%", "It ran 50 tasks.", 1))

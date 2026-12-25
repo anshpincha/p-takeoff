@@ -20,7 +20,7 @@ function drawHome(heads) { // heads = the latest headlines of each field
   show(was); document.fonts.load('400 17px "Hanken Grotesk"').then(fitHome);
 }
 function fitHome() { // show only the headlines that fit whole
-  const box = $("#home .heads"), l = box?.querySelector(".lit"); if (!l) return;
+  const box = document.querySelector("#home .heads"), l = box?.querySelector(".lit"); if (!l) return;
   const rows = [...l.children]; rows.forEach(r => r.hidden = false); rows.map(r => r.offsetTop + r.offsetHeight > box.clientHeight).forEach((over, n) => rows[n].hidden = over);
 }
 addEventListener("resize", fitHome);

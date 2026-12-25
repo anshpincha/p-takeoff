@@ -1,6 +1,23 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-25T06:52:28Z",
+   "since": "2026-12-24T06:44:46Z",
+   "added": 19,
+   "merged": 0,
+   "headlines": 129,
+   "secs": 73,
+   "cut": 0,
+   "failed": [
+    "Nature Machine Intelligence",
+    "Communications Engineering",
+    "npj Computational Materials"
+   ],
+   "tokens": 340890,
+   "searches": 12,
+   "list_cost": 0.25
+  },
+  {
    "at": "2026-12-24T06:44:46Z",
    "since": "2026-12-23T04:54:15Z",
    "added": 23,
@@ -55,6 +72,32 @@
  ],
  "items": [
   {
+   "id": "fa39968a344f",
+   "d": "2026-12-25",
+   "type": "company",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "product",
+   "head": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
+   "facts": "MiniMax says it will collaborate with four domestic electronic design automation software firms to enhance their software with AI. The move follows China's push to accelerate its chipmaking amid possible stricter US export controls.",
+   "ev": "",
+   "cos": [
+    "MiniMax"
+   ],
+   "topics": [
+    "chip layout"
+   ],
+   "src": [
+    {
+     "n": "SiliconANGLE",
+     "u": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
    "id": "68410f1a9a0e",
    "d": "2026-12-24",
    "type": "company",
@@ -84,6 +127,86 @@
    "r": "2026-12-24T06:44:46Z"
   },
   {
+   "id": "e861c0ddb276",
+   "d": "2026-12-24",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "cad",
+   "mat": "research",
+   "head": "CADFlow benchmark tests AI agents on 130 CAD assignments; top score 71.93",
+   "facts": "Assignments span five domains, including mechanical design, architecture and PCB design, in native CAD environments. Across twelve frontier models, the strongest agent reached 71.93 out of 100 and most scored below 50, the authors report.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "engineering benchmarks",
+    "CAD agents",
+    "PCB design"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.41332"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 4
+   },
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "6b06d85b604a",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "main",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "Researchers report autonomous AI scientist for ellipsometry, tested on 118 real samples",
+   "facts": "The closed-loop system uses a large language model and one million digital twins to choose measurement conditions and optical models. The authors report expert-level pass rates, halved analysis time and better results than less experienced human analysts.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "metrology",
+    "digital twins",
+    "materials discovery"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40791"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "1337a04f59a7",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "main",
+   "stage": "sim",
+   "mat": "research",
+   "head": "Geo2FEA agent repairs and meshes 84 of 100 problem Thingi10K models",
+   "facts": "The language-model framework repairs, defeatures and meshes CAD models, polygon meshes and assemblies from natural-language requests. The authors report watertight, edge-manifold, object-preserving surfaces for 35 of 41 faulty models; the 84 Thingi10K models could not be meshed by Gmsh without repair.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "finite element analysis",
+    "B-rep and geometry",
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40126"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
    "id": "d6c8a1accf4a",
    "d": "2026-12-24",
    "type": "launch",
@@ -106,6 +229,266 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "fee3bf419cde",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "research",
+   "head": "Machine learning for analog IC design: a label-free neural operator trained on electrostatic energy",
+   "facts": "A label-free neural operator trained on electrostatic energy predicts parasitic capacitance for analog IC layouts. On CapBench (SkyWater 130 nm, NanGate 45 nm), it reports about 0.9% total-capacitance error, versus 1.75% to 3.86% for supervised models.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "chip layout",
+    "physics surrogates"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.41230"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "acc529063fde",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "materials",
+   "mat": "research",
+   "head": "DAIMON: label-free transfer learning for interatomic potentials and electronic couplings across chemical spaces",
+   "facts": "DAIMON is a domain-adaptation framework that learns molecular representations generalising to unseen molecules. The authors report that it cuts the energy errors of the unadapted MACE baseline on unseen molecules by up to an order of magnitude.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "materials discovery"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.41086"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "49e2c5165223",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "concept",
+   "mat": "research",
+   "head": "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design",
+   "facts": "An LLM multi-agent framework uses a house of quality and a knowledge graph to derive aircraft design variables from stakeholder requirements. It reports a 9.6% median prediction error on in-distribution aircraft and 43% on unmanned aircraft, versus 102% for a data-driven method.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "requirements and systems engineering",
+    "aerospace"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40937"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "4e2c4c3d9269",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "Geometry Conditioning in Neural Operators through Representation Alignment",
+   "facts": "GEAR is a lightweight regularisation method that aligns neural operator representations with geometry-defined relations during training. The authors report consistent predictive improvements across several operator architectures and simulation datasets with varying geometries.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "physics surrogates"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40622"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "22c4a6d969cd",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "research",
+   "head": "HiVa-GRPO: Calibrated Hints and Harder Variants for Reinforcement Learning of Verilog Generation",
+   "facts": "HiVa-GRPO adds hinted easier problems and calibrated harder Verilog variants to GRPO training. Applied to CodeV-R1 with 600 training problems, it reaches 71.3% pass@1 on VerilogEval v2 and 71.2% on RTLLM v2, which the authors call a new state of the art among 7B Verilog models.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "RTL and Verilog"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40506"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "d88bd26260a4",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "research",
+   "head": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+   "facts": "JunctionAgent has a CAD agent review its model junction by junction, using a training-free tool that compares each junction with the scan. On 112 thin-walled test parts, the authors report 65% fewer junction errors than a frontier coding agent (615 to 217).",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "CAD agents",
+    "scan-to-CAD"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40423"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "6ca34013d70b",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "MoRA-World: A World Robots Can Practice In",
+   "facts": "MoRA-World is a hybrid neural simulator that pairs video generation with 3D guidance, built on a MiniMax H3 video model. It runs live VR teleoperation at 24 fps, and the authors report real-robot success rising from 18% in their OMP policy-learning tests.",
+   "ev": "preprint",
+   "cos": [
+    "MiniMax"
+   ],
+   "topics": [
+    "world models",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.40964"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 14
+   },
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "aa52ec15a10a",
+   "d": "2026-12-24",
+   "type": "launch",
+   "tier": "also",
+   "stage": "process",
+   "mat": "product",
+   "head": "OpenNest 2.109.3 release",
+   "facts": "OpenNest 2.109.3 is a release of a 2D nesting engine written in C++, with APIs for Python (compas_nest), .NET, Rhino/Grasshopper and an MCP server for AI assistants. The post links to the GitHub repository and docs.",
+   "ev": "",
+   "cos": [
+    "McNeel"
+   ],
+   "topics": [
+    "CAD agents",
+    "tool integrations and MCP",
+    "CNC and CAM"
+   ],
+   "src": [
+    {
+     "n": "McNeel Forum",
+     "u": "https://discourse.mcneel.com/t/opennest-2-109-3-release/226165"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "5adf1fcac274",
+   "d": "2026-12-24",
+   "type": "post",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "product",
+   "head": "89 skills for AI in Rhino 9 and 8, and I need ten people on Windows",
+   "facts": "A film art director says he built a Temple of Mars Ultor model in Rhino 9 with Claude via McNeel's MCP, and has packaged 89 AI skills for Rhino. He asks for ten Windows testers and sells the pack at $89 until 1 March.",
+   "ev": "",
+   "cos": [
+    "McNeel"
+   ],
+   "topics": [
+    "CAD agents",
+    "tool integrations and MCP",
+    "BIM and building design"
+   ],
+   "src": [
+    {
+     "n": "McNeel Forum",
+     "u": "https://discourse.mcneel.com/t/89-skills-for-ai-in-rhino-9-and-8-and-i-need-ten-people-on-windows/226160"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "bf04985017a4",
+   "d": "2026-12-24",
+   "type": "launch",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "product",
+   "head": "[New Workbench] MaxFCAgent: AI agent chat with typed tools, no generated code (beta, Windows/macOS testers wanted)",
+   "facts": "MaxFCAgent is a beta FreeCAD workbench where an AI agent chat panel uses more than 380 typed tools rather than model-generated code. The author says it has only been tested on Linux and asks for Windows and macOS testers.",
+   "ev": "",
+   "cos": [
+    "MaxFCAgent"
+   ],
+   "topics": [
+    "CAD agents",
+    "tool integrations and MCP",
+    "finite element analysis"
+   ],
+   "src": [
+    {
+     "n": "FreeCAD Forum",
+     "u": "https://forum.freecad.org/t/new-workbench-maxfcagent-ai-agent-chat-with-typed-tools-no-generated-code-beta-windows-macos-testers-wanted/110364"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
   },
   {
    "id": "2927d3edbd25",
@@ -209,6 +592,32 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "d9137cc37635",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "main",
+   "stage": "production",
+   "mat": "research",
+   "head": "Virtual Hand method reaches 90.8% success on real precision insertion tasks",
+   "facts": "It uses a digital twin to make any grasp look familiar to sim-trained vision-language-action policies, without retraining. The authors report 90.8% success over 120 episodes on two real tasks with 2.5 mm radial clearance.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "robotic assembly",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40013"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
   },
   {
    "id": "891fcde1993f",
@@ -479,6 +888,83 @@
     "up": 1
    },
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "c8d2244a4c16",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing",
+   "facts": "BudgetMix uses a surrogate model to allocate each hill-climbing step's data-collection budget across demonstration sources under per-step cost limits. It is tested in five simulated settings and on a physical Unitree G1 humanoid with behavioural cloning, diffusion and VLA policies.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot training data",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.39999"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "2e70f9f220b2",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "research",
+   "head": "Semantically aligned fault diagnosis from PFMEA to sensor observations",
+   "facts": "SAFD uses an LLM-based agent to match PFMEA failure hypotheses to clusters of sensor data, giving matched, ghost and silent diagnostic states. It is validated on a public bearing-fault benchmark and a live industrial laser-welding process.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "quality inspection",
+    "welding"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40341"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "afeb376803f5",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+   "facts": "A bottom-up autoregressive framework generates sim-ready articulated 3D assets by modelling geometric parts and kinematic links as connected levels. The authors report state-of-the-art geometric fidelity, articulation accuracy and simulation executability, with policies trained on generated assets transferring to real objects.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot simulation",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.39800"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 7
+   },
+   "r": "2026-12-25T06:52:28Z"
   },
   {
    "id": "7c8ec02c6b1c",
@@ -4254,6 +4740,34 @@
     "CAD agents",
     "metrology"
    ]
+  },
+  {
+   "id": "aa63f18ad1b9",
+   "d": "2026-12-15",
+   "type": "post",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "product",
+   "head": "Silvaco (@SilvacoGroup): AI agents are coming to Silvaco FTCO™. They handle simulation setup checks, inverse design, and trade-off analysis, so you…",
+   "facts": "Silvaco says AI agents are coming to its FTCO platform, handling simulation setup checks, inverse design and trade-off analysis. A live demo is planned at IEDM2026, Booth 16.",
+   "ev": "",
+   "cos": [
+    "Silvaco"
+   ],
+   "topics": [
+    "semiconductor manufacturing",
+    "design optimisation",
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "X",
+     "u": "https://x.com/SilvacoGroup/status/2132903912600743964"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
   },
   {
    "id": "f252ea70af60",

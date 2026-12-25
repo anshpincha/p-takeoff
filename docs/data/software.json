@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-25T06:52:28Z",
+   "since": "2026-12-24T06:44:46Z",
+   "added": 2,
+   "merged": 0,
+   "headlines": 37,
+   "secs": 109,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-24T06:44:46Z",
    "since": "2026-12-23T04:54:15Z",
    "added": 8,
@@ -32,6 +42,63 @@
   }
  ],
  "items": [
+  {
+   "id": "6fa9a539d6b7",
+   "d": "2026-12-24",
+   "type": "article",
+   "tier": "main",
+   "stage": "work",
+   "mat": "production",
+   "head": "Stack Overflow survey: AI agent use at work rose from 31% to 59%",
+   "facts": "Stack Overflow says its late-April pulse survey of 1,100 respondents found 63% of technologists rarely or never let agents run entirely on autopilot, and 68% prefer single-agent setups over multi-agent configurations.",
+   "ev": "company claim",
+   "cos": [
+    "Stack Overflow"
+   ],
+   "topics": [
+    "coding agents",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "Stack Overflow",
+     "u": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "256f4410b011",
+   "d": "2026-12-24",
+   "type": "launch",
+   "tier": "also",
+   "stage": "models",
+   "mat": "product",
+   "head": "Tiiny releases open-source OpenFrogNano-4B coding agent, reports 61.33% on SWE-bench Verified",
+   "facts": "Tiiny releases OpenFrogNano-4B, an open-source 4-billion-parameter coding agent built on Qwen3.5-4, along with its training pipeline, 794-task dataset and codebase under Apache-2.0. Tiiny reports 61.33% avg@3 on SWE-bench Verified, up from 40.73% for the base model.",
+   "ev": "",
+   "cos": [
+    "Tiiny",
+    "Microsoft"
+   ],
+   "topics": [
+    "coding agents",
+    "code models",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
   {
    "id": "ce76716df546",
    "d": "2026-12-23",

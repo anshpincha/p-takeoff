@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-25T06:52:28Z",
+   "since": "2026-12-24T06:44:46Z",
+   "added": 2,
+   "merged": 0,
+   "headlines": 37,
+   "secs": 109,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-24T06:44:46Z",
    "since": "2026-12-23T04:54:15Z",
    "added": 2,
@@ -32,6 +42,60 @@
   }
  ],
  "items": [
+  {
+   "id": "317f931c2694",
+   "d": "2026-12-24",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "research",
+   "head": "FinDecide: Evaluating Decision Models for Korean Financial AI Services",
+   "facts": "An arXiv paper presents FinDecide, an evaluation of 20 decision models across 12 Korean financial AI datasets, eight built by KakaoBank's Financial Tech Lab. The best decision model nearly matches the best proprietary LLM on text tasks (84.8% vs. 85.8% accuracy).",
+   "ev": "preprint",
+   "cos": [
+    "KakaoBank"
+   ],
+   "topics": [
+    "financial benchmarks",
+    "bank deployments"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40210"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "77db5e0381a4",
+   "d": "2026-12-24",
+   "type": "article",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "research",
+   "head": "Nearly half of US consumers would switch merchants over BNPL, PYMNTS reports",
+   "facts": "A PYMNTS article reports that nearly half of U.S. consumers would send an AI shopping assistant to another merchant or abandon a purchase if their preferred BNPL option were unavailable. The article estimates this puts 121 million potential customers in play.",
+   "ev": "",
+   "cos": [
+    "PYMNTS"
+   ],
+   "topics": [
+    "agentic payments",
+    "credit and lending"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
   {
    "id": "fed4aff00964",
    "d": "2026-12-23",

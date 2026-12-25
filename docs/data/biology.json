@@ -1,6 +1,22 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-25T06:52:28Z",
+   "since": "2026-12-24T06:44:46Z",
+   "added": 6,
+   "merged": 0,
+   "headlines": 36,
+   "secs": 109,
+   "cut": 1,
+   "failed": [
+    "Nature Biotechnology",
+    "Nature Medicine",
+    "Nature Methods",
+    "npj Digital Medicine",
+    "Nature Neuroscience"
+   ]
+  },
+  {
    "at": "2026-12-24T06:44:46Z",
    "since": "2026-12-23T04:54:15Z",
    "added": 15,
@@ -34,6 +50,57 @@
   }
  ],
  "items": [
+  {
+   "id": "c06b7d215ed7",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "main",
+   "stage": "genomes",
+   "mat": "research",
+   "head": "Language-model method finds two new anti-CRISPR families that inhibit SpyCas9",
+   "facts": "A sequence-structure method screens genomic data for anti-CRISPR proteins; seven of 30 tested candidates were inhibitory. In bacterial assays, AcrIIA41.2 inhibited SpyCas9 more strongly than the widely used AcrIIA4.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "gene editing",
+    "protein design"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.22.776244v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "f840c5a48a4c",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "High-density EEG during imagined and executed vocalization and writing of Chinese strokes and English letters",
+   "facts": "Releases a high-density 128-channel EEG dataset from 30 native Chinese-speaking adults performing imagined and executed vocalization and writing of Chinese strokes and English letters. It includes 15,360 task events and technical validation of held-out decoding.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "brain-computer interfaces",
+    "neuroscience"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40432"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
   {
    "id": "26b6f70984ad",
    "d": "2026-12-23",
@@ -353,6 +420,31 @@
    "r": "2026-12-24T06:44:46Z"
   },
   {
+   "id": "3ce2eba6c382",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+   "facts": "Tests whether five LLMs can infer training details of DNA and protein models from scrambled weights in a sandbox without forward passes. The authors report Opus 5.5 ordered all 54 checkpoints correctly and recovered 99.6% of scrambled ESM-2 amino-acid assignments.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "genomics",
+    "protein structure"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.39780"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
    "id": "930948c4fac2",
    "d": "2026-12-22",
    "type": "paper",
@@ -585,6 +677,60 @@
    "r": "2026-12-24T06:44:46Z"
   },
   {
+   "id": "09d0505fd8f9",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "A peptide foundation model transfers across the MHC class I pathway and improves neoantigen prioritization",
+   "facts": "Describes iPepFound, a peptide foundation model pretrained on 233 million peptides and transferred to six MHC class I pathway prediction tasks. The authors say it ranks at least one validated neoantigen in the top 20 for 20% more patients than NetMHCpan-4.0 across 96 cancer patients.",
+   "ev": "preprint",
+   "cos": [
+    "NetMHCpan"
+   ],
+   "topics": [
+    "cancer",
+    "protein design",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.21.775894v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "c2e18620b947",
+   "d": "2026-12-22",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "AbRank: A Benchmark for Generalizable Antibody-Antigen Binding Prediction",
+   "facts": "Introduces AbRank, a benchmark integrating 430,636 antibody-antigen binding measurements across 192 antigen groups and 851 structural scaffolds. The authors report that model rankings depend on binding-partner novelty and experimental objective.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "antibodies",
+    "medical benchmarks",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.21.775929v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
    "id": "b6c4bbfed26f",
    "d": "2026-12-21",
    "type": "benchmark",
@@ -789,6 +935,33 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T15:43:15Z"
+  },
+  {
+   "id": "7ff3436845cd",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+   "facts": "Describes med-e1, a plugin library of clinical skills and 15 tools for consulting 75 reference sources, built by a self-evolving engine.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "clinical decision support",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.35112"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 61
+   },
+   "r": "2026-12-25T06:52:28Z"
   },
   {
    "id": "695c5c34c3c0",

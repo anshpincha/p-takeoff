@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-25T06:52:28Z",
+   "since": "2026-12-24T06:44:46Z",
+   "added": 8,
+   "merged": 0,
+   "headlines": 42,
+   "secs": 109,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-24T06:44:46Z",
    "since": "2026-12-23T04:54:15Z",
    "added": 9,
@@ -32,6 +42,146 @@
   }
  ],
  "items": [
+  {
+   "id": "1b9ec04e7315",
+   "d": "2026-12-24",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "hands",
+   "mat": "research",
+   "head": "WEDex benchmark: best model GPT-6.3 Astra succeeds in 45.2% of two-hand robot trials",
+   "facts": "WEDex tests seven frontier models controlling two five-fingered hands on 33 real-world tasks in 4,305 human-judged trials. The weakest model succeeds in 4.8%; the best solves 22 tasks at least once but only 5 in all ten.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot benchmarks",
+    "robot hands",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40532"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "WEDex",
+     "system": "GPT-6.3 Astra",
+     "value": 45.2,
+     "unit": "%"
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "d47f67edf316",
+   "d": "2026-12-24",
+   "type": "article",
+   "tier": "main",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Some robotics firms swap humanoid legs for wheels; Walden plans 2027 production scale-up",
+   "facts": "IEEE Spectrum reports that cost, complexity and falling risk push some firms toward wheeled humanoids for factories and warehouses. Walden Robotics, a Toyota Research Institute spin-off, plans to scale its Walden 1 and expand partnerships including Toyota and Samsung.",
+   "ev": "reported",
+   "cos": [
+    "Walden Robotics"
+   ],
+   "topics": [
+    "humanoid robots",
+    "warehouse robots",
+    "robot safety"
+   ],
+   "src": [
+    {
+     "n": "IEEE Spectrum",
+     "u": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "08bb5c10efcb",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "SteerWBC: Precise and Steerable Whole-Body Control for Humanoids",
+   "facts": "SteerWBC is a masked Transformer whole-body controller trained with RL to track sparse 6D keypoint trajectories. The paper reports 7.0-7.2 mm wrist error across 1,383 unseen loco-manipulation motions, and replay on a real Unitree G1.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40660"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "34078503f802",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+   "facts": "Hi-H2H adds task-oriented human demonstration data as a training stage between policy pretraining and real-robot post-training. The paper reports 84% success with GR00T and 76% with FasterWAM, cutting real-robot demonstration time by up to 66.7%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot training data",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40758"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "380e961d1912",
+   "d": "2026-12-24",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+   "facts": "AWKN-Mark is a simulation benchmark for whole-body humanoid loco-manipulation on the EngineAI T800 Pro, with 18 tasks and 62 scored stages. The paper says stage scores separated methods with identical task success rates in 48 of 61 comparisons.",
+   "ev": "preprint",
+   "cos": [
+    "EngineAI"
+   ],
+   "topics": [
+    "robot benchmarks",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.41209"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
   {
    "id": "cdfbc0d14dc0",
    "d": "2026-12-23",
@@ -163,6 +313,55 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "a8297aef1060",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+   "facts": "SSPARC turns streaming multi-track language timelines into whole-body humanoid motion, using a generator and a controller. On HumanML3D-G1, its generator reaches R@3 of 0.866, versus 0.876 for ground truth.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.39819"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "e2e287969156",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Blink: Efficient Egocentric Video Labeling for Robot Foundation Models",
+   "facts": "Blink labels egocentric video with head and hand poses by tracking head motion on the CPU and running SLAM only on sparse anchor frames. The paper reports 7.9-11.8x fewer GPU hours than SLAM at the same accuracy, across more than 370,000 clips.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40092"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
   },
   {
    "id": "14c729724aa3",
@@ -388,6 +587,33 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "6491094f41df",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Parallelizing Flows for One-Pass Action Generation",
+   "facts": "OneFlow runs pretrained flow-based robot policies in one forward pass by denoising successive action chunks in parallel. The paper reports it matches or exceeds multi-step task performance on RoboTwin, SimplerEnv, and RoboMimic.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot learning",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.37079"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 93
+   },
+   "r": "2026-12-25T06:52:28Z"
   },
   {
    "id": "3e1099d34c06",

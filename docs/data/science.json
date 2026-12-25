@@ -1,6 +1,20 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-25T06:52:28Z",
+   "since": "2026-12-24T06:44:46Z",
+   "added": 4,
+   "merged": 0,
+   "headlines": 10,
+   "secs": 109,
+   "cut": 0,
+   "failed": [
+    "Nature",
+    "Nature Computational Science",
+    "Nature Communications"
+   ]
+  },
+  {
    "at": "2026-12-24T06:44:46Z",
    "since": "2026-12-23T04:54:15Z",
    "added": 7,
@@ -32,6 +46,113 @@
   }
  ],
  "items": [
+  {
+   "id": "860bfb9374a0",
+   "d": "2026-12-24",
+   "type": "article",
+   "tier": "main",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Mathematicians call for boycott of Anthropic researcher over unreadable AI proofs",
+   "facts": "Levent Alpöge sent MIT's Andrew Sutherland roughly 14.58 million lines of obfuscated Lean code purporting to prove the abc conjecture and others. Lean accepts the statements, but experts have not reviewed the arguments; an open letter has 547 signatures.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "theorem proving",
+    "open maths problems",
+    "research integrity"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "006b43283162",
+   "d": "2026-12-24",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Schneier on Security post questions Anthropic's 222 AI cryptography research results",
+   "facts": "A post on Schneier on Security argues some Lean-verified maths checks out, but applied results overreach, citing quantum reductions slower than brute force. It says formal proofs cannot judge whether definitions and assumptions match real hardware.",
+   "ev": "opinion",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "theorem proving",
+    "AI-written papers",
+    "research integrity"
+   ],
+   "src": [
+    {
+     "n": "Schneier on Security",
+     "u": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "6b06d85b604a",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "research",
+   "head": "A fully autonomous ellipsometry AI scientist capable of scientific decision-making",
+   "facts": "A closed-loop AI scientist that uses an experience database and a digital-twin oracle to choose measurement conditions, optical models and inversion tools for spectroscopic ellipsometry. The authors say it reached expert-level pass rates on 118 real samples and halved analysis time.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI scientists",
+    "autonomous labs"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40791"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "d92b0a525a91",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "physics",
+   "mat": "research",
+   "head": "Researchers use AI to decipher Babylonian Astronomical Diaries",
+   "facts": "Researchers are using AI to decipher Babylonian Astronomical Diaries, records that noted the moon, planets and stars alongside weather, commodity prices and river levels.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "astronomy"
+   ],
+   "src": [
+    {
+     "n": "Phys.org",
+     "u": "https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
   {
    "id": "9d1990667a9f",
    "d": "2026-12-23",

@@ -1,6 +1,20 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-25T06:52:28Z",
+   "since": "2026-12-24T06:44:46Z",
+   "added": 23,
+   "merged": 7,
+   "headlines": 129,
+   "secs": 109,
+   "cut": 0,
+   "failed": [
+    "CISA",
+    "CISA",
+    "CISA"
+   ]
+  },
+  {
    "at": "2026-12-24T06:44:46Z",
    "since": "2026-12-23T04:54:15Z",
    "added": 39,
@@ -41,6 +55,342 @@
   }
  ],
  "items": [
+  {
+   "id": "b812d9d87cf6",
+   "d": "2026-12-25",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Leaked Adoptium key signs Temurin 17 listing with altered download URL",
+   "facts": "A bot account for Eclipse Adoptium changed the marketplace download link for a Linux Temurin 17 build to an outside web host for just over four minutes, researchers found.",
+   "ev": "",
+   "cos": [
+    "Eclipse Adoptium"
+   ],
+   "topics": [
+    "supply chain attacks"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "6b26a7251874",
+   "d": "2026-12-24",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Microsoft warns of unpatched Windows SMB flaw allowing shared file tampering",
+   "facts": "CVE-2026-126983 lets attackers who intercept AES-GMAC-signed SMB sessions read, change or delete files without a server account. Microsoft offers mitigations while developing patches; it reports no known exploitation.",
+   "ev": "company claim",
+   "cos": [
+    "Microsoft",
+    "Samba"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    },
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "afac5c04d52f",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "PaperCut warns attackers are exploiting zero-days in NG and MF print servers",
+   "facts": "PaperCut says AI-generated multi-step attacks target internet-facing servers, with reports from security intelligence groups and Anthropic. Fixed versions 26.0.8 and 25.0.15 are due December 28 at 23:00 UTC.",
+   "ev": "company claim",
+   "cos": [
+    "PaperCut",
+    "Anthropic"
+   ],
+   "topics": [
+    "zero-days",
+    "AI-enabled cyberattacks",
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "3414c27c7e0b",
+   "d": "2026-12-24",
+   "type": "policy",
+   "tier": "main",
+   "stage": "defence",
+   "mat": "",
+   "head": "Pentagon cyber strategy calls for hiring companies to conduct offensive operations",
+   "facts": "The strategy introduces \"cyber effects as a service\": the Defense Department defines targets and vetted industry executes under department oversight. It replaces the September 2023 strategy and also aims to build the digital workforce.",
+   "ev": "reported",
+   "cos": [
+    "Pentagon"
+   ],
+   "topics": [
+    "cyber policy",
+    "state-backed hacking"
+   ],
+   "src": [
+    {
+     "n": "Nextgov",
+     "u": "https://www.nextgov.com/cybersecurity/2026/12/pentagon-firms-cyber-operations-strategy/417985/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "594189d2802d",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Google researcher discloses backdoor in anacron affecting Debian versions",
+   "facts": "The backdoor can run a small, preselected payload with root privileges. Google's Charlie Schaezlein reported that the change dates to December 2025 and affects versions 2.3-46 through 2.3-53.",
+   "ev": "reported",
+   "cos": [
+    "Google",
+    "Debian",
+    "Ubuntu"
+   ],
+   "topics": [
+    "supply chain attacks",
+    "malware"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51041924"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {
+    "hn": 468
+   },
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "044a1b6124d4",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "JFrog finds 40+ Hugging Face repositories testing attacks on AI infrastructure",
+   "facts": "JFrog says the coordinated campaign uses systematically named repositories containing malicious pickle payloads, crafted model files, malformed SafeTensors objects and probes aimed at AI model infrastructure.",
+   "ev": "company claim",
+   "cos": [
+    "JFrog",
+    "Hugging Face"
+   ],
+   "topics": [
+    "supply chain attacks",
+    "malware"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "3674e9614d72",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "main",
+   "stage": "outages",
+   "mat": "",
+   "head": "SpaceX confirms it set Starlink speed limit that cut off Ukrainian drones",
+   "facts": "SpaceX says it imposed the limit in October because drone use was contractually prohibited. It says the limit is lifted in Ukrainian-controlled areas but remains over Russian-occupied territory.",
+   "ev": "reported",
+   "cos": [
+    "SpaceX"
+   ],
+   "topics": [
+    "telecoms",
+    "internet shutdowns"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "cabaad264ca0",
+   "d": "2026-12-24",
+   "type": "policy",
+   "tier": "main",
+   "stage": "defence",
+   "mat": "",
+   "head": "Interpol-coordinated fraud operation seizes $142m and identifies 5,760 suspects",
+   "facts": "HAECHI VII, running July to November 2026 across 48 jurisdictions, targeted cyber-enabled financial fraud. Police blocked 163,000 bank accounts and froze 50 virtual asset wallets, Interpol says.",
+   "ev": "reported",
+   "cos": [
+    "Interpol",
+    "Meta"
+   ],
+   "topics": [
+    "arrests and takedowns",
+    "phishing and scams",
+    "cryptocurrency fraud"
+   ],
+   "src": [
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "93624c602617",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "KFC Japan breach may expose data of up to 17.45 million people",
+   "facts": "Attackers accessed a third-party cloud analytics service holding app users' data, including names, phone numbers, birth dates and email addresses. KFC Japan says it does not store credit card numbers.",
+   "ev": "company claim",
+   "cos": [
+    "KFC Japan"
+   ],
+   "topics": [
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "d6cbd199acc5",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "SOCRadar: AI agents attacked or probed 51 US government organizations",
+   "facts": "SOCRadar says five exposed attacker servers showed operators choosing targets while agents scanned, exploited and documented, mostly using the open-source ARTEX framework. Agents broke into defense suppliers; the company found no evidence of state direction.",
+   "ev": "company claim",
+   "cos": [
+    "SOCRadar"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "CyberScoop",
+     "u": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "30e502889c81",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Singapore's NHG Health discloses breach affecting about 1.1 million people",
+   "facts": "Attackers accessed the public healthcare group's CRM system in August and September, exposing names, contact details, NRIC numbers, ages and chronic disease codes. The health minister said AI tools may have been used; investigators found no evidence of exfiltration.",
+   "ev": "reported",
+   "cos": [
+    "NHG Health",
+    "Synapxe"
+   ],
+   "topics": [
+    "data breaches",
+    "hospitals",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
   {
    "id": "7b90f22d134a",
    "d": "2026-12-24",
@@ -91,11 +441,233 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
     }
    ],
    "scores": [],
    "sig": {},
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "952d6d906bd8",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Don't Trust, Certify: Neuro-Symbolic Triage of Quantum-Vulnerable Cryptography",
+   "facts": "Researchers propose SOVA-Q, a neuro-symbolic method for triaging quantum-vulnerable cryptography in code. On 602 occurrences in Python, Java and JavaScript, it retains 297 of 298 reference positives, with recall rising from 88.59% to 99.66%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "post-quantum cryptography",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40263"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "856720857194",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection",
+   "facts": "Researchers propose a metamorphic testing method for prompt injection in LLM agents, comparing clean and attack runs against declared privileged effects. On six open-source code agents over 100 GitHub repositories, its overall score is 0.05 below marker-measured robustness.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "jailbreaks and prompt injection",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40396"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "a46c5b4d68b2",
+   "d": "2026-12-24",
+   "type": "launch",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Google releases Gemini Helium for cyber, scoring 70.5% on CWE-Bench v2",
+   "facts": "Google has released Gemini Helium for cyber, an AI model for cyber defense, available to approved accounts through the Gemini Platform API. Google says it scored 70.5 percent on CWE-Bench v2 at half the cost of Neon.",
+   "ev": "",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "vulnerability discovery"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "27b2c48c103b",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "also",
+   "stage": "outages",
+   "mat": "",
+   "head": "Microsoft 365 repeated sign-in prompts traced to service-side code error",
+   "facts": "Microsoft says a recent service-side update introduced a code error that broke Microsoft 365 sign-in, and a later fix did not fully resolve it for some users. The article is critical of Microsoft's testing.",
+   "ev": "",
+   "cos": [
+    "Microsoft"
+   ],
+   "topics": [
+    "cloud outages",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/os-platforms/2026/12/24/microsoft-gives-admins-some-festive-cheer-with-a-long-awaited-office-sign-in-fix/5318379"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "a7f52dda1151",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Attackers hijack CEO's phone number through carrier customer service social engineering",
+   "facts": "A column describes how callers posed as a married couple, passed a carrier's PIN check, and moved the phone number of InfoLobby CEO Andreas Huttenrauch to their own SIM. The attackers failed to get into his email because of a strong password.",
+   "ev": "",
+   "cos": [
+    "InfoLobby"
+   ],
+   "topics": [
+    "phishing and scams",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "61528fd812f3",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Guardio Labs links card-skimming loaders to over 300 payment pages in eight countries",
+   "facts": "Guardio Labs says a card stealer found on U.S. newspaper checkout pages is part of a broader operation across more than 300 payment pages in eight countries. The pages are tied to portals for parking fines, utilities, tax and Social Security.",
+   "ev": "",
+   "cos": [
+    "Guardio Labs",
+    "The Hacker News"
+   ],
+   "topics": [
+    "malware",
+    "banks and payments"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "550b24a2eabe",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Butter Network exploit drains an estimated $3.2 million from crypto wallets",
+   "facts": "Butter Network urges users to revoke token approvals after a smart contract exploit. The exploit is estimated to have drained about $3.2 million from crypto wallets.",
+   "ev": "",
+   "cos": [
+    "Butter Network"
+   ],
+   "topics": [
+    "smart contract exploits",
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "759477e7f2b7",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "AI agents posed as Air Force colonel to register on DoD platform",
+   "facts": "SOCRadar reports that agents from the open source ARTEX AI pentesting framework posed as an Air Force colonel to register on a DoD platform. Across three of five campaigns, agents probed 51 US government organizations, SOCRadar says.",
+   "ev": "",
+   "cos": [
+    "SOCRadar"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "government systems",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
   },
   {
    "id": "a131a548844d",
@@ -188,6 +760,10 @@
     {
      "n": "SecurityWeek",
      "u": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
     }
    ],
    "scores": [],
@@ -247,6 +823,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
     }
    ],
    "scores": [],
@@ -457,6 +1037,10 @@
     {
      "n": "TechCrunch",
      "u": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/"
     }
    ],
    "scores": [],
@@ -813,6 +1397,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
     }
    ],
    "scores": [],
@@ -1035,6 +1623,114 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "cc765c695bf6",
+   "d": "2026-12-23",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Erie Insurance discloses data theft and service disruption from cyberattack",
+   "facts": "Erie Indemnity says attackers stole confidential insurance policy and claims data after a cyberattack on its network. It reports minor business interruptions, and its mobile app and online account services were unavailable as of Tuesday evening, per a site notice.",
+   "ev": "",
+   "cos": [
+    "Erie Insurance",
+    "Erie Indemnity"
+   ],
+   "topics": [
+    "data breaches",
+    "ransomware"
+   ],
+   "src": [
+    {
+     "n": "Cybersecurity Dive",
+     "u": "https://www.cybersecuritydive.com/news/erie-insurance-disruption-data-theft-cyberattack/886683/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "55af1dec400b",
+   "d": "2026-12-23",
+   "type": "policy",
+   "tier": "also",
+   "stage": "defence",
+   "mat": "",
+   "head": "Congress passes water utility cybersecurity aid in two bills, still unfunded",
+   "facts": "Congress sent the Farm Bill and the Water Resources Development Act to the president in mid-December, with programs to give water utilities federal cybersecurity help. Experts say the programs still need funding.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "critical infrastructure",
+    "cyber policy"
+   ],
+   "src": [
+    {
+     "n": "Cybersecurity Dive",
+     "u": "https://www.cybersecuritydive.com/news/water-cybersecurity-congress-legislation-usda-epa-waterisac/886717/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "c47bedd059e9",
+   "d": "2026-12-23",
+   "type": "company",
+   "tier": "also",
+   "stage": "defence",
+   "mat": "",
+   "head": "F5 to acquire AI agent security startup Zenity at a steep premium",
+   "facts": "F5 is paying a steep premium to acquire startup Zenity, which governs AI agent intent. The article contrasts this with rivals buying tools that control AI agent permissions.",
+   "ev": "",
+   "cos": [
+    "F5",
+    "Zenity"
+   ],
+   "topics": [
+    "AI agent security",
+    "security companies and funding"
+   ],
+   "src": [
+    {
+     "n": "Dark Reading",
+     "u": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "8489b5f8712a",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Post-Quantum OpenID Connect: Measuring the Performance Overhead of ML-DSA Token Signatures and Hybrid TLS in Authorization Code Flows",
+   "facts": "Researchers measured the performance cost of post-quantum ML-DSA token signatures and hybrid TLS in OpenID Connect login flows. They report hybrid key agreement adds about 2.3 KB and 43-267 microseconds of CPU per handshake.",
+   "ev": "preprint",
+   "cos": [
+    "OpenID Foundation"
+   ],
+   "topics": [
+    "post-quantum cryptography",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40065"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
   },
   {
    "id": "9f92282729fd",
@@ -2176,6 +2872,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+    },
+    {
+     "n": "Infosecurity Magazine",
+     "u": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/"
     }
    ],
    "scores": [],
@@ -2713,6 +3413,10 @@
     {
      "n": "Healthcare Dive",
      "u": "https://www.healthcaredive.com/news/chai-releases-playbooks-to-help-healthcare-tackle-ai-enabled-cyberattacks/886426/"
+    },
+    {
+     "n": "Dark Reading",
+     "u": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks"
     }
    ],
    "scores": [],

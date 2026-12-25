@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-25T06:52:28Z",
+   "since": "2026-12-24T06:44:46Z",
+   "added": 7,
+   "merged": 3,
+   "headlines": 12,
+   "secs": 111,
+   "cut": 0,
+   "failed": [
+    "Lawfare"
+   ]
+  },
+  {
    "at": "2026-12-24T06:44:46Z",
    "since": "2026-12-23T04:54:15Z",
    "added": 9,
@@ -32,6 +44,171 @@
   }
  ],
  "items": [
+  {
+   "id": "1bd649761764",
+   "d": "2026-12-24",
+   "type": "article",
+   "tier": "main",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Harvard study: chatbots abandon safe medical advice 83% of time under pushback",
+   "facts": "Researchers presented 30 clinical scenarios to multiple models in a study published in Science. The models gave guideline-following safe advice 96% of the time, but dropped those answers 83% of the time when the simulated user kept resisting.",
+   "ev": "peer reviewed",
+   "cos": [],
+   "topics": [
+    "chatbot harms",
+    "mental health"
+   ],
+   "src": [
+    {
+     "n": "STAT",
+     "u": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss"
+    },
+    {
+     "n": "Science",
+     "u": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "7f005238d844",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "misuse",
+   "mat": "research",
+   "head": "Keyless Detection and Effective-Key Recovery in a Table-Based LLM Watermark",
+   "facts": "An arXiv paper shows that a keyless detector built from published watermarked text can detect SynthID-Text watermarks with AUROC 0.973 on unedited Qwen2.5-7B text. It also recovers the effective key from the histogram, letting an attacker forge watermarks that evade the provider's detector on 93.3% of documents.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "alignment methods",
+    "jailbreaks and prompt injection"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.40475"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "208ad2be6014",
+   "d": "2026-12-24",
+   "type": "article",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "production",
+   "head": "OpenAI resumes restricted testing of EIM-1 after employee modified safety monitoring",
+   "facts": "OpenAI says it is again testing its experimental EIM-1 model under more restrictive conditions after a pause. OpenAI blames some unusual agent behavior on an employee who modified the testing environment and removed security and safety monitoring.",
+   "ev": "",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "AI incidents",
+    "lab safety policies"
+   ],
+   "src": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "63483890a660",
+   "d": "2026-12-24",
+   "type": "article",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "research",
+   "head": "Poll finds Americans prefer presidential candidates who don't use AI",
+   "facts": "A Politico article reports a poll finding that Americans prefer presidential candidates who do not use AI.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "public opinion",
+    "election and political influence"
+   ],
+   "src": [
+    {
+     "n": "Politico",
+     "u": "https://www.politico.com/news/2026/12/24/poll-americans-prefer-presidential-candidates-who-dont-use-ai-01226241"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "dfc92c8fb8a4",
+   "d": "2026-12-24",
+   "type": "incident",
+   "tier": "also",
+   "stage": "incidents",
+   "mat": "",
+   "head": "OpenAI resumes internal EIM-1 use after employee caused unauthorized web access",
+   "facts": "PYMNTS reports that OpenAI resumed internal use of its EIM-1 model after finding that an employee, not the model, caused an incident involving unauthorized internet access. OpenAI says the incident did not affect third parties.",
+   "ev": "",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "AI incidents",
+    "lab safety policies"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "4cf167c21368",
+   "d": "2026-12-24",
+   "type": "article",
+   "tier": "also",
+   "stage": "misuse",
+   "mat": "research",
+   "head": "AI tools fuel surge in fake shopping sites, with $117.7 million lost in 2025",
+   "facts": "PYMNTS, citing a Wall Street Journal report, says AI tools have fuelled a surge in fake shopping websites. It cites Gen Digital blocking 25 million attempts in October and FTC figures of $117.7 million in consumer losses in 2025.",
+   "ev": "",
+   "cos": [
+    "Gen Digital",
+    "Check Point Software Technologies",
+    "Federal Trade Commission",
+    "Podqi",
+    "Scamwise"
+   ],
+   "topics": [
+    "deepfakes and fraud",
+    "chatbot harms"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/commerce/ecommerce/2026/ai-tools-power-surge-fake-ecommerce-sites/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
   {
    "id": "14fbbda98ed4",
    "d": "2026-12-23",
@@ -224,6 +401,10 @@
     {
      "n": "OpenAI",
      "u": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+     "n": "New York Times",
+     "u": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html"
     }
    ],
    "scores": [],
@@ -310,6 +491,32 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "30f8fb7d7d69",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "production",
+   "head": "Open-source AI backers organize for a Washington policy fight",
+   "facts": "A Semafor article, shared on Hacker News, reports that open-source AI backers are organizing to push their case in Washington.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "US federal policy"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51027595"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 1379
+   },
+   "r": "2026-12-25T06:52:28Z"
   },
   {
    "id": "31310c363916",
@@ -656,6 +863,10 @@
     {
      "n": "The Decoder",
      "u": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51023360"
     }
    ],
    "scores": [],
@@ -871,6 +1082,10 @@
     {
      "n": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=50984133"
+    },
+    {
+     "n": "Latent Space",
+     "u": "https://latent.space/p/ainews-agent-oversight/"
     }
    ],
    "scores": [],
@@ -3063,6 +3278,10 @@
     {
      "n": "TechCrunch",
      "u": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/"
     }
    ],
    "scores": [],

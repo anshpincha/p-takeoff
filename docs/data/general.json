@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-25T06:52:28Z",
+   "since": "2026-12-24T06:44:46Z",
+   "added": 8,
+   "merged": 0,
+   "headlines": 113,
+   "secs": 109,
+   "cut": 0,
+   "failed": [
+    "Nature Machine Intelligence"
+   ]
+  },
+  {
    "at": "2026-12-24T06:44:46Z",
    "since": "2026-12-23T04:54:15Z",
    "added": 8,
@@ -32,6 +44,196 @@
   }
  ],
  "items": [
+  {
+   "id": "1afb06057ae9",
+   "d": "2026-12-24",
+   "type": "company",
+   "tier": "main",
+   "stage": "compute",
+   "mat": "production",
+   "head": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "facts": "A vectorwire.ai link reports that Nvidia chief Jensen Huang says the company will now be a frontier AI model company.",
+   "ev": "reported",
+   "cos": [
+    "Nvidia"
+   ],
+   "topics": [
+    "frontier models"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51036170"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 1166
+   },
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "bb36689c698f",
+   "d": "2026-12-24",
+   "type": "launch",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "Fermion Research compresses 26.4B-parameter Inkling-2-Mini reasoning model to 4.8GB",
+   "facts": "Neutrino-2 is a quantized version of Thinking Machines Lab's model. The company says it averaged 86.97% across nine benchmarks versus 88.01% originally, with GPQA Diamond falling from 85.61% to 78.79%, and runs on a 16GB MacBook Air.",
+   "ev": "company claim",
+   "cos": [
+    "Fermion Research",
+    "Thinking Machines Lab"
+   ],
+   "topics": [
+    "inference speed and cost",
+    "small models",
+    "open weights"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/fermion-neutrino-2-local/"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "GPQA Diamond",
+     "system": "Neutrino-2",
+     "value": 78.79,
+     "unit": "%"
+    },
+    {
+     "benchmark": "GPQA Diamond",
+     "system": "Inkling-2-Mini",
+     "value": 85.61,
+     "unit": "%"
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "459b7202ae12",
+   "d": "2026-12-24",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Letta: Opus 5.6-written memories lift Kimi K3.1 Pro to 35 of 45 trials",
+   "facts": "On Letta's FrontierMemory benchmark, Moonshot AI's open-weight model passed three of 45 trials with or without raw transcripts of 800 earlier sessions, and two using memories it generated itself. No retraining was involved.",
+   "ev": "independent test",
+   "cos": [
+    "Letta",
+    "Moonshot AI",
+    "Anthropic"
+   ],
+   "topics": [
+    "memory and long context",
+    "agents",
+    "benchmarks"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "FrontierMemory",
+     "system": "Kimi K3.1 Pro",
+     "value": 6.7,
+     "unit": "%"
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "603962640760",
+   "d": "2026-12-24",
+   "type": "launch",
+   "tier": "also",
+   "stage": "models",
+   "mat": "product",
+   "head": "ChatGPT and Codex generate layered stereo audio tracks from text prompts",
+   "facts": "ChatGPT and Codex can now generate layered stereo audio tracks from text prompts, including sound effects, ambient sounds, music and synthetic speech. OpenAI's documentation says it is rolling out to all paid plans in Work mode, not via API yet.",
+   "ev": "",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "voice and audio",
+    "multimodal models"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "3db15bfa9132",
+   "d": "2026-12-24",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Rabbit releases OS3 agentic operating system for its R1 device",
+   "facts": "Rabbit has released OS3, which it calls an agentic operating system, for the R1 gadget. The software had previously launched on macOS, Windows and Linux in September.",
+   "ev": "",
+   "cos": [
+    "Rabbit"
+   ],
+   "topics": [
+    "agents"
+   ],
+   "src": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "55d718d17fbf",
+   "d": "2026-12-24",
+   "type": "company",
+   "tier": "also",
+   "stage": "compute",
+   "mat": "production",
+   "head": "SK Hynix to invest $10 billion in external AI and semiconductor fund in 2027",
+   "facts": "SK Hynix plans to invest $10 billion in an externally managed AI and semiconductor fund, with quarterly cash installments during 2027, according to a regulatory filing. The filing gave few other details.",
+   "ev": "",
+   "cos": [
+    "SK Hynix"
+   ],
+   "topics": [
+    "AI chips",
+    "lab funding and deals"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
   {
    "id": "4cfe86031482",
    "d": "2026-12-23",
@@ -193,6 +395,63 @@
    "acc": "YC",
    "sig": {},
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "0ccb3a935cce",
+   "d": "2026-12-23",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "facts": "A benchmark of 70 full-stack websites testing whether AI agents can rebuild a reference site by browsing it for 16 hours. The best model, Claude Opus 5.5, passes 71.2% of page-response tests but 21.8% of interactive workflow tests.",
+   "ev": "preprint",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "benchmarks",
+    "agents",
+    "computer use"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.39766"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 206
+   },
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "28b650dbe2a3",
+   "d": "2026-12-23",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "product",
+   "head": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+   "facts": "PeerEval is an open toolkit and leaderboard that ranks LLMs by peer review, with judges weighted by how well their answers are rated by peers. In a seven-model case study, every judge favored its own answers, by up to 36 percentage points.",
+   "ev": "preprint",
+   "cos": [
+    "LMArena"
+   ],
+   "topics": [
+    "benchmarks",
+    "frontier models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.39779"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
   },
   {
    "id": "7d3efed3e390",

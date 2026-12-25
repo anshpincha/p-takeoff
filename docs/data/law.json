@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-25T06:52:28Z",
+   "since": "2026-12-24T06:44:46Z",
+   "added": 4,
+   "merged": 0,
+   "headlines": 15,
+   "secs": 109,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-24T06:44:46Z",
    "since": "2026-12-23T04:54:15Z",
    "added": 4,
@@ -32,6 +42,119 @@
   }
  ],
  "items": [
+  {
+   "id": "4b13c3d6e58f",
+   "d": "2026-12-24",
+   "type": "article",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "research",
+   "head": "Unredacted Entrepreneur filing quotes Meta staff on AI diverting publisher traffic",
+   "facts": "Entrepreneur's copyright lawsuit alleges Meta used 715,000 pages from its websites to train Llama 4. The filing quotes an employee saying \"we are disintermediating websites\" and cites an internal test where only 0.24% of Meta AI responses shared external citations.",
+   "ev": "reported",
+   "cos": [
+    "Meta",
+    "Entrepreneur"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "d6edda172f65",
+   "d": "2026-12-24",
+   "type": "policy",
+   "tier": "main",
+   "stage": "courts",
+   "mat": "",
+   "head": "Judge Chhabria lets Meta depose co-author of contested \"market dilution\" paper",
+   "facts": "The order, in the Cambronne, Cognella and Chicken Soup for the Soul suits, limits Prof. Tuhin Chakrabarty's deposition to three hours. The parties dispute how to characterize funds he or his university received from law firm Susman Godfrey.",
+   "ev": "reported",
+   "cos": [
+    "Meta",
+    "Susman Godfrey"
+   ],
+   "topics": [
+    "training data lawsuits",
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/24/judge-chhabria-grants-metas-request-to-depose-prof-tuhin-chakrabarty-co-author-of-contested-market-dilution-paper-controversy-over-funds-from-susman-godrey-firm/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "108e84235324",
+   "d": "2026-12-24",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Judge Kim rejects NVIDIA privilege waiver claim in Nazemian copyright case",
+   "facts": "Magistrate Judge Sallie Kim ruled that NVIDIA did not implicitly waive attorney-client privilege by arguing it lacked intent to infringe in contesting willful infringement allegations. The first dispute, over 12 documents, was moot because NVIDIA agreed to re-review those designations.",
+   "ev": "",
+   "cos": [
+    "NVIDIA"
+   ],
+   "topics": [
+    "legal ethics and privilege",
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/24/magistrate-judge-kim-rules-that-nvidia-did-not-waive-attorney-client-privilege-in-discovery-materials-related-to-alleged-willful-infringement/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "f8705a9549ca",
+   "d": "2026-12-24",
+   "type": "policy",
+   "tier": "also",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Bartz class counsel seeks $15,083,374.21 for settlement administration expenses",
+   "facts": "Class counsel filed a motion seeking court approval to pay JND Legal Administration about $15 million from the class reserve for notice and claims administration, plus $237,012.32 in class counsel costs.",
+   "ev": "",
+   "cos": [
+    "JND Legal Administration"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/24/bartz-class-counsel-seeks-15-million-disbursement-for-expenses-related-to-jnd-legal-administrations-work/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-25T06:52:28Z"
+  },
   {
    "id": "b8e220d86310",
    "d": "2026-12-23",

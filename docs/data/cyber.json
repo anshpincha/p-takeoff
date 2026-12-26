@@ -1,6 +1,20 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-26T06:38:04Z",
+   "since": "2026-12-25T06:52:28Z",
+   "added": 10,
+   "merged": 3,
+   "headlines": 94,
+   "secs": 86,
+   "cut": 0,
+   "failed": [
+    "CISA",
+    "CISA",
+    "CISA"
+   ]
+  },
+  {
    "at": "2026-12-25T06:52:28Z",
    "since": "2026-12-24T06:44:46Z",
    "added": 23,
@@ -56,6 +70,99 @@
  ],
  "items": [
   {
+   "id": "332177f51c7b",
+   "d": "2026-12-25",
+   "type": "incident",
+   "tier": "main",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Attackers exploit Coinbase deposit processing bug to steal corporate funds",
+   "facts": "Coinbase says the now-patched bug cost a small amount of corporate cash, with no access to its systems or accounts and no effect on customer funds. A crypto.news headline puts the theft at more than $80M.",
+   "ev": "reported",
+   "cos": [
+    "Coinbase"
+   ],
+   "topics": [
+    "cryptocurrency theft",
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    },
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51049880"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 286
+   },
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
+   "id": "0567c14ec547",
+   "d": "2026-12-25",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Apple fixes iOS flaw letting nearby attackers open AirDrop files without taps",
+   "facts": "Security firm Calif reported that the certificate flaw, CVE-2026-114015, let attackers pose as the iPhone's owner, even with contacts-only receiving set. Apple fixed it in iOS 27.3.1; its advisory described only a traffic interception risk.",
+   "ev": "reported",
+   "cos": [
+    "Apple",
+    "Calif"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
+   "id": "8205032c3453",
+   "d": "2026-12-25",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Adminer fixes critical pre-login code execution flaw; official Docker image still vulnerable",
+   "facts": "Version 6.3.4 of the database management tool closes a flaw in its PostgreSQL connection code that let visitors without accounts run code on the web server. The maintainer rates it 9.8 out of 10.",
+   "ev": "reported",
+   "cos": [
+    "Adminer"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
    "id": "b812d9d87cf6",
    "d": "2026-12-25",
    "type": "incident",
@@ -80,6 +187,116 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "2e4d8940f475",
+   "d": "2026-12-25",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Researcher finds three wolfSSL client certificate authentication bypasses",
+   "facts": "Security researcher Abhinav Agarwal reports three ways to bypass client certificate authentication in wolfSSL, a TLS library used by servers and embedded devices. One involves an nginx server accepting a client's second request after rejecting the first.",
+   "ev": "",
+   "cos": [
+    "wolfSSL",
+    "nginx"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
+   "id": "ef08b69e83d4",
+   "d": "2026-12-25",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Lazarus group uses rewritten BLINDINGCAN backdoor against a Japanese machine",
+   "facts": "Researchers describe a rewritten version of the BLINDINGCAN backdoor, used by the North Korea-linked Lazarus Group against a machine in Japan in November 2026. The new build uses X25519, ChaCha20 and LZMA, and keeps the earlier command set.",
+   "ev": "",
+   "cos": [
+    "Lazarus Group"
+   ],
+   "topics": [
+    "state-backed hacking",
+    "malware"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
+   "id": "d14ba4535122",
+   "d": "2026-12-25",
+   "type": "post",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "User reports finding a backdoor on NixOS laptop",
+   "facts": "A post on discourse.nixos.org describes finding a backdoor on a NixOS laptop.",
+   "ev": "",
+   "cos": [
+    "NixOS"
+   ],
+   "topics": [
+    "malware"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51050196"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 555
+   },
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
+   "id": "8fc8dce31aa8",
+   "d": "2026-12-25",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Attacker uses Indonesian university firewall to scan 351,000 WordPress sites",
+   "facts": "Censys researchers say a threat actor used a firewall on an Indonesian university's network as attack infrastructure in a campaign against WordPress sites. The campaign scanned over 351,000 sites, per the headline.",
+   "ev": "",
+   "cos": [
+    "Censys"
+   ],
+   "topics": [
+    "state-backed hacking",
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
   },
   {
    "id": "6b26a7251874",
@@ -210,6 +427,14 @@
     {
      "n": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51041924"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51045657"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
     }
    ],
    "scores": [],
@@ -299,6 +524,10 @@
     {
      "n": "Infosecurity Magazine",
      "u": "https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
     }
    ],
    "scores": [],
@@ -326,6 +555,10 @@
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51048325"
     }
    ],
    "scores": [],
@@ -979,6 +1212,57 @@
    "major": false,
    "sig": {},
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "fffcb6366aa8",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "main",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Researchers report first practical standard-IV collisions on 37- and 38-step SHA-512",
+   "facts": "The attacks on reduced-step SHA-512 need 2^52.39 and 2^53.58 compressions, verified with colliding message pairs; previous practical collisions reached 36 steps. The authors also cut theoretical 39-step collision complexity to 2^93.01.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3595"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
+   "id": "882104d57606",
+   "d": "2026-12-23",
+   "type": "article",
+   "tier": "main",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Paper lowers BN254 curve's one-time attack precomputation to 67.8 bits",
+   "facts": "BN254 underpins much of Ethereum's zero-knowledge infrastructure. The authors estimate building the attack table would cost roughly $200M-$360M on custom 3nm ASICs, so full-entropy mainnet contracts remain secure today; a finished table would enable proof forgery.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "encryption",
+    "smart contract exploits"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3598"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
   },
   {
    "id": "1c479a4034de",
@@ -1731,6 +2015,31 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "4b03bcbde0ca",
+   "d": "2026-12-23",
+   "type": "paper",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "SZK = PZK with Expected-Time Simulation",
+   "facts": "A paper on IACR ePrint proves that statistical zero knowledge (SZK) and perfect zero knowledge (PZK) coincide when the simulator may run in expected polynomial time. The authors say the result is unconditional and leave strict polynomial-time simulation open.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "vulnerability discovery",
+    "cryptocurrency fraud"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3600"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
   },
   {
    "id": "9f92282729fd",

@@ -1,6 +1,22 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-26T06:38:04Z",
+   "since": "2026-12-25T06:52:28Z",
+   "added": 1,
+   "merged": 0,
+   "headlines": 10,
+   "secs": 86,
+   "cut": 0,
+   "failed": [
+    "Nature Biotechnology",
+    "Nature Medicine",
+    "Nature Methods",
+    "npj Digital Medicine",
+    "Nature Neuroscience"
+   ]
+  },
+  {
    "at": "2026-12-25T06:52:28Z",
    "since": "2026-12-24T06:44:46Z",
    "added": 6,
@@ -50,6 +66,33 @@
   }
  ],
  "items": [
+  {
+   "id": "069f73555be3",
+   "d": "2026-12-25",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "From Specialty Cases to Physician-Style Prompts: DR. INFO Synapse on RheumBench and HealthBench",
+   "facts": "A medRxiv preprint reports DR. INFO Synapse scoring 51.5 overall on RheumBench. The authors say its management score was 8.7 points lower under the benchmark's thorough template, so scores reflect the template, not clinical utility.",
+   "ev": "preprint",
+   "cos": [
+    "DR. INFO"
+   ],
+   "topics": [
+    "medical benchmarks",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.23.26371389v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
   {
    "id": "c06b7d215ed7",
    "d": "2026-12-24",

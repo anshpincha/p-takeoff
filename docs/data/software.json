@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-26T06:38:04Z",
+   "since": "2026-12-25T06:52:28Z",
+   "added": 2,
+   "merged": 0,
+   "headlines": 28,
+   "secs": 86,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-25T06:52:28Z",
    "since": "2026-12-24T06:44:46Z",
    "added": 2,
@@ -42,6 +52,33 @@
   }
  ],
  "items": [
+  {
+   "id": "7ddd37329054",
+   "d": "2026-12-25",
+   "type": "article",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Ruby 4.1 adds rdbg batch mode so AI agents can debug without hanging",
+   "facts": "Ruby 4.1 ships a batch mode for its rdbg debugger designed for AI coding agents, letting them set breakpoints and commands in one shell call. Koichi Sasada, Ruby's debugger author, describes a test where an agent found a bug in six tool calls.",
+   "ev": "",
+   "cos": [
+    "Ruby"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/ruby-ai-agent-debugger/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
   {
    "id": "6fa9a539d6b7",
    "d": "2026-12-24",
@@ -98,6 +135,34 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "d09d80e2d363",
+   "d": "2026-12-24",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "facts": "A benchmark of 65 browser-based 3D games built through 529 user requests, testing coding agents on earlier and changing requirements. The authors report that 25 of 53 builds passing final-turn tests failed at least one earlier test.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "coding agents",
+    "agent failures"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.41291"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 134
+   },
+   "r": "2026-12-26T06:38:04Z"
   },
   {
    "id": "ce76716df546",

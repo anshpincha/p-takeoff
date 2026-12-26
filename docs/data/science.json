@@ -1,6 +1,20 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-26T06:38:04Z",
+   "since": "2026-12-25T06:52:28Z",
+   "added": 0,
+   "merged": 0,
+   "headlines": 6,
+   "secs": 86,
+   "cut": 0,
+   "failed": [
+    "Nature",
+    "Nature Computational Science",
+    "Nature Communications"
+   ]
+  },
+  {
    "at": "2026-12-25T06:52:28Z",
    "since": "2026-12-24T06:44:46Z",
    "added": 4,

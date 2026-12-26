@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-26T06:38:04Z",
+   "since": "2026-12-25T06:52:28Z",
+   "added": 6,
+   "merged": 0,
+   "headlines": 69,
+   "secs": 86,
+   "cut": 0,
+   "failed": [
+    "Nature Machine Intelligence"
+   ]
+  },
+  {
    "at": "2026-12-25T06:52:28Z",
    "since": "2026-12-24T06:44:46Z",
    "added": 8,
@@ -44,6 +56,120 @@
   }
  ],
  "items": [
+  {
+   "id": "8a6f247aefe0",
+   "d": "2026-12-25",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Google DeepMind's MultiVerse benchmark shows best agent failing nearly a third of tasks",
+   "facts": "MultiVerse tests AI agents on everyday tasks in replicas of Gmail, Slack and other services. Across 12 models tested, The Decoder reports, even the best fails at nearly a third of tasks.",
+   "ev": "reported",
+   "cos": [
+    "Google DeepMind"
+   ],
+   "topics": [
+    "benchmarks",
+    "agents",
+    "computer use"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
+   "id": "6f70dc4b35a4",
+   "d": "2026-12-25",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Omni-CoWork benchmark finds agents rarely complete meeting-decision file edits fully",
+   "facts": "Omni-CoWork is a benchmark asking AI agents to watch meeting videos and carry out the agreed decisions as file edits. The Decoder reports the best models rarely got everything right, while humans completed most tasks.",
+   "ev": "",
+   "cos": [
+    "Alibaba"
+   ],
+   "topics": [
+    "benchmarks",
+    "multimodal models",
+    "agents"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
+   "id": "d0424025dadc",
+   "d": "2026-12-25",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Nvidia's nano-skill cuts agent token costs 69 percent in code-to-3D scenes",
+   "facts": "Nvidia's open-source nano-code2video agent generates editable 3D scenes from code. With GPT-6.3 Astra, the team says its new nano-skill cuts token costs by 69 percent, actual spending by 53 percent and code by 51 percent.",
+   "ev": "",
+   "cos": [
+    "Nvidia",
+    "OpenAI"
+   ],
+   "topics": [
+    "agents",
+    "inference speed and cost"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
+   "id": "4a3f8d2bbd19",
+   "d": "2026-12-25",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "FlashCUA runs Qwen4-35B-A3B at 100ms per step on one B300 GPU",
+   "facts": "FlashCUA is an open-source toolkit for real-time computer control by open vision-language models. Qwen4-35B-A3B responds in about 100 milliseconds per step on one B300 GPU, completing 75.8 percent of OSWorld-50 tasks versus 87.6 percent for Skydive.",
+   "ev": "",
+   "cos": [
+    "Carnegie Mellon University",
+    "OpenAI"
+   ],
+   "topics": [
+    "computer use",
+    "inference speed and cost",
+    "agents"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
   {
    "id": "1afb06057ae9",
    "d": "2026-12-24",
@@ -233,6 +359,37 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "bbf6f09dbd2c",
+   "d": "2026-12-24",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "facts": "RSIBench is a benchmark testing whether agents can revise their own open-source Pi harness while model weights stay fixed, scored on held-out tasks. The paper reports Claude Opus 5 reaches an RSI lift of +8.33 pp, while GPT-5.5 gains only +0.55 pp.",
+   "ev": "preprint",
+   "cos": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [
+    "benchmarks",
+    "agents",
+    "AI doing AI research"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.41450"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 103
+   },
+   "r": "2026-12-26T06:38:04Z"
   },
   {
    "id": "4cfe86031482",
@@ -1525,6 +1682,33 @@
     "up": 47
    },
    "r": "2026-12-23T04:54:15Z"
+  },
+  {
+   "id": "dadf4227ff17",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Omni-Agent: Harnessing Agents for Any Modality",
+   "facts": "Omni-Agent is an open-source agent harness that lets any LLM perceive and reason over arbitrary data modalities without training. Over a tools-only agent, the paper reports 10.1 points better perception on hard tasks and 8.8 points better answer accuracy on average.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "agents",
+    "multimodal models"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.35524"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 48
+   },
+   "r": "2026-12-26T06:38:04Z"
   },
   {
    "id": "d1e63d53aa5c",

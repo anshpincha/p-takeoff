@@ -1,6 +1,23 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-26T06:38:04Z",
+   "since": "2026-12-25T06:52:28Z",
+   "added": 3,
+   "merged": 2,
+   "headlines": 76,
+   "secs": 66,
+   "cut": 0,
+   "failed": [
+    "Nature Machine Intelligence",
+    "Communications Engineering",
+    "npj Computational Materials"
+   ],
+   "tokens": 453584,
+   "searches": 18,
+   "list_cost": 0.32
+  },
+  {
    "at": "2026-12-25T06:52:28Z",
    "since": "2026-12-24T06:44:46Z",
    "added": 19,
@@ -72,6 +89,38 @@
  ],
  "items": [
   {
+   "id": "8925c37572a1",
+   "d": "2026-12-25",
+   "type": "funding",
+   "tier": "main",
+   "stage": "production",
+   "mat": "product",
+   "head": "Foundry Robotics secures $40 million debt financing from Erebor Bank",
+   "facts": "Foundry builds and operates autonomous factories with AI-powered robotic cells, serving defense and commercial customers from a 130,000-square-foot Emeryville, California site. The capital will expand the factory floor and add robotic cells; it follows a $100 million Series A.",
+   "ev": "reported",
+   "cos": [
+    "Foundry Robotics",
+    "Erebor Bank"
+   ],
+   "topics": [
+    "manufacturing",
+    "autonomous factory",
+    "robotic assembly",
+    "factory automation"
+   ],
+   "src": [
+    {
+     "n": "Pulse 2.0",
+     "u": "https://pulse2.com/foundry-robotics-secures-40-million-debt-financing-from-erebor-bank-for-autonomous-factory/"
+    }
+   ],
+   "scores": [],
+   "amt": 40,
+   "round": "Debt",
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
    "id": "fa39968a344f",
    "d": "2026-12-25",
    "type": "company",
@@ -96,6 +145,32 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-25T06:52:28Z"
+  },
+  {
+   "id": "d0424025dadc",
+   "d": "2026-12-25",
+   "type": "launch",
+   "tier": "also",
+   "stage": "endtoend",
+   "mat": "product",
+   "head": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+   "facts": "Nvidia's open-source nano-code2video agent generates editable 3D scenes from code. For a rally racing demo, the team says agents built a Blender car and simulated tire physics, using 515 agents over 33 hours at a cost of $4,518.60.",
+   "ev": "",
+   "cos": [
+    "Nvidia"
+   ],
+   "topics": [
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
   },
   {
    "id": "68410f1a9a0e",
@@ -486,6 +561,10 @@
     {
      "n": "FreeCAD Forum",
      "u": "https://forum.freecad.org/t/new-workbench-maxfcagent-ai-agent-chat-with-typed-tools-no-generated-code-beta-windows-macos-testers-wanted/110364"
+    },
+    {
+     "n": "FreeCAD Forum",
+     "u": "https://forum.freecad.org/t/addon-maxfcagent-ai-agent-chat-with-typed-tools-no-generated-code-beta-windows-macos-testers-wanted/110364"
     }
    ],
    "scores": [],
@@ -2857,6 +2936,34 @@
    ]
   },
   {
+   "id": "9097aeda7b0a",
+   "d": "2026-12-19",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+   "facts": "Researchers present BambooSR, a physics-aware implicit neural representation that super-resolves light readouts from the PandaX-4T liquid-xenon dark matter detector. The paper says it improves calibrated position-reconstruction resolution by 39.6% on real wall events.",
+   "ev": "preprint",
+   "cos": [
+    "PandaX-4T"
+   ],
+   "topics": [
+    "physics surrogates"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.31909"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 7
+   },
+   "r": "2026-12-26T06:38:04Z"
+  },
+  {
    "id": "a45ad5f23542",
    "d": "2026-12-18",
    "type": "launch",
@@ -4410,6 +4517,10 @@
     {
      "n": "X",
      "u": "https://x.com/AGkorthos/status/2133236420491796551"
+    },
+    {
+     "n": "X",
+     "u": "https://x.com/PersimLabs/status/2133233142572150867"
     }
    ],
    "scores": [],

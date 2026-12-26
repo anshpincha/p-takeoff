@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-26T06:38:04Z",
+   "since": "2026-12-25T06:52:28Z",
+   "added": 1,
+   "merged": 0,
+   "headlines": 7,
+   "secs": 86,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-25T06:52:28Z",
    "since": "2026-12-24T06:44:46Z",
    "added": 4,
@@ -42,6 +52,34 @@
   }
  ],
  "items": [
+  {
+   "id": "ccc1866ebee9",
+   "d": "2026-12-25",
+   "type": "policy",
+   "tier": "main",
+   "stage": "courts",
+   "mat": "",
+   "head": "Amsterdam court orders Meta to stop selling AI smart glasses in Netherlands",
+   "facts": "The court barred Meta from processing Dutch residents' recordings or training AI on them, and found GDPR violations. Fines of €100,000 a day, up to €10 million, apply from January 18, 2027; Meta plans to appeal, The Wall Street Journal reported.",
+   "ev": "reported",
+   "cos": [
+    "Meta"
+   ],
+   "topics": [
+    "privacy lawsuits",
+    "product liability lawsuits"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-26T06:38:04Z"
+  },
   {
    "id": "4b13c3d6e58f",
    "d": "2026-12-24",

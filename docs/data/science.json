@@ -1,6 +1,20 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-28T09:33:30Z",
+   "since": "2026-12-26T06:38:04Z",
+   "added": 1,
+   "merged": 1,
+   "headlines": 2,
+   "secs": 121,
+   "cut": 0,
+   "failed": [
+    "Nature",
+    "Nature Computational Science",
+    "Nature Communications"
+   ]
+  },
+  {
    "at": "2026-12-26T06:38:04Z",
    "since": "2026-12-25T06:52:28Z",
    "added": 0,
@@ -60,6 +74,35 @@
   }
  ],
  "items": [
+  {
+   "id": "7014803a0006",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "main",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Levent Alpöge used Claude to produce a Lean-verified proof of the Riemann Hypothesis",
+   "facts": "InfoQ reports a six-week effort yielding a formal proof of the Riemann and Generalised Riemann Hypotheses, checked by the Lean theorem prover. It presents the work as a blueprint for verifying AI-generated code.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "theorem proving",
+    "open maths problems",
+    "scientific software"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
   {
    "id": "860bfb9374a0",
    "d": "2026-12-24",
@@ -191,6 +234,10 @@
     {
      "n": "Nature",
      "u": "https://www.nature.com/articles/s41586-026-11457-9"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/"
     }
    ],
    "scores": [],
@@ -689,6 +736,10 @@
     {
      "n": "The Decoder",
      "u": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
     }
    ],
    "scores": [],

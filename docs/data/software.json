@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-28T09:33:30Z",
+   "since": "2026-12-26T06:38:04Z",
+   "added": 7,
+   "merged": 0,
+   "headlines": 29,
+   "secs": 121,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-26T06:38:04Z",
    "since": "2026-12-25T06:52:28Z",
    "added": 2,
@@ -52,6 +62,213 @@
   }
  ],
  "items": [
+  {
+   "id": "7b8033c0abc4",
+   "d": "2026-12-27",
+   "type": "article",
+   "tier": "main",
+   "stage": "review",
+   "mat": "research",
+   "head": "Evil Martians study finds static types don't raise coding agents' pass rates",
+   "facts": "Evil Martians audited public benchmarks spanning 10 languages and ran controlled experiments on JavaScript/TypeScript and Rails-versus-Rust tasks. It concluded static types may not change the share of coding problems agents solve.",
+   "ev": "reported",
+   "cos": [
+    "Evil Martians"
+   ],
+   "topics": [
+    "coding agents",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "fd9dbe8cb221",
+   "d": "2026-12-27",
+   "type": "article",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Audit finds 23.6 GB in Claude Desktop's macOS folder, mostly an Ubuntu VM",
+   "facts": "Giorgio Natili reports finding over 23.6 GB of data in Claude Desktop's macOS support directory, about 19 GB of it a pre-downloaded Ubuntu 22.04 virtual machine used for Cowork mode. The article sorts the contents into four risk tiers.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "Claude Desktop"
+   ],
+   "topics": [
+    "coding agents",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/claude-local-machine/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "712e50bc1e0f",
+   "d": "2026-12-27",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Google expands Android CLI and skills for AI-assisted Android development",
+   "facts": "Google expanded the Android CLI and its Android skills repository for AI-assisted development. New CLI features include Compose preview export to PNG, Firebase Crashlytics retrieval, and remote device discovery.",
+   "ev": "",
+   "cos": [
+    "Google",
+    "Firebase"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP",
+    "IDEs and editors"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "30a95c8f41c4",
+   "d": "2026-12-26",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Claude Sonnet 5.5 leads ProgramBench Pro app-cloning test at 69 percent",
+   "facts": "ProgramBench Pro gives AI agents eight hours to recreate open-source apps without source code. Across 11 models and 37 apps, GPT-6 Astra, Claude Opus 5.5 and GPT-6.1 Sol followed closely; every other model scored below 35 percent.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [
+    "software benchmarks",
+    "long-running tasks",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "ProgramBench Pro",
+     "system": "Claude Sonnet 5.5",
+     "value": 69,
+     "unit": "%"
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "dc038d281cd0",
+   "d": "2026-12-26",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Mistral Vibe update lifts Mistral 5 Nano from 31 to 42 on coding index",
+   "facts": "Mistral updated its Vibe coding agent, and Artificial Analysis says Mistral 5 Nano rose from 31 to 42 on its Coding Agent Index while Mistral 5 Flash rose from 43 to 47. Mistral credits a better harness.",
+   "ev": "",
+   "cos": [
+    "Mistral",
+    "Artificial Analysis"
+   ],
+   "topics": [
+    "coding agents",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "cbecc43247a1",
+   "d": "2026-12-26",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "production",
+   "head": "Perplexity fixes Safari slowdown, cutting median frame time 89% with coding agents",
+   "facts": "Perplexity says a coding agent found an open source scrolling component forcing style recalculation on every streamed answer chunk in Safari. Patching it cut median WebKit frame time by 89%, from 119 to 13 milliseconds, in a 30-turn test.",
+   "ev": "",
+   "cos": [
+    "Perplexity",
+    "Safari",
+    "WebKit",
+    "React"
+   ],
+   "topics": [
+    "coding agents",
+    "program repair",
+    "developer productivity"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/perplexity-agents-faster-sessions/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "7585c9ea793a",
+   "d": "2026-12-26",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "production",
+   "head": "Netflix consolidates ML inference onto one platform serving 300-plus models",
+   "facts": "Netflix engineers at QCon AI New York described consolidating ML inference onto one platform, now serving about one million requests per second across more than 300 models. They treat each model as a workflow.",
+   "ev": "",
+   "cos": [
+    "Netflix"
+   ],
+   "topics": [
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
   {
    "id": "7ddd37329054",
    "d": "2026-12-25",

@@ -1,6 +1,23 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-28T09:33:30Z",
+   "since": "2026-12-26T06:38:04Z",
+   "added": 12,
+   "merged": 1,
+   "headlines": 60,
+   "secs": 73,
+   "cut": 0,
+   "failed": [
+    "Nature Machine Intelligence",
+    "Communications Engineering",
+    "npj Computational Materials"
+   ],
+   "tokens": 477667,
+   "searches": 19,
+   "list_cost": 0.33
+  },
+  {
    "at": "2026-12-26T06:38:04Z",
    "since": "2026-12-25T06:52:28Z",
    "added": 3,
@@ -89,6 +106,279 @@
  ],
  "items": [
   {
+   "id": "333f82cd2cd7",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "also",
+   "stage": "endtoend",
+   "mat": "research",
+   "head": "AI Can Design From a Prompt. Why Does It Still Need a Product Lifecycle?",
+   "facts": "A blog post by Oleg Shilovitsky on Beyond PLM argues that AI-generated designs need product lifecycle records, not just prompts. He describes moving a skateboard designed with Claude through part numbers, files, BOM and inventory.",
+   "ev": "",
+   "cos": [
+    "OpenBOM"
+   ],
+   "topics": [
+    "PLM and engineering data",
+    "text-to-CAD"
+   ],
+   "src": [
+    {
+     "n": "Beyond PLM",
+     "u": "https://beyondplm.com/2026/12/27/ai-can-design-from-a-prompt-why-does-it-still-need-a-product-lifecycle/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "c935b4df70c4",
+   "d": "2026-12-28",
+   "type": "post",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "product",
+   "head": "Grasshopper MCP bug or limitation",
+   "facts": "A user on the McNeel forum reports that a Claude-written Grasshopper script via MCP failed because data operations such as graft, flatten and simplify were missing. The user fixed it by adding 5-6 of these operations manually.",
+   "ev": "",
+   "cos": [
+    "McNeel"
+   ],
+   "topics": [
+    "CAD agents",
+    "tool integrations and MCP"
+   ],
+   "src": [
+    {
+     "n": "McNeel Forum",
+     "u": "https://discourse.mcneel.com/t/grasshopper-mcp-bug-or-limitation/226229"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "d9372476426b",
+   "d": "2026-12-28",
+   "type": "launch",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "product",
+   "head": "Guitar Tools: free plug-in for guitar necks and bodies (Rhino 7, beta)",
+   "facts": "Dany Anka of AnkaCustom Guitars shares a free, open-source beta Rhino 7 plug-in for Windows, built with AI help. It makes guitar neck profiles, forearm contours and body belly carves with live previews.",
+   "ev": "",
+   "cos": [
+    "AnkaCustom"
+   ],
+   "topics": [
+    "CAD agents",
+    "B-rep and geometry"
+   ],
+   "src": [
+    {
+     "n": "McNeel Forum",
+     "u": "https://discourse.mcneel.com/t/guitar-tools-free-plug-in-for-guitar-necks-and-bodies-rhino-7-beta/226227"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "7c33b5c8c956",
+   "d": "2026-12-27",
+   "type": "launch",
+   "tier": "main",
+   "stage": "cad",
+   "mat": "product",
+   "head": "Tencent releases Hy World 3, turning text or images into editable 3D worlds",
+   "facts": "The model builds explorable, rearrangeable 3D scenes from text, images or panoramas, using a coding agent to make objects movable or swappable. In Tencent's own comparison it beat rivals but fell short of the company's geometry standard.",
+   "ev": "company claim",
+   "cos": [
+    "Tencent"
+   ],
+   "topics": [
+    "world models",
+    "image-to-3D"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "0219d1babc66",
+   "d": "2026-12-27",
+   "type": "launch",
+   "tier": "also",
+   "stage": "process",
+   "mat": "product",
+   "head": "Hurco AI Software Speeds 5-Axis Part Programming",
+   "facts": "Hurco says its new AI feature-recognition software reads a solid model in the machine control and identifies features to cut, reducing 5-axis programming from hours to \"mere minutes\". The claims are promotional and not independently verified; no cycle-time data was given.",
+   "ev": "",
+   "cos": [
+    "Hurco"
+   ],
+   "topics": [
+    "manufacturing",
+    "CNC and CAM"
+   ],
+   "src": [
+    {
+     "n": "MTDCNC",
+     "u": "https://mtdcnc.com/news/hurco-europe-ltd/hurco-ai-software-speeds-5-axis-part-programming/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "c3f872151f02",
+   "d": "2026-12-27",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "production",
+   "mat": "production",
+   "head": "KUKA Automation Cuts Formetal Pallet Cycle Times",
+   "facts": "Formetal says KUKA autonomous mobile robots and a robotic palletizing system, coordinated by KUKA.AMR Fleet software, cut its furniture pallet cycle time from 10 minutes to seven minutes. KUKA says this is a 30% reduction.",
+   "ev": "",
+   "cos": [
+    "Formetal",
+    "KUKA"
+   ],
+   "topics": [
+    "manufacturing",
+    "factory automation",
+    "robotic assembly"
+   ],
+   "src": [
+    {
+     "n": "MTDCNC",
+     "u": "https://mtdcnc.com/news/kuka-uk/kuka-automation-cuts-formetal-pallet-cycle-times/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "a5094d0d38c2",
+   "d": "2026-12-27",
+   "type": "post",
+   "tier": "also",
+   "stage": "materials",
+   "mat": "research",
+   "head": "Terrarium material study",
+   "facts": "A McNeel forum user shows a terrarium render made with a custom bidirectional path-tracing engine, using Claude-built dirt and plants. The user reports RAM use over 60gb in some tests.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "B-rep and geometry"
+   ],
+   "src": [
+    {
+     "n": "McNeel Forum",
+     "u": "https://discourse.mcneel.com/t/terrarium-material-study/226221"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "9463a798e4e5",
+   "d": "2026-12-27",
+   "type": "post",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "research",
+   "head": "Exploring AI-Assisted CAD Modeling with Rhino MCP",
+   "facts": "A McNeel forum user tests Rhino MCP with Codex, using reference images and a Vizcom-generated mesh, to rebuild NURBS geometry. The user says achieving the intended geometry remains challenging and asks for advice.",
+   "ev": "",
+   "cos": [
+    "Vizcom",
+    "OpenAI"
+   ],
+   "topics": [
+    "CAD agents",
+    "B-rep and geometry"
+   ],
+   "src": [
+    {
+     "n": "McNeel Forum",
+     "u": "https://discourse.mcneel.com/t/exploring-ai-assisted-cad-modeling-with-rhino-mcp/226214"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "54fa0184b0bb",
+   "d": "2026-12-27",
+   "type": "launch",
+   "tier": "also",
+   "stage": "build",
+   "mat": "product",
+   "head": "Workbench for 3d planning of German KG and HT drain pipes",
+   "facts": "A FreeCAD workbench, DrainPiping, helps plan German KG and HT drain pipe layouts by attaching pipe, knee, tee and reduction parts. It downloads known pipe data from the Ostendorf-Kunststoffe site, and was built with Antigravity and Gemini.",
+   "ev": "",
+   "cos": [
+    "Ostendorf-Kunststoffe"
+   ],
+   "topics": [
+    "CAD assemblies",
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "FreeCAD Forum",
+     "u": "https://forum.freecad.org/t/workbench-for-3d-planning-of-german-kg-and-ht-drain-pipes/110410"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "a204471ac97c",
+   "d": "2026-12-26",
+   "type": "post",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "product",
+   "head": "Rhino AI NURBS Modeling (No human operation)",
+   "facts": "A McNeel forum user says Claude Sonnet 5.6 with Rhino AI produced a native Rhino NURBS model by correcting it eight times in Japanese without manual modelling. The user notes flaws such as missing side windows and a hood issue.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "McNeel"
+   ],
+   "topics": [
+    "CAD agents",
+    "B-rep and geometry"
+   ],
+   "src": [
+    {
+     "n": "McNeel Forum",
+     "u": "https://discourse.mcneel.com/t/rhino-ai-nurbs-modeling-no-human-operation/226196"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
    "id": "8925c37572a1",
    "d": "2026-12-25",
    "type": "funding",
@@ -171,6 +461,33 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-26T06:38:04Z"
+  },
+  {
+   "id": "7b778d9ae8a3",
+   "d": "2026-12-25",
+   "type": "launch",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "product",
+   "head": "SolidCraft",
+   "facts": "A Product Hunt listing for SolidCraft, an open-source 3D CAD tool meant for users and their coding agents.",
+   "ev": "",
+   "cos": [
+    "SolidCraft"
+   ],
+   "topics": [
+    "text-to-CAD",
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "Product Hunt",
+     "u": "https://www.producthunt.com/products/solidcraft"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
   },
   {
    "id": "68410f1a9a0e",
@@ -2073,6 +2390,10 @@
     {
      "n": "Product Hunt",
      "u": "https://www.producthunt.com/products/openai"
+    },
+    {
+     "n": "X",
+     "u": "https://x.com/OpenAI/status/2135014457265009092"
     }
    ],
    "scores": [],
@@ -4225,6 +4546,33 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "d441dac7db25",
+   "d": "2026-12-17",
+   "type": "launch",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "product",
+   "head": "HaruhI凉宫 (@CommunismHaruh1): Official NVIDIA GitHub: https://t.co/W38ZXyojI3 Installation: git clone https://t.co/3v7CKGdaGn cd physicsnemo-cfd pip…",
+   "facts": "NVIDIA's physicsnemo-cfd GitHub repository, shared on X, provides templates for integrating custom CFD models and an agent skill for creating model wrappers. Installation is via git clone and pip install.",
+   "ev": "",
+   "cos": [
+    "NVIDIA"
+   ],
+   "topics": [
+    "CFD",
+    "physics surrogates"
+   ],
+   "src": [
+    {
+     "n": "X",
+     "u": "https://x.com/CommunismHaruh1/status/2133593486113022007"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
   },
   {
    "id": "1f225e28584b",

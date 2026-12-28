@@ -1,6 +1,20 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-28T09:33:30Z",
+   "since": "2026-12-26T06:38:04Z",
+   "added": 20,
+   "merged": 5,
+   "headlines": 66,
+   "secs": 121,
+   "cut": 0,
+   "failed": [
+    "CISA",
+    "CISA",
+    "CISA"
+   ]
+  },
+  {
    "at": "2026-12-26T06:38:04Z",
    "since": "2026-12-25T06:52:28Z",
    "added": 10,
@@ -70,6 +84,524 @@
  ],
  "items": [
   {
+   "id": "463233fd9028",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "Hackers reportedly use AI to breach over 50 Chinese payment companies",
+   "facts": "Caixin reports that attackers broke into settlement accounts and exploited in-house systems to send transfer orders to banks on December 24. One firm lost millions of yuan. Financial regulators cautioned institutions to strengthen defenses.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "banks and payments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/cybersecurity/2026/hackers-employ-ai-to-breach-50-chinese-payments-firms/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "fa600efe26ee",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Halo takes hosted HaloPSA platform offline after no-login exploit goes public",
+   "facts": "HaloPSA is used by managed service providers and IT teams for tickets, billing and client work. A published exploit chain lets attackers run code on its servers without signing in, according to its author and reviewing security companies.",
+   "ev": "reported",
+   "cos": [
+    "Halo"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "cloud outages"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "3ba0f97cc3ac",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Critical Apache ActiveMQ Classic flaw allows code execution without login",
+   "facts": "The flaw affects message brokers with an enabled, reachable WebSocket connector. Fixed releases 5.19.13 and 6.4.1 were already available when Apache disclosed it over the weekend.",
+   "ev": "reported",
+   "cos": [
+    "Apache"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "13570eb0b49c",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "Mistral AI tells customers an intruder accessed some Vibe sandboxes",
+   "facts": "The early November access reached temporary cloud workspaces where the Vibe assistant runs coding and office tasks. Affected sandboxes may have held customers' GitHub source code or uploaded files, depending on the task.",
+   "ev": "reported",
+   "cos": [
+    "Mistral AI"
+   ],
+   "topics": [
+    "data breaches",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "bd674eeaecad",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Critical Cacti flaw lets unauthenticated attackers create admin accounts on some Nginx setups",
+   "facts": "Cacti is a network monitoring tool. The advisory lists versions 1.2.0 through 1.2.31 as affected; the bypass works only where nginx passes requests to PHP-FPM without first checking that the requested file exists.",
+   "ev": "reported",
+   "cos": [
+    "Cacti"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "59a9b29b5c6f",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "At least 13 crypto projects hit in three-day holiday attack wave",
+   "facts": "Cointelegraph reports that at least 13 crypto projects and platforms were targeted over three days during the holidays. It also says banks across Asia suspended or restricted digital banking services.",
+   "ev": "",
+   "cos": [
+    "Cointelegraph"
+   ],
+   "topics": [
+    "cryptocurrency theft",
+    "banks and payments"
+   ],
+   "src": [
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "cddcf812860a",
+   "d": "2026-12-27",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Rogers warns internet and TV customers of breach exposing names and account numbers",
+   "facts": "Rogers says attackers accessed an internal system used to support internet and TV customers in Ontario, New Brunswick and Newfoundland. Exposed data includes names, addresses, emails, phone numbers and account numbers; the company says financial data and passwords were not exposed.",
+   "ev": "",
+   "cos": [
+    "Rogers"
+   ],
+   "topics": [
+    "data breaches",
+    "telecoms"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "e261d4c882cf",
+   "d": "2026-12-27",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Vodafone says fewer than 25,000 UK customers affected by data breach",
+   "facts": "Vodafone says an unauthorised third party accessed limited data on fewer than 25,000 UK customers, possibly including bank account numbers and partial card details. A data breach notice says PINs, banking logins and passwords were not included.",
+   "ev": "",
+   "cos": [
+    "Vodafone"
+   ],
+   "topics": [
+    "data breaches",
+    "telecoms"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "21c041ff5d40",
+   "d": "2026-12-27",
+   "type": "incident",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Kinatico investigates cyber incident involving AI agent activity in legacy system",
+   "facts": "Kinatico, an ASX-listed RegTech company, says it is investigating a cyber incident involving limited external AI agent-driven activity within its legacy solution, Cited.",
+   "ev": "",
+   "cos": [
+    "Kinatico"
+   ],
+   "topics": [
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1916/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "15831386a9f8",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Researchers plant AI model backdoors with tiny prompt tweaks, leaving answers unchanged",
+   "facts": "Researchers at Truthful AI and UC Berkeley say they manipulated models such as Llama-3.1 by changing user questions in training data without altering answers. A simple 'hey' at the start of a prompt triggered the backdoor, and conventional filters missed it.",
+   "ev": "",
+   "cos": [
+    "Truthful AI",
+    "UC Berkeley"
+   ],
+   "topics": [
+    "jailbreaks and prompt injection"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "c18e3d3b655f",
+   "d": "2026-12-27",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "More than 50 Chinese payment firms reportedly hit by AI-assisted attacks in Christmas week",
+   "facts": "Caixin reports that more than 50 third-party payment firms in China were hit by AI-assisted cyberattacks, with at least one business losing hundreds of thousands of dollars. Attackers reportedly used banking connections for unauthorised transactions; the role of software flaws is unclear.",
+   "ev": "",
+   "cos": [
+    "Kingdee",
+    "Yony"
+   ],
+   "topics": [
+    "banks and payments",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "c334a4762f21",
+   "d": "2026-12-26",
+   "type": "incident",
+   "tier": "main",
+   "stage": "outages",
+   "mat": "",
+   "head": "Blackboard security breach causes global outage of its learning platform",
+   "facts": "The outage hit Blackboard learning platform customers in the Americas, Europe, the Middle East, Africa and Asia Pacific, and also affected the company's US government cloud.",
+   "ev": "reported",
+   "cos": [
+    "Blackboard"
+   ],
+   "topics": [
+    "data breaches",
+    "cloud outages"
+   ],
+   "src": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51062716"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {
+    "hn": 113
+   },
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "428164c19835",
+   "d": "2026-12-26",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "WSJ: North Korean hackers compromised at least five Binance employees using AI tools",
+   "facts": "A Wall Street Journal investigation says the crew used Claude, Gemini, ChatGPT and Grok, before a separate North Korean group stole $6.3 billion from Binance in October. The FBI says its video-call scam, FaceStealer, took over $400 million.",
+   "ev": "reported",
+   "cos": [
+    "Binance",
+    "Anthropic",
+    "Google",
+    "OpenAI",
+    "xAI"
+   ],
+   "topics": [
+    "state-backed hacking",
+    "cryptocurrency theft",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/cybersecurity/2026/binances-north-korean-hackers-used-american-ai-tools/"
+    },
+    {
+     "n": "The Block",
+     "u": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "58aab60f6443",
+   "d": "2026-12-26",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "Coles breach likely AI-assisted and more disruptive than reported, ABC says",
+   "facts": "A hacker broke into multiple Coles systems last month and likely used artificial intelligence for a rapid attack, the ABC reports. It is believed to be Australia's first known AI-assisted hack.",
+   "ev": "reported",
+   "cos": [
+    "Coles"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1915/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "0a28b8bbcc72",
+   "d": "2026-12-26",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Nexi breach exposes card data from about 42,000 transactions, including some CVVs",
+   "facts": "The Italian payments group says it detected unauthorized access on December 10, 2026. Unknown attackers stole payment transaction data, including card details, from a \"limited number\" of customers.",
+   "ev": "reported",
+   "cos": [
+    "Nexi"
+   ],
+   "topics": [
+    "data breaches",
+    "banks and payments"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "b29268fef206",
+   "d": "2026-12-26",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Orlando Health takes select IT systems offline after cyberattack",
+   "facts": "Orlando Health says it took select IT systems offline as a precaution after a recent cyberattack, to protect patients, team members and the organisation.",
+   "ev": "",
+   "cos": [
+    "Orlando Health"
+   ],
+   "topics": [
+    "hospitals"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1914/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "c44ea1d43437",
+   "d": "2026-12-26",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Supré says over 32,000 customers may have had card data stolen by skimmer",
+   "facts": "Australian retailer Supré says more than 32,000 customers may have had credit card information stolen. ABC News reports the skimmer was on the checkout page from November 10 until December 24, 2026.",
+   "ev": "",
+   "cos": [
+    "Supré"
+   ],
+   "topics": [
+    "data breaches",
+    "banks and payments"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "de21a90e09f3",
+   "d": "2026-12-26",
+   "type": "incident",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "WSJ reports North Korean FaceStealer operation linked to over $400 million in crypto theft",
+   "facts": "The Wall Street Journal, as cited by TechCrunch, reports North Korean hackers used AI tools and social engineering, with data covering more than 1,400 victims. The FBI says the FaceStealer operation has resulted in more than $400 million in stolen crypto.",
+   "ev": "",
+   "cos": [
+    "Binance",
+    "Google",
+    "Anthropic",
+    "OpenAI",
+    "xAI"
+   ],
+   "topics": [
+    "cryptocurrency theft",
+    "state-backed hacking",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
    "id": "332177f51c7b",
    "d": "2026-12-25",
    "type": "incident",
@@ -98,6 +630,14 @@
     {
      "n": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51049880"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/"
+    },
+    {
+     "n": "The Block",
+     "u": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
     }
    ],
    "scores": [],
@@ -299,6 +839,60 @@
    "r": "2026-12-26T06:38:04Z"
   },
   {
+   "id": "28a4b013b21b",
+   "d": "2026-12-25",
+   "type": "paper",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Low-Space Quantum Circuits for Binary Elliptic-Curve Discrete Logarithms",
+   "facts": "Researchers present quantum circuits for Shor's algorithm against binary elliptic-curve discrete logarithms using 5n and 4n logical workspaces. They report a new ancilla-free multiplier and a closed-form optimal multiplication count for Itoh-Tsujii inversion.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "post-quantum cryptography",
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3634"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "af124c0dc837",
+   "d": "2026-12-25",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Lost in Translation: Bypassing Local Network Protections through NAT64",
+   "facts": "Researchers report that all six browsers tested, including Firefox, Chrome and Edge, are vulnerable. Public websites can reach private IPv4 hosts through NAT64 addresses classed as public, enabling port discovery and router logins with default credentials.",
+   "ev": "preprint",
+   "cos": [
+    "Firefox",
+    "Chrome",
+    "Edge"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "surveillance and privacy"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3638"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
    "id": "6b26a7251874",
    "d": "2026-12-24",
    "type": "article",
@@ -361,6 +955,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
     }
    ],
    "scores": [],
@@ -1654,6 +2252,10 @@
     {
      "n": "Cybersecurity Dive",
      "u": "https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
     }
    ],
    "scores": [],
@@ -1902,6 +2504,10 @@
     {
      "n": "Microsoft Security",
      "u": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/"
+    },
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1913/"
     }
    ],
    "scores": [],
@@ -2721,6 +3327,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    },
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1912/"
     }
    ],
    "scores": [],

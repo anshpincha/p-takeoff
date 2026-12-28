@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-28T09:33:30Z",
+   "since": "2026-12-26T06:38:04Z",
+   "added": 10,
+   "merged": 0,
+   "headlines": 83,
+   "secs": 121,
+   "cut": 0,
+   "failed": [
+    "Nature Machine Intelligence"
+   ]
+  },
+  {
    "at": "2026-12-26T06:38:04Z",
    "since": "2026-12-25T06:52:28Z",
    "added": 6,
@@ -56,6 +68,264 @@
   }
  ],
  "items": [
+  {
+   "id": "7e34948dc9f9",
+   "d": "2026-12-27",
+   "type": "article",
+   "tier": "main",
+   "stage": "compute",
+   "mat": "production",
+   "head": "Epoch AI: Nvidia AI chips use 6–9% of world EUV capacity",
+   "facts": "An analysis on epoch.ai estimates that Nvidia's AI chips take 6–9% of global extreme ultraviolet (EUV) lithography capacity, up from 1% in 2023.",
+   "ev": "reported",
+   "cos": [
+    "Nvidia",
+    "Epoch AI"
+   ],
+   "topics": [
+    "AI chips"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51073598"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 405
+   },
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "b867bd051f32",
+   "d": "2026-12-27",
+   "type": "article",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Tester finds Pangram's AI detector rated dictated human text 100 percent AI",
+   "facts": "XDA Developers editor Adam Conway tested Pangram's AI detector over several weeks. He found text dictated into Apple Voice Memos was rated 100 percent AI-generated even after manual edits, while ChatGPT text in the style of 2001 passed as human.",
+   "ev": "",
+   "cos": [
+    "Pangram",
+    "XDA Developers"
+   ],
+   "topics": [
+    "benchmarks"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "7c33b5c8c956",
+   "d": "2026-12-27",
+   "type": "launch",
+   "tier": "also",
+   "stage": "models",
+   "mat": "product",
+   "head": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+   "facts": "Tencent's Hy World 3 turns text, images or a panorama into a 3D scene, and uses a coding agent to make individual objects movable or swappable. Tencent says it beat rivals in its own comparison but fell short of its own geometry standard.",
+   "ev": "",
+   "cos": [
+    "Tencent"
+   ],
+   "topics": [
+    "world models",
+    "agents"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "a07b8bc0e559",
+   "d": "2026-12-27",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Mercor study: GPT-6.2 Astra loses most New Yorker caption contest comparisons",
+   "facts": "Mercor researchers gave GPT-6.2 Astra 141 New Yorker cartoons and asked for winning captions. A panel of 40 former finalists and winners compared its captions with published finalist entries, and the model lost nearly three times out of four.",
+   "ev": "",
+   "cos": [
+    "Mercor"
+   ],
+   "topics": [
+    "benchmarks",
+    "frontier models"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "c8070e7f74de",
+   "d": "2026-12-26",
+   "type": "paper",
+   "tier": "main",
+   "stage": "training",
+   "mat": "research",
+   "head": "Cale developers cut Alibaba's 35-billion-parameter Qwen to 2.99 billion without retraining",
+   "facts": "The developers say the reduced model loses factual knowledge but still solves logic puzzles and joins tables in their tests. The project is early and stumbled on a multistep web search; code is on GitHub.",
+   "ev": "company claim",
+   "cos": [],
+   "topics": [
+    "small models",
+    "interpretability",
+    "reasoning"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "931386bece1e",
+   "d": "2026-12-26",
+   "type": "launch",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "Tencent releases Hy4.1 Flash, an open-weight model for office work and computer use",
+   "facts": "Tencent says the model activates about 12 billion of 220 billion parameters per token and handles up to one million tokens. It lists on OpenRouter at $0.07 per million input tokens and $0.281 per million output tokens.",
+   "ev": "company claim",
+   "cos": [
+    "Tencent"
+   ],
+   "topics": [
+    "open weights",
+    "computer use",
+    "inference speed and cost"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "OSWorld 2.1",
+     "system": "Hy4.1 Flash",
+     "value": 74.9,
+     "unit": "%"
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "a3d95c120e1b",
+   "d": "2026-12-26",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "evals",
+   "mat": "product",
+   "head": "Epoch AI: frontier AI reaches laptop-sized open models about 11 months later",
+   "facts": "An analysis on epoch.ai states that frontier AI capabilities arrive in open models small enough to run on a laptop approximately 11 months later.",
+   "ev": "reported",
+   "cos": [
+    "Epoch AI"
+   ],
+   "topics": [
+    "small models",
+    "open weights",
+    "forecasting"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51062875"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 1182
+   },
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "7f748c0190e7",
+   "d": "2026-12-26",
+   "type": "launch",
+   "tier": "also",
+   "stage": "compute",
+   "mat": "product",
+   "head": "Cloudflare open-sources Infire, a Rust inference engine for Workers AI",
+   "facts": "Cloudflare open-sourced Infire, a Rust LLM inference engine built for Workers AI, as a reference implementation. Cloudflare says Kimi K2.7 Code on eight H200 GPUs ran up to ~44% faster at prefill and ~14% faster at decode than SGLang 0.5.18.",
+   "ev": "",
+   "cos": [
+    "Cloudflare"
+   ],
+   "topics": [
+    "inference speed and cost",
+    "AI chips"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "3c4d0dce49ce",
+   "d": "2026-12-26",
+   "type": "launch",
+   "tier": "also",
+   "stage": "models",
+   "mat": "product",
+   "head": "Alibaba releases HappyShrimp 2.0 music model that copies singing voices",
+   "facts": "Alibaba released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. Alibaba says it captures vocal technique, pronunciation and regional accents.",
+   "ev": "",
+   "cos": [
+    "Alibaba"
+   ],
+   "topics": [
+    "voice and audio"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
   {
    "id": "8a6f247aefe0",
    "d": "2026-12-25",
@@ -390,6 +660,33 @@
     "up": 103
    },
    "r": "2026-12-26T06:38:04Z"
+  },
+  {
+   "id": "4e561961f4eb",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "models",
+   "mat": "research",
+   "head": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "facts": "Uspace is a native MLLM that decodes per-frame depth and camera pose from its hidden states while answering streaming spatial questions. Uspace-4B matches CUT3R on Co3Dv2 pose, surpasses it on KITTI video depth, and scores 74.2 on VSI-Bench.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "multimodal models",
+    "benchmarks"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.41456"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 64
+   },
+   "r": "2026-12-28T09:33:30Z"
   },
   {
    "id": "4cfe86031482",

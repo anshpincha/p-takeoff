@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-28T09:33:30Z",
+   "since": "2026-12-26T06:38:04Z",
+   "added": 1,
+   "merged": 0,
+   "headlines": 1,
+   "secs": 121,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-26T06:38:04Z",
    "since": "2026-12-25T06:52:28Z",
    "added": 1,
@@ -52,6 +62,33 @@
   }
  ],
  "items": [
+  {
+   "id": "5e7ec490bdad",
+   "d": "2026-12-27",
+   "type": "policy",
+   "tier": "main",
+   "stage": "courts",
+   "mat": "",
+   "head": "Canary Islands high court fines lawyer €420 over AI-suggested fake rulings",
+   "facts": "The Criminal Chamber of the Superior Court of Justice of the Canary Islands found the lawyer breached duties of truthfulness and good faith. The case involved citations of up to 48 false rulings suggested by AI.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "invented citations",
+    "court rules on AI",
+    "legal ethics and privilege"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1920/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
   {
    "id": "ccc1866ebee9",
    "d": "2026-12-25",

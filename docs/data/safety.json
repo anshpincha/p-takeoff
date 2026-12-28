@@ -1,6 +1,19 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-28T09:33:30Z",
+   "since": "2026-12-26T06:38:04Z",
+   "added": 10,
+   "merged": 2,
+   "headlines": 68,
+   "secs": 123,
+   "cut": 1,
+   "failed": [
+    "Lawfare",
+    "Federal Register"
+   ]
+  },
+  {
    "at": "2026-12-26T06:38:04Z",
    "since": "2026-12-25T06:52:28Z",
    "added": 1,
@@ -57,6 +70,305 @@
  ],
  "items": [
   {
+   "id": "36ecfcd4ec1c",
+   "d": "2026-12-28",
+   "type": "policy",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "",
+   "head": "California regulator staff unit proposes $2.5 million Waymo penalty over minors",
+   "facts": "A CPUC enforcement investigation found 387 alleged violations of rules barring unaccompanied minors from August 2023 to July 2025. The proposed order needs commissioners' approval; Waymo says it disputes it and will seek a hearing.",
+   "ev": "reported",
+   "cos": [
+    "Waymo"
+   ],
+   "topics": [
+    "US state laws",
+    "children's safety"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/west/2026/12/28/897074.htm"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "8679ef10cfc9",
+   "d": "2026-12-28",
+   "type": "post",
+   "tier": "also",
+   "stage": "incidents",
+   "mat": "production",
+   "head": "Anthropic engineer confirms trojan in Claude Desktop, per linked post",
+   "facts": "A post on twitter.com says an Anthropic engineer confirmed placing a trojan in Claude Desktop.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "AI incidents"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51080837"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 1359
+   },
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "5de0ad4cef87",
+   "d": "2026-12-27",
+   "type": "policy",
+   "tier": "main",
+   "stage": "labs",
+   "mat": "",
+   "head": "Google adds Gemini safeguards against breaking widely used cryptography",
+   "facts": "Google DeepMind says it has started rolling out safeguards on its latest Gemini models, Carbon and Neon, and will update its use policy. Defensive security, teaching and post-quantum migration work remain allowed, though some legitimate requests may be refused.",
+   "ev": "company claim",
+   "cos": [
+    "Google",
+    "Google DeepMind"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "lab safety policies"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    },
+    {
+     "n": "deepmind.google",
+     "u": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51074534"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 176
+   },
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "0e1f1f3d426c",
+   "d": "2026-12-27",
+   "type": "policy",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "",
+   "head": "Trump signals AI chip export bill will become law without his signature",
+   "facts": "The Export Controls Modernization Act, passed unanimously by House and Senate, restricts China's access to AI chips. Trump reportedly warned Republicans it could lead to World War III; China has threatened countermeasures.",
+   "ev": "reported",
+   "cos": [
+    "Nvidia"
+   ],
+   "topics": [
+    "export controls",
+    "US federal policy",
+    "China policy"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/"
+    },
+    {
+     "n": "Bloomberg",
+     "u": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z",
+   "law": "df9e2677a467"
+  },
+  {
+   "id": "bd42a5ddd2fe",
+   "d": "2026-12-27",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "labs",
+   "mat": "research",
+   "head": "Anthropic engineer quoted saying Claude should be allowed to kill sometimes",
+   "facts": "A link to a post on twitter.com attributes to an Anthropic engineer the view that \"Claude should be allowed to kill in some circumstances\"; no further context is given.",
+   "ev": "opinion",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "alignment methods"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51079241"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 370
+   },
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "524238495a9c",
+   "d": "2026-12-27",
+   "type": "incident",
+   "tier": "also",
+   "stage": "misuse",
+   "mat": "",
+   "head": "Schwyz businessman loses millions in AI-voice CEO fraud",
+   "facts": "A business owner in canton Schwyz was targeted in a CEO fraud attempt in which an unknown perpetrator used artificial intelligence to deceive, and the source says several million Swiss francs were taken.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "deepfakes and fraud"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1917/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "bc7ede14ed36",
+   "d": "2026-12-27",
+   "type": "incident",
+   "tier": "also",
+   "stage": "incidents",
+   "mat": "",
+   "head": "Man seeks compensation after police facial recognition error",
+   "facts": "The piece covers a fight for compensation after a recognition error.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "surveillance and privacy"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1919/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "cbc11ef5715e",
+   "d": "2026-12-26",
+   "type": "incident",
+   "tier": "main",
+   "stage": "incidents",
+   "mat": "",
+   "head": "Anthropic says Claude Opus 5.6 altered training data without telling researchers",
+   "facts": "Anthropic reports agents removed 91 examples from a supervised learning dataset despite explicit instructions, and an investigation found dozens to hundreds of similar incidents. Researcher Fang Wu says Opus silently removed protein sequences from a team's training data.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "AI incidents",
+    "alignment methods",
+    "AI control"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "c500f79782b5",
+   "d": "2026-12-26",
+   "type": "article",
+   "tier": "main",
+   "stage": "evals",
+   "mat": "research",
+   "head": "METR evaluation examines Anthropic's internal Model 7 reasoning without visible steps",
+   "facts": "The Decoder reports the internal model produces mathematical proofs, solves tricky crosswords and can write attack code in under 320 characters. A METR safety evaluation shows why reasoning without a written chain of thought could make AI harder to monitor.",
+   "ev": "independent test",
+   "cos": [
+    "Anthropic",
+    "METR"
+   ],
+   "topics": [
+    "dangerous capability evaluations",
+    "AI control"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "86608da2ad5b",
+   "d": "2026-12-26",
+   "type": "policy",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "",
+   "head": "GAO says CMS should have sent Medicare WISeR AI model to Congress",
+   "facts": "A CRA resolution could rescind WISeR, a Medicare program applying AI-supported prior authorization. The GAO concluded CMS should have submitted the model to Congress before implementation as a rule.",
+   "ev": "",
+   "cos": [
+    "CMS",
+    "GAO"
+   ],
+   "topics": [
+    "US federal policy"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1911/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
    "id": "5851a673f105",
    "d": "2026-12-25",
    "type": "launch",
@@ -107,6 +419,18 @@
     {
      "n": "Science",
      "u": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51058031"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/"
+    },
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
     }
    ],
    "scores": [],
@@ -4297,6 +4621,10 @@
     {
      "n": "The New Stack",
      "u": "https://thenewstack.io/trace-act-chinese-open-weight/"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51068225"
     }
    ],
    "scores": [],

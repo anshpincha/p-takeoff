@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-28T09:33:30Z",
+   "since": "2026-12-26T06:38:04Z",
+   "added": 2,
+   "merged": 0,
+   "headlines": 11,
+   "secs": 121,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-26T06:38:04Z",
    "since": "2026-12-25T06:52:28Z",
    "added": 0,
@@ -52,6 +62,64 @@
   }
  ],
  "items": [
+  {
+   "id": "6a94c869b0b6",
+   "d": "2026-12-28",
+   "type": "company",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "Amazon reportedly discussing agentic shopping deals with Meta and OpenAI",
+   "facts": "The FT reports that Amazon is in talks with Meta and OpenAI about possible agentic shopping agreements. Sources familiar with the matter told the FT.",
+   "ev": "",
+   "cos": [
+    "Amazon",
+    "Meta",
+    "OpenAI",
+    "Instinct",
+    "Perplexity"
+   ],
+   "topics": [
+    "agentic payments",
+    "customer service"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-could-open-door-to-meta-and-openai-shopping-agents/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "487c33f65742",
+   "d": "2026-12-27",
+   "type": "article",
+   "tier": "main",
+   "stage": "insurance",
+   "mat": "production",
+   "head": "AI debt insurance cost surges to record level, ft.com reports",
+   "facts": "An ft.com article reports that the cost of insuring AI-related debt has surged to a record level.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "AI spending and bubble risk"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51077249"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 220
+   },
+   "r": "2026-12-28T09:33:30Z"
+  },
   {
    "id": "317f931c2694",
    "d": "2026-12-24",

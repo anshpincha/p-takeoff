@@ -1,6 +1,22 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-28T09:33:30Z",
+   "since": "2026-12-26T06:38:04Z",
+   "added": 1,
+   "merged": 0,
+   "headlines": 14,
+   "secs": 121,
+   "cut": 0,
+   "failed": [
+    "Nature Biotechnology",
+    "Nature Medicine",
+    "Nature Methods",
+    "npj Digital Medicine",
+    "Nature Neuroscience"
+   ]
+  },
+  {
    "at": "2026-12-26T06:38:04Z",
    "since": "2026-12-25T06:52:28Z",
    "added": 1,
@@ -66,6 +82,31 @@
   }
  ],
  "items": [
+  {
+   "id": "f7e75358b9c0",
+   "d": "2026-12-26",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "drugs",
+   "mat": "research",
+   "head": "MOCKDOCK: A Practical Evaluation of Chemical Language Models in Structure-Based Drug Discovery",
+   "facts": "MOCKDOCK is a structure-based benchmark that uses conserved core fragments from co-crystallized chemical series to test fragment-constrained generation by nine chemical language models. It scores docking against crystallographic poses, not docking scores alone.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "drug discovery",
+    "protein structure"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.17.774895v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-28T09:33:30Z"
+  },
   {
    "id": "069f73555be3",
    "d": "2026-12-25",

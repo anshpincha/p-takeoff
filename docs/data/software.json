@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-29T07:31:11Z",
+   "since": "2026-12-28T09:33:30Z",
+   "added": 6,
+   "merged": 0,
+   "headlines": 26,
+   "secs": 129,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-28T09:33:30Z",
    "since": "2026-12-26T06:38:04Z",
    "added": 7,
@@ -62,6 +72,168 @@
   }
  ],
  "items": [
+  {
+   "id": "227ef71da21a",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "also",
+   "stage": "work",
+   "mat": "production",
+   "head": "WSJ reports tech firms cut junior programmer hiring while keeping senior hires",
+   "facts": "The Wall Street Journal reports that AI has led tech companies to hire far fewer junior programmers while still hiring senior programmers with more education and experience. It also reports a data center build-out added more than 111,000 construction jobs.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "programming jobs"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-leads-tech-companies-to-seek-fewer-programmers-more-senior-managers/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "23b55bcbe2c5",
+   "d": "2026-12-29",
+   "type": "launch",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Lightpanda releases 1.0 headless browser with 1,739,845 passing WPT subtests",
+   "facts": "Lightpanda has released version 1.0 of its headless browser written in Zig for AI agents and automation. The company reported 1,739,845 passing Web Platform Tests subtests, though about 1.15 million came from the encoding suite.",
+   "ev": "",
+   "cos": [
+    "Lightpanda"
+   ],
+   "topics": [
+    "agent tools and MCP",
+    "software testing"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "b592a7c2b732",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "main",
+   "stage": "work",
+   "mat": "production",
+   "head": "OpenSSH 10.7 ships bug fixes, crediting Anthropic's AI scanner among reporters",
+   "facts": "OpenSSH maintainers say they committed more changes in nearly three months than in all of 2025. Anthropic says its free OSS Scanner had submitted 85,077 vulnerability reports across enrolled projects as of Dec. 15, and maintainers had patched 21,337 reported issues.",
+   "ev": "reported",
+   "cos": [
+    "OpenSSH",
+    "Anthropic"
+   ],
+   "topics": [
+    "vulnerability discovery",
+    "open-source software",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/openssh-ai-vulnerability-scanner/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "8d471cb725ab",
+   "d": "2026-12-28",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "research",
+   "head": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+   "facts": "A benchmark that tests whether coding agents can rebuild live web applications from scratch using only black-box interaction, verified by cross-layer execution tests covering interface, service and persistence. The source says frontier LLMs remain far from complete reconstruction.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software benchmarks",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44359"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "43fceaf34635",
+   "d": "2026-12-28",
+   "type": "company",
+   "tier": "also",
+   "stage": "infra",
+   "mat": "product",
+   "head": "Cloudfield launches multiplayer cloud sandboxes for teams running coding agents",
+   "facts": "Cloudfield is a Y Combinator Winter 2027 startup offering a centralized cloud workspace where teams can watch, steer and take over each other's coding agents in real time. Agents can message each other across sandboxes to resolve conflicts.",
+   "ev": "",
+   "cos": [
+    "Cloudfield"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/cloudfield"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "7da0804a900e",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "also",
+   "stage": "review",
+   "mat": "production",
+   "head": "Claude Code creator says agent-written CI checks reached 30-40% of past bugs",
+   "facts": "Boris Cherny, creator of Claude Code, says he prompted Claude to review the project's bug history and write CI checks to prevent past bugs.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "code security",
+    "program repair",
+    "DevOps and infrastructure"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/claude-generated-ci-checks/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
   {
    "id": "7b8033c0abc4",
    "d": "2026-12-27",

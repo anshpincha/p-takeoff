@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-29T07:31:11Z",
+   "since": "2026-12-28T09:33:30Z",
+   "added": 8,
+   "merged": 0,
+   "headlines": 18,
+   "secs": 129,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-28T09:33:30Z",
    "since": "2026-12-26T06:38:04Z",
    "added": 0,
@@ -62,6 +72,233 @@
   }
  ],
  "items": [
+  {
+   "id": "85db93dbe9c1",
+   "d": "2026-12-28",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "BEHAVIOR Humanoid benchmark tests 50 tasks; best policy completes about a third",
+   "facts": "The simulation benchmark for humanoid loco-manipulation offers 200 demonstrations per task, about 160.5 hours. The authors report agentic policies built on GPT-6.3 Astra with SONIC also rarely succeed; datasets and code are available online.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot benchmarks",
+    "humanoid robots",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44088"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "faad18e4244a",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "research",
+   "head": "Mochi 2, a 45-billion-parameter world model, controls robots zero-shot",
+   "facts": "The video-trained model simulates robot actions or decodes robot commands. Its authors report 59.6% zero-shot success on MolmoSpaces, 10 points above the next learned policy, and control of YAM and Unitree G1 robots across more than 70 physical tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot simulation",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44398"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "MolmoSpaces",
+     "system": "Mochi 2",
+     "value": 59.6,
+     "unit": "%"
+    }
+   ],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "944db4c4cfac",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid",
+   "facts": "An egocentric vision-tactile data collection system that mounts identical tactile modules on human and robotic fingers in a shared frame. A sensing model maps raw tactile images to 3D displacement and contact force fields.",
+   "ev": "preprint",
+   "cos": [
+    "Imprint"
+   ],
+   "topics": [
+    "robot training data",
+    "robot hands",
+    "robot parts and sensors"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44148"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "3212d6b51148",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "DM1-Flash: Towards Dexterous Intelligence",
+   "facts": "DM1-Flash is a 5B-parameter robot foundation model combining reasoning with manipulation. The company says it reached a 62.92% zero-shot success rate across 178 real-world tasks, versus 24.16% for DM0.5.",
+   "ev": "preprint",
+   "cos": [
+    "DM1-Flash",
+    "DM0.5",
+    "Skydive",
+    "GPT-6.3 Astra"
+   ],
+   "topics": [
+    "robot foundation models",
+    "robot manipulation",
+    "robot benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44337"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "0b21f1b5d4f2",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "main",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "Agent2Body lets CLI agents run humanoid robots, solving 163 of 234 tasks",
+   "facts": "The platform lets off-the-shelf command-line agents operate humanoids without robot training. On LocoManiLab, the authors report GPT-6.3 Astra in Codex CLI solved 163 tasks versus 129 for XR-1, the best vision-language-action model.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot manipulation",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43096"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "1eca91d64478",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "hands",
+   "mat": "research",
+   "head": "DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling",
+   "facts": "A visuotactile framework for long-horizon bimanual dexterous manipulation that uses fingertip and palm force signals to correct grasps and track task progress. On LiftTray under reduced friction, it raises success by 16 percentage points over its vision-only counterpart.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "robot hands",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43260"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "6b6c5748a291",
+   "d": "2026-12-27",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "humanoids",
+   "mat": "research",
+   "head": "The Same Action in Every Country: Measuring Cultural Etiquette in Language Model Planners for Humanoid Robots",
+   "facts": "A benchmark testing whether language models planning robot actions change behaviour by country, using 142 documented etiquette norms. Seven 7–8B open-weight models mostly chose the same action for all 75 countries, in 92% of scenes.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "humanoid robots",
+    "robot benchmarks",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43528"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "33e453ccd81c",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "REGAIN: Understanding Failure Handling in Robot Foundation Models",
+   "facts": "A framework for evaluating failure detection and recovery in robot foundation models, built on 12,368 failure-recovery records. The strongest recovery agent, GPT-6 Astra, repairs only 33.1% of 750 failures.",
+   "ev": "preprint",
+   "cos": [
+    "GPT-6 Astra"
+   ],
+   "topics": [
+    "robot benchmarks",
+    "robot safety",
+    "robot foundation models"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43849"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
   {
    "id": "1b9ec04e7315",
    "d": "2026-12-24",

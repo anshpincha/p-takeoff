@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-29T07:31:11Z",
+   "since": "2026-12-28T09:33:30Z",
+   "added": 3,
+   "merged": 0,
+   "headlines": 30,
+   "secs": 129,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-28T09:33:30Z",
    "since": "2026-12-26T06:38:04Z",
    "added": 2,
@@ -63,6 +73,66 @@
  ],
  "items": [
   {
+   "id": "3cc36cdcec0d",
+   "d": "2026-12-28",
+   "type": "funding",
+   "tier": "main",
+   "stage": "banking",
+   "mat": "product",
+   "head": "Moneymoon raises $6 million Series A for Saudi peer-to-peer lending",
+   "facts": "The company runs a peer-to-peer financing platform in Saudi Arabia's central bank sandbox and says it is investing in AI and machine learning to manage credit risk. SIB Capital led through S60 Ventures, with AlJazira Capital participating.",
+   "ev": "company claim",
+   "cos": [
+    "Moneymoon"
+   ],
+   "topics": [
+    "credit and lending",
+    "fintech funding"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/investment-tracker/fintech-investments/2026/moneymoon-raises-6-million-dollars-scale-ai-powered-peer-lending-saudi-arabia/"
+    }
+   ],
+   "scores": [],
+   "amt": 6,
+   "round": "Series A",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "e1365e752123",
+   "d": "2026-12-28",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "accounting",
+   "mat": "production",
+   "head": "Morgan Stanley AI agent processed 18,000 reconciliation breaks in first month",
+   "facts": "Anthropic, which helped build the agent, says it investigates mismatched financial records and suggests actions for controllers to review. The bank is also embedding agents in fund administration; the case study gave no cost savings or accuracy rates.",
+   "ev": "company claim",
+   "cos": [
+    "Morgan Stanley",
+    "Anthropic"
+   ],
+   "topics": [
+    "bank deployments",
+    "accounting",
+    "hedge funds"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/morgan-stanley-puts-ai-work-when-numbers-do-not-add-up/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
    "id": "6a94c869b0b6",
    "d": "2026-12-28",
    "type": "company",
@@ -92,6 +162,31 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "6344a57c492f",
+   "d": "2026-12-28",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "markets",
+   "mat": "research",
+   "head": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+   "facts": "A paper introducing QuantitativeFinance-Bench, an execution-grounded benchmark of 86 practitioner-authored quant finance tasks run in network-isolated Docker containers. The authors say the best system reaches 61.7% pass@1 versus 42.6% for a single-call baseline.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "investment research",
+    "AI spending and bubble risk"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44333"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
   },
   {
    "id": "487c33f65742",

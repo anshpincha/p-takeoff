@@ -1,6 +1,22 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-29T07:31:11Z",
+   "since": "2026-12-28T09:33:30Z",
+   "added": 10,
+   "merged": 0,
+   "headlines": 33,
+   "secs": 129,
+   "cut": 1,
+   "failed": [
+    "Nature Biotechnology",
+    "Nature Medicine",
+    "Nature Methods",
+    "npj Digital Medicine",
+    "Nature Neuroscience"
+   ]
+  },
+  {
    "at": "2026-12-28T09:33:30Z",
    "since": "2026-12-26T06:38:04Z",
    "added": 1,
@@ -82,6 +98,262 @@
   }
  ],
  "items": [
+  {
+   "id": "f45677f093c7",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "main",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Adapted Casanovo model distinguishes leucine from isoleucine in standard mass spectra",
+   "facts": "On four monoclonal antibodies, it correctly assigned 88% of covered positions in variable regions.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "antibodies"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.26.776900v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "f1fbc17569b0",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "main",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Promera-2 open-source nanobody design model hits 15 of 17 targets",
+   "facts": "Promera-2 is an open-source generative nanobody design pipeline. Its authors report hits on 15 of 17 therapeutic targets using 24 designs each, a 13% per-design hit rate, and a designed candidate partial agonist of the apelin receptor.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "antibodies",
+    "protein design",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.23.776524v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "b31d5a3ead2a",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "main",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Antaeus protein ensemble model, trained on experiments, outperforms four force fields",
+   "facts": "Antaeus generates protein structure ensembles, pretrained on simulations and aligned to experimental data. Its authors report it beats four force fields and two generative models on 13,135 held-out measurements, and its learned corrections improve simulations of unseen proteins.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein structure"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.21.775753v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "6d305f21b680",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "cells",
+   "mat": "research",
+   "head": "Generative modeling of microscopy reveals sequence determinants of protein localization",
+   "facts": "Authors present Vermeer, an autoregressive image model that generates fluorescence images conditioned on protein sequence and landmark stains. It identifies candidate localization sequences in 322 human proteins lacking annotated targeting signals.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "virtual cells",
+    "protein structure"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.28.777043v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "a7888f7d0bca",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "Records of human brain datasets in four public repositories rarely state what participants consented to",
+   "facts": "Authors read the records and access terms of all 2,173 human brain recording datasets in four public repositories. Records stated consent to sharing for 22 datasets, future-use scope for 3 and withdrawal for none.",
+   "ev": "preprint",
+   "cos": [
+    "OpenNeuro",
+    "DANDI",
+    "EBRAINS",
+    "Donders Repository"
+   ],
+   "topics": [
+    "neuroscience"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.21.775717v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "7075a22c6662",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Large language models correct yet defend incorrect advice attributed to physicians",
+   "facts": "Six LLMs answered 132 synthetic pediatric scenarios where a caregiver questioned incorrect advice attributed to a physician or the father. Physician defense appeared in 316 of 792 responses (39.9%) versus 32 of 792 (4.0%) for the father.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.28.26371582v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "a27a4c53c762",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "A compact CGM foundation model for short-term and next-day glucose forecasting and complication screening, benchmarked against simple personal rules…",
+   "facts": "Authors pretrained CGFM, a 0.73-million-parameter glucose forecasting model, on 37,177 days of Japanese CGM data. It beat personal rules and zero-shot models in 315 held-out Japanese people but was less accurate than Chronos-2 in 45 US adults.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.26.26371491v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "900f7e82361d",
+   "d": "2026-12-28",
+   "type": "company",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "Archean Sciences, a YC Winter 2027 company, builds engineered neural tissue",
+   "facts": "Y Combinator lists Archean Sciences, a Winter 2027 batch company, which describes itself as making engineered neural tissue for human health and biohybrid computing.",
+   "ev": "",
+   "cos": [
+    "Archean Sciences"
+   ],
+   "topics": [
+    "synthetic biology",
+    "neuroscience"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/archean-sciences"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "b2b7851c460e",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "Session Identity Is Not Longitudinal Identity: Auditing and Calibrating EEG Foundation Models Across Years",
+   "facts": "Researchers tested four EEG foundation models on 307 adults recorded again one month to five years later. For UBM, equal error rate rose from 0.3% within a recording to 12.2% after five years.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "neuroscience"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43278"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "3c71cbb05a72",
+   "d": "2026-12-27",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "drugs",
+   "mat": "research",
+   "head": "MolDiscoveryBench: Can AI Agents Make Drug Discovery Decisions from Real Experimental Data?",
+   "facts": "A benchmark of 100 tasks rebuilt from published drug discovery campaigns, scoring AI agents on molecule nomination, property prediction and ranking. The strongest of nine systems under a common protocol passed 31 of 100 tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "drug discovery",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43443"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
   {
    "id": "f7e75358b9c0",
    "d": "2026-12-26",

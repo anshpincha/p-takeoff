@@ -1,6 +1,20 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-29T07:31:11Z",
+   "since": "2026-12-28T09:33:30Z",
+   "added": 21,
+   "merged": 7,
+   "headlines": 68,
+   "secs": 129,
+   "cut": 1,
+   "failed": [
+    "CISA",
+    "CISA",
+    "CISA"
+   ]
+  },
+  {
    "at": "2026-12-28T09:33:30Z",
    "since": "2026-12-26T06:38:04Z",
    "added": 20,
@@ -84,6 +98,90 @@
  ],
  "items": [
   {
+   "id": "731b9fdb98b1",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "mailcow warns attackers are exploiting SOGo flaw that can expose every mailbox",
+   "facts": "SOGo is the webmail and calendar service mailcow enables by default. The project says the flaw lets anyone read files inside the SOGo container without signing in, which can give access to every mailbox on the server.",
+   "ev": "reported",
+   "cos": [
+    "mailcow",
+    "SOGo"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "zero-days"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "1068e40297cb",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Citrix says attacker copied customer data from its Endpoint Management cloud service",
+   "facts": "The service manages employee devices and stores secrets. Citrix says some customers were affected, but advises all to rotate every credential configured through it, including organisations the company has not contacted.",
+   "ev": "company claim",
+   "cos": [
+    "Citrix"
+   ],
+   "topics": [
+    "data breaches",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "8a00564538ff",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Lantern VPN still signs Android APK downloads with key exposed in breach",
+   "facts": "Lantern, a nonprofit VPN, still signs its Android app on its direct download channel with a key exposed in its December breach, according to a check by The Hacker News.",
+   "ev": "",
+   "cos": [
+    "Lantern"
+   ],
+   "topics": [
+    "data breaches",
+    "supply chain attacks"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
    "id": "463233fd9028",
    "d": "2026-12-28",
    "type": "incident",
@@ -130,6 +228,14 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
     }
    ],
    "scores": [],
@@ -185,6 +291,18 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51091536"
     }
    ],
    "scores": [],
@@ -220,6 +338,130 @@
    "r": "2026-12-28T09:33:30Z"
   },
   {
+   "id": "c875ab7590b2",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Springer Nature takes systems offline after Christmas Eve cyberattack",
+   "facts": "The academic publisher shut down multiple systems and platforms as a precaution and says there is no evidence research records were affected. It said access would return in phases; journal pages and the submission and peer review portal were disrupted.",
+   "ev": "reported",
+   "cos": [
+    "Springer Nature"
+   ],
+   "topics": [
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "1c29a128fd8f",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Attackers breached Ansible Galaxy and uploaded credential-stealing collections, StepSecurity says",
+   "facts": "Galaxy is the public registry for sharing Ansible automation code.",
+   "ev": "reported",
+   "cos": [
+    "Ansible Galaxy",
+    "StepSecurity"
+   ],
+   "topics": [
+    "supply chain attacks",
+    "identity and passwords",
+    "malware"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51090466"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 536
+   },
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "0f69c836792e",
+   "d": "2026-12-28",
+   "type": "policy",
+   "tier": "main",
+   "stage": "defence",
+   "mat": "",
+   "head": "South Korea unveils post-quantum cryptography plans for financial and crypto sectors",
+   "facts": "The FSC plans to form a public-private consultative body in January 2027 and begin work on an industry-wide roadmap and guidelines.",
+   "ev": "reported",
+   "cos": [
+    "FSC"
+   ],
+   "topics": [
+    "post-quantum cryptography",
+    "banks and payments",
+    "cyber policy"
+   ],
+   "src": [
+    {
+     "n": "The Block",
+     "u": "https://www.theblock.co/news/regulation/2026-12-28-south-korea-post-quantum-cryptography-plans-457910"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "5b3b9dfad0e9",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Japan's Digital Agency says My Number Portal breach may expose 300,000 people",
+   "facts": "Exposed data may include names, addresses and about 9,000 national ID numbers; some services are offline. The agency says it has found no evidence of leaks being misused, and figures may change as it investigates.",
+   "ev": "reported",
+   "cos": [
+    "Digital Agency"
+   ],
+   "topics": [
+    "data breaches",
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
    "id": "59a9b29b5c6f",
    "d": "2026-12-28",
    "type": "incident",
@@ -245,6 +487,302 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "ce9b04464dc9",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies",
+   "facts": "Researchers study measurement-forgery prompt injection in vision-language-action robot policies. With a false reading from the first query, a fine-tuned π0.5 policy succeeded in 0/20 trials on a physical SO-ARM101, against 10/20 with a truthful duplicate.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "jailbreaks and prompt injection",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44514"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "d7583d9cd556",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "FBI official says AI-enabled attacks now run with minimal human involvement",
+   "facts": "The Register reports that attackers used the ARTEX framework and similar tools to hit thousands of internet-facing Microsoft IIS servers and plant web shells on more than 80 US government servers. An FBI official calls ARTEX the most popular.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "d29826a88db5",
+   "d": "2026-12-28",
+   "type": "policy",
+   "tier": "also",
+   "stage": "defence",
+   "mat": "",
+   "head": "Microsoft to disable Exchange Online basic auth by default starting late January 2027",
+   "facts": "Microsoft warned customers it will turn off SMTP basic authentication for Exchange Online by default in late January 2027. Existing tenants can re-enable it until mid-March 2027; new tenants get OAuth only.",
+   "ev": "",
+   "cos": [
+    "Microsoft"
+   ],
+   "topics": [
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "d730c16b7f76",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Paris law firm DVMB confirms cyberattack claimed by Anubis ransomware group",
+   "facts": "Darrois Villey Maillot Brochier confirmed a cyberattack in a website notice, after the Anubis ransomware group claimed it stole nearly one terabyte of data. The firm has not confirmed data theft and says it filed a criminal complaint.",
+   "ev": "",
+   "cos": [
+    "DVMB",
+    "Anubis"
+   ],
+   "topics": [
+    "ransomware",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/france-cyberattack-ransomware-anubis"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "6c9bf39c7eef",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Unit 42 reports attackers abusing RMM tools to deploy Digger RAT",
+   "facts": "Unit 42 says attackers deploy remote monitoring and management tools as remote access trojans. In campaign CL-CRI-1313, a rogue RMM client deployed Digger, a previously unknown RAT that manages cryptominers and steals credentials.",
+   "ev": "",
+   "cos": [
+    "Unit 42"
+   ],
+   "topics": [
+    "malware"
+   ],
+   "src": [
+    {
+     "n": "Unit 42",
+     "u": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "e3fadaab12aa",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "CryRaster hides Windows RAT installer in SVG logo of three npm packages",
+   "facts": "SafeDep says the CryRaster campaign spreads a Windows remote access trojan across three npm packages, so no single package carries the full attack. The packages have been taken down from npm.",
+   "ev": "",
+   "cos": [
+    "SafeDep",
+    "npm"
+   ],
+   "topics": [
+    "supply chain attacks",
+    "malware"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "b7db2f1084e4",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Nine malicious adalflow versions on PyPI carry credential stealer, StepSecurity says",
+   "facts": "StepSecurity reports that unknown attackers pushed nine malicious versions of the Python library adalflow in two hours on December 24, 2026. The backdoored versions run a stealer targeting AI API keys and cloud credentials.",
+   "ev": "",
+   "cos": [
+    "StepSecurity",
+    "PyPI"
+   ],
+   "topics": [
+    "supply chain attacks",
+    "malware"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "effcbf8807f9",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Unknown attacker targets AI infrastructure in October 2026 campaign, Broadcom says",
+   "facts": "Broadcom's cybersecurity division detailed a campaign from October 10 to 16, 2026, in which an unknown actor using one IP address targeted AI infrastructure to steal credentials and compromise cloud accounts.",
+   "ev": "",
+   "cos": [
+    "Broadcom",
+    "LiteLLM"
+   ],
+   "topics": [
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "76c0b6e3b868",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Attacker sends 5,144 fake security warnings to attendees of 40C3 hacker conference",
+   "facts": "An attacker hijacked the Chaos Computer Club's Request Tracker system and sent fake warnings urging people to avoid the 40C3 conference in Hamburg. The CCC says the warnings are fabricated and it found no evidence of data theft.",
+   "ev": "",
+   "cos": [
+    "Chaos Computer Club"
+   ],
+   "topics": [
+    "phishing and scams"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "4c790e04d218",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "University of Arizona delays winter classes after Christmas Eve cyberattack",
+   "facts": "The University of Arizona says a cyberattack led it to remove access to systems requiring school IDs and passwords, including Microsoft 365, and delay winter session classes. Campus WiFi was still down, and it has not said when access will be restored.",
+   "ev": "",
+   "cos": [
+    "University of Arizona",
+    "Microsoft"
+   ],
+   "topics": [
+    "data breaches",
+    "critical infrastructure"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/arizona-cyberattack-university-ai"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "57fd762370d9",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Researchers show full-chain exploit on Starlink Dishy terminal; Starlink patched it in March",
+   "facts": "Vienna University of Technology researchers Georg Felber and Johannes Berndorfer presented a remote full-chain exploit giving full control of a Starlink user terminal. Starlink patched the flaw in March after it was reported confidentially.",
+   "ev": "",
+   "cos": [
+    "Starlink",
+    "SpaceX",
+    "Vienna University of Technology"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "zero-days"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
   },
   {
    "id": "cddcf812860a",
@@ -302,6 +840,10 @@
     {
      "n": "TechCrunch",
      "u": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
     }
    ],
    "scores": [],
@@ -390,6 +932,83 @@
    "r": "2026-12-28T09:33:30Z"
   },
   {
+   "id": "53e49fab0e72",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "FACET: Leveraging Bidirectional Program Slicing and LLMs for Vulnerability Detection",
+   "facts": "The paper presents FACET, which feeds backward and forward program slices to a fine-tuned LLM to classify CWE vulnerabilities in C/C++. The authors say it beats raw-text and retrieval baselines on PrimeVul across five LLM backbones.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "vulnerability discovery",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43345"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "401cd54c9953",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees",
+   "facts": "CalIF is a defence against indirect prompt injection. It reconstructs the instruction an LLM is following from its internal states, flags injection when the distance to the user's instruction exceeds a threshold, and steers the model back.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "jailbreaks and prompt injection"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43636"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "5288191ba1b2",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Do LLM Vulnerability Detection Agents Respond to Retrieved Evidence? A Counterfactual Audit with TrustLens",
+   "facts": "TrustLens audits LLM vulnerability agents on vulnerable and patched code pairs. Under a short tool-call budget none of ten systems responded detectably; with more tool calls, Claude Opus 5.5 responded strongly.",
+   "ev": "preprint",
+   "cos": [
+    "Anthropic",
+    "DeepSeek"
+   ],
+   "topics": [
+    "vulnerability discovery",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43901"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
    "id": "c334a4762f21",
    "d": "2026-12-26",
    "type": "incident",
@@ -414,6 +1033,10 @@
     {
      "n": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51062716"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
     }
    ],
    "scores": [],
@@ -638,6 +1261,14 @@
     {
      "n": "The Block",
      "u": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/coinbase-crypto-theft-cyberattack"
+    },
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
     }
    ],
    "scores": [],
@@ -959,6 +1590,10 @@
     {
      "n": "SecurityWeek",
      "u": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
     }
    ],
    "scores": [],
@@ -1033,6 +1668,10 @@
     {
      "n": "BleepingComputer",
      "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
+     "n": "Schneier on Security",
+     "u": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html"
     }
    ],
    "scores": [],

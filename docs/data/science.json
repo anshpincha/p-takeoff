@@ -1,6 +1,20 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-29T07:31:11Z",
+   "since": "2026-12-28T09:33:30Z",
+   "added": 3,
+   "merged": 0,
+   "headlines": 7,
+   "secs": 129,
+   "cut": 0,
+   "failed": [
+    "Nature",
+    "Nature Computational Science",
+    "Nature Communications"
+   ]
+  },
+  {
    "at": "2026-12-28T09:33:30Z",
    "since": "2026-12-26T06:38:04Z",
    "added": 1,
@@ -102,6 +116,85 @@
    "major": true,
    "sig": {},
    "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "ad152ad9c891",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "main",
+   "stage": "method",
+   "mat": "research",
+   "head": "Study of 1.4 million preprints links AI use to standardizing statistical methods",
+   "facts": "Researchers from Hasso Plattner Institute, LMU Munich and others found AI agents and AI-assisted peer reviewers favor the same statistical tests. On arXiv, preregistration claims rose 16.2-fold in 2026, while nearly 80 percent of such claims lack an independently verifiable record.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "peer review",
+    "research integrity",
+    "AI-written papers"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "cae988e8983d",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "Ranking inaccurate citations with a small decision model",
+   "facts": "A bioRxiv preprint describing CiteTriage, a tool that uses a 4.5-billion-parameter decision model to score whether a citing sentence claims more than the cited text shows. The authors report an AUC of 0.803 on 2,225 human-labelled citations.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "research integrity",
+    "AI scientists",
+    "scientific software"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.14.773810v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "b635c24f19b8",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "main",
+   "stage": "labs",
+   "mat": "research",
+   "head": "Fluid Research Agent, a multi-agent system, reports new fluid mechanics findings",
+   "facts": "A domain-specialised multi-agent system that plans workflows across literature, theory, numerics and physics roles. Across three multiphase flow studies, the authors report it identified a sign error in a published theory and found a bistable spinning-tumbling regime.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI scientists",
+    "physics"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43379"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
   },
   {
    "id": "860bfb9374a0",

@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-29T07:31:11Z",
+   "since": "2026-12-28T09:33:30Z",
+   "added": 5,
+   "merged": 0,
+   "headlines": 61,
+   "secs": 129,
+   "cut": 0,
+   "failed": [
+    "Nature Machine Intelligence"
+   ]
+  },
+  {
    "at": "2026-12-28T09:33:30Z",
    "since": "2026-12-26T06:38:04Z",
    "added": 10,
@@ -68,6 +80,142 @@
   }
  ],
  "items": [
+  {
+   "id": "de83641b4d28",
+   "d": "2026-12-28",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Senior SWE-bench finds hints raise AI agents' functional correctness by 24.6 points",
+   "facts": "The benchmark, published at ICLR 2027, gives coding agents terse task descriptions across 95 tasks. In a 30-task experiment, added hints lifted code quality by only 2.3 points; quality was judged by AI models, a noted caveat.",
+   "ev": "peer reviewed",
+   "cos": [],
+   "topics": [
+    "benchmarks",
+    "agents"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "ba459a5251be",
+   "d": "2026-12-28",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "AWS previews Amazon Bedrock Managed Agents running OpenAI's Codex harness",
+   "facts": "The preview service lets customers build agents with OpenAI models, AWS says. Inference and session state stay on Amazon Bedrock, tools run on customer-controlled compute, and existing identity and permissions apply.",
+   "ev": "company claim",
+   "cos": [
+    "AWS",
+    "OpenAI"
+   ],
+   "topics": [
+    "agents"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "a43d04d305e7",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "DeepMind researchers say AI's poor teamwork may explain limited economic impact",
+   "facts": "A theoretical model from Google DeepMind researchers suggests AI's weakness at coordinating across tasks may explain why it has not yet upended the economy. The researchers call the relevant capability \"mosaic intelligence\".",
+   "ev": "",
+   "cos": [
+    "Google DeepMind"
+   ],
+   "topics": [
+    "AI and jobs",
+    "frontier models"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "e479b39764f6",
+   "d": "2026-12-28",
+   "type": "policy",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "",
+   "head": "Google bars unauthorised AI agents from Ad Manager starting January 2027",
+   "facts": "Google is updating its Platform Program Policies so that, from January 2027, AI agents and autonomous browsers need its explicit permission to access Google Ad Manager. Google Ads is not covered, according to Google's Ads Product Liaison.",
+   "ev": "",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "agents"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "5de115168928",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "METR finds GPT-4o and o1 base models share identical perplexity scores",
+   "facts": "METR's preliminary analysis found the base models behind GPT-4o and o1 finished their first training stage with the same perplexity score, despite o1's much better reasoning. The article examines perplexity as a proposed AI safety measure to pace development.",
+   "ev": "",
+   "cos": [
+    "OpenAI",
+    "METR",
+    "Anthropic"
+   ],
+   "topics": [
+    "benchmarks",
+    "frontier models"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
   {
    "id": "7e34948dc9f9",
    "d": "2026-12-27",

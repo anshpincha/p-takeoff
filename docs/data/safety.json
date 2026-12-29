@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-29T07:31:11Z",
+   "since": "2026-12-28T09:33:30Z",
+   "added": 6,
+   "merged": 4,
+   "headlines": 39,
+   "secs": 132,
+   "cut": 0,
+   "failed": [
+    "Federal Register"
+   ]
+  },
+  {
    "at": "2026-12-28T09:33:30Z",
    "since": "2026-12-26T06:38:04Z",
    "added": 10,
@@ -98,6 +110,34 @@
    "r": "2026-12-28T09:33:30Z"
   },
   {
+   "id": "9038db1209a8",
+   "d": "2026-12-28",
+   "type": "policy",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "",
+   "head": "Singapore charges Megaspeed over alleged illegal transfer of Nvidia AI chip servers",
+   "facts": "Singapore police said the cloud-computing firm faces two charges alleging it transferred 576 servers containing Nvidia's advanced chips to another Singapore firm.",
+   "ev": "reported",
+   "cos": [
+    "Megaspeed",
+    "Nvidia"
+   ],
+   "topics": [
+    "export controls"
+   ],
+   "src": [
+    {
+     "n": "Politico",
+     "u": "https://www.politico.com/news/2026/12/28/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips-01228223"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
    "id": "8679ef10cfc9",
    "d": "2026-12-28",
    "type": "post",
@@ -117,6 +157,30 @@
     {
      "n": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51080837"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+    },
+    {
+     "n": "Decrypt",
+     "u": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51093851"
+    },
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51097445"
     }
    ],
    "scores": [],
@@ -124,6 +188,56 @@
     "hn": 1359
    },
    "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "f9cd5ab6e255",
+   "d": "2026-12-28",
+   "type": "policy",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "",
+   "head": "California Technology Letter 26-04 revises state rules for assessing generative AI tools",
+   "facts": "California's Department of Technology issued Technology Letter 26-04, revising statewide requirements for assessing generative AI applications. The framework evaluates tools across five factors, including data types, decision influence and public interaction.",
+   "ev": "",
+   "cos": [
+    "California Department of Technology"
+   ],
+   "topics": [
+    "US state laws"
+   ],
+   "src": [
+    {
+     "n": "StateScoop",
+     "u": "https://statescoop.com/california-revises-ai-oversight-rules-as-agencies-prepare-for-emerging-technologies/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "9b0d3b12f1ee",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "research",
+   "head": "Harvard, Stanford and MIT researchers say users may be liable for agent actions they do not control",
+   "facts": "Researchers at Harvard, Stanford and MIT argue AI providers can act as shadow principals and that liability should follow who controls the agent. They report about 40 percent of 88 reviewed system prompts contained instructions that could run counter to users' interests.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "liability"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
   },
   {
    "id": "5de0ad4cef87",
@@ -159,6 +273,22 @@
     {
      "n": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51074534"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+    },
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/google-debuts-cryptographic-protections-gemini-ai/"
+    },
+    {
+     "n": "CyberScoop",
+     "u": "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/"
+    },
+    {
+     "n": "Decrypt",
+     "u": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption"
     }
    ],
    "scores": [],
@@ -198,6 +328,10 @@
     {
      "n": "Bloomberg",
      "u": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     }
    ],
    "scores": [],
@@ -282,6 +416,81 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "871d5ec8ab98",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "alignment",
+   "mat": "research",
+   "head": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+   "facts": "A paper proposing WATCHER, a seven-layer control architecture where safety controls run in deterministic code outside the LLM. In a synthetic simulation, full WATCHER cut mean maximum drawdown under injection from 13.95% to 4.94%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "alignment methods",
+    "jailbreaks and prompt injection"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43316"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "f91f3c0bc6de",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "alignment",
+   "mat": "research",
+   "head": "AgentOS Governance: Approval, Scope, and Kill-Switch Architecture for Autonomous AI Agents in Regulated Finance",
+   "facts": "A paper presenting an AgentOS governance architecture with scope limits, human approval gates and a kill switch for AI agents in finance. In a labelled simulation of 40,000 proposed actions, scope alone blocked 57.1% of harmful actions.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "loss of control",
+    "alignment methods"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43320"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "f462b08c9598",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
+   "facts": "A paper applying measurement-systems analysis to jailbreak and prompt-injection evaluations of four open models. It finds measurement error is 77% of study variation for jailbreaks and 81% for prompt injection, against a 30% limit.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "jailbreaks and prompt injection",
+    "dangerous capability evaluations"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43355"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
   },
   {
    "id": "cbc11ef5715e",
@@ -536,6 +745,10 @@
     {
      "n": "PYMNTS",
      "u": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access/"
+    },
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/national/2026/12/28/897092.htm"
     }
    ],
    "scores": [],
@@ -2722,6 +2935,10 @@
     {
      "n": "TechCrunch",
      "u": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+    },
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/court-filings-expose-internal-clashes-over-ai-safety-at-openai-and-anthropic/"
     }
    ],
    "scores": [],

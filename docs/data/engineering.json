@@ -1,6 +1,23 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-29T07:31:11Z",
+   "since": "2026-12-28T09:33:30Z",
+   "added": 10,
+   "merged": 1,
+   "headlines": 55,
+   "secs": 74,
+   "cut": 0,
+   "failed": [
+    "Nature Machine Intelligence",
+    "Communications Engineering",
+    "npj Computational Materials"
+   ],
+   "tokens": 467499,
+   "searches": 18,
+   "list_cost": 0.33
+  },
+  {
    "at": "2026-12-28T09:33:30Z",
    "since": "2026-12-26T06:38:04Z",
    "added": 12,
@@ -106,6 +123,95 @@
  ],
  "items": [
   {
+   "id": "cf66dbdcbca9",
+   "d": "2026-12-29",
+   "type": "company",
+   "tier": "main",
+   "stage": "sim",
+   "mat": "product",
+   "head": "Hexera, in Y Combinator Winter 2027, automates simulation meshing from CAD",
+   "facts": "Hexera describes itself as an autonomous meshing engineer that takes industry CAD and returns solver-ready mesh in hours rather than days.",
+   "ev": "company claim",
+   "cos": [
+    "Hexera"
+   ],
+   "topics": [
+    "CFD",
+    "finite element analysis",
+    "B-rep and geometry"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/hexera"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "dd6db1c18d04",
+   "d": "2026-12-29",
+   "type": "company",
+   "tier": "also",
+   "stage": "production",
+   "mat": "product",
+   "head": "SinterCast Expanding into AI-Based Software",
+   "facts": "SinterCast says it is acquiring 100% of Asenjo-Montenegro Vigo Soluciones S.L., a Spanish firm making software and AI for metal-producing process optimisation. The company also says it is buying AMV, which has 18 employees.",
+   "ev": "",
+   "cos": [
+    "SinterCast",
+    "Asenjo-Montenegro Vigo Soluciones",
+    "AMV",
+    "Daimler Truck"
+   ],
+   "topics": [
+    "manufacturing",
+    "process optimisation",
+    "predictive maintenance",
+    "casting and moulding"
+   ],
+   "src": [
+    {
+     "n": "Foundry",
+     "u": "https://www.foundrymag.com/simulation-it/news/55427362/cgi-process-developer-expanding-into-ai-based-software-sintercast"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "884a41377ec3",
+   "d": "2026-12-29",
+   "type": "launch",
+   "tier": "also",
+   "stage": "process",
+   "mat": "product",
+   "head": "Ritwik Pavan (@ritwikpavan): NEW: IterxAI just launched a desktop machine that makes circuit boards. Iterx A1 uses CNC milling to cut traces right…",
+   "facts": "Ritwik Pavan posts that IterxAI launched the Iterx A1, a desktop machine that uses CNC milling to cut traces from copper-clad board to make single- and double-layer PCBs, with auto-routing and design checks.",
+   "ev": "",
+   "cos": [
+    "IterxAI"
+   ],
+   "topics": [
+    "manufacturing",
+    "PCB design",
+    "CNC and CAM"
+   ],
+   "src": [
+    {
+     "n": "X",
+     "u": "https://x.com/ritwikpavan/status/2137707329231695938"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
    "id": "333f82cd2cd7",
    "d": "2026-12-28",
    "type": "article",
@@ -187,6 +293,121 @@
    "r": "2026-12-28T09:33:30Z"
   },
   {
+   "id": "9cc4fec114aa",
+   "d": "2026-12-28",
+   "type": "company",
+   "tier": "also",
+   "stage": "production",
+   "mat": "product",
+   "head": "INPEX to deploy Cognite industrial AI at Ichthys LNG in 2027",
+   "facts": "Cognite says INPEX will start production deployment of its industrial AI and data platform at Ichthys LNG in Australia in 2027, after a 2026 proof of concept covering select equipment.",
+   "ev": "",
+   "cos": [
+    "Cognite",
+    "INPEX"
+   ],
+   "topics": [
+    "manufacturing",
+    "digital twins",
+    "PLM and engineering data",
+    "process optimisation"
+   ],
+   "src": [
+    {
+     "n": "engineering.com",
+     "u": "https://www.engineering.com/inpex-to-deploy-cognite-industrial-ai-at-ichthys-lng-in-2027/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "d22827292bb4",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "process",
+   "mat": "research",
+   "head": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+   "facts": "Researchers at Purdue University, S2 Labs and others present ALDTwin, a hybrid physics-based and data-driven digital twin of atomic layer deposition with an LLM agent-coordinated workflow for weakly labeled process monitoring.",
+   "ev": "",
+   "cos": [
+    "Purdue University",
+    "S2 Labs"
+   ],
+   "topics": [
+    "manufacturing",
+    "digital twins",
+    "chip layout",
+    "semiconductor manufacturing"
+   ],
+   "src": [
+    {
+     "n": "Semiconductor Engineering",
+     "u": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "7cee580f5690",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "research",
+   "head": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)",
+   "facts": "USC researchers present StimForge, a simulator-in-the-loop reinforcement learning method that branches closure runs where coverage stalls and normalises rewards over the branched tree to improve coverage closure in hardware verification.",
+   "ev": "",
+   "cos": [
+    "University of Southern California"
+   ],
+   "topics": [
+    "chip verification",
+    "RTL and Verilog"
+   ],
+   "src": [
+    {
+     "n": "Semiconductor Engineering",
+     "u": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "f7fae5a40241",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "also",
+   "stage": "production",
+   "mat": "product",
+   "head": "Trust and Governance for Industrial AI Agents",
+   "facts": "A session at the AI Manufacturing & Supply Chain Summit 2026 describes Litmus's evaluation approach for AI agents, saying operational context raises agent accuracy from 87% to close to 99%. Litmus CEO Vatsal Shah is quoted.",
+   "ev": "",
+   "cos": [
+    "Litmus"
+   ],
+   "topics": [
+    "manufacturing",
+    "shop-floor assistants",
+    "factory automation"
+   ],
+   "src": [
+    {
+     "n": "IIoT World",
+     "u": "https://www.iiot-world.com/smart-manufacturing/trust-governance-manufacturing-ai-agents/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
    "id": "7c33b5c8c956",
    "d": "2026-12-27",
    "type": "launch",
@@ -212,6 +433,62 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "59e54ec50663",
+   "d": "2026-12-27",
+   "type": "launch",
+   "tier": "main",
+   "stage": "production",
+   "mat": "product",
+   "head": "Emerson adds agentic capabilities to its industrial AI platform",
+   "facts": "Emerson says AspenTech AVA lets engineers and planners evaluate complex scenarios with more flexibility, speed and consistency, accelerating implementation of decisions.",
+   "ev": "company claim",
+   "cos": [
+    "Emerson",
+    "AspenTech"
+   ],
+   "topics": [
+    "manufacturing",
+    "process optimisation",
+    "production planning and scheduling",
+    "chemical and process engineering"
+   ],
+   "src": [
+    {
+     "n": "Automation.com",
+     "u": "https://www.automation.com/article/emerson-advances-industrial-ai-platform-with-new-agentic-capabilities"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "a5a949b67714",
+   "d": "2026-12-27",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "electronics",
+   "mat": "research",
+   "head": "PCBA-Bench tests four agents on 100 circuit board designs; best passes 74",
+   "facts": "A benchmark where agents pass a task only if delivered files meet every requirement in an executable grader. Four agents passed 74, 70, 56 and 25 tasks; self-tests often shared the design's mistaken assumption.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "PCB design",
+    "engineering benchmarks",
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43456"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
   },
   {
    "id": "0219d1babc66",
@@ -349,6 +626,31 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-28T09:33:30Z"
+  },
+  {
+   "id": "86854f87a129",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "The enriched spectral discrete element method: a variational framework for deformable particle systems",
+   "facts": "The paper proposes the enriched spectral discrete element method (eS-DEM), which uses spherical harmonics for particle shape and deformation. For a soft sphere under self-weight, one local enrichment gives settlement of 5.9% of the diameter at degree three, against 6.1% with finite elements.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "finite element analysis",
+    "physics surrogates"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.43844"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-29T07:31:11Z"
   },
   {
    "id": "a204471ac97c",
@@ -2460,6 +2762,10 @@
     {
      "n": "Robotics & Automation News",
      "u": "https://roboticsandautomationnews.com/2026/12/21/ai-models-still-fall-short-of-professional-mechanical-engineering-standards-study-finds/109191/"
+    },
+    {
+     "n": "Handshake AI",
+     "u": "https://joinhandshake.com/research/ai/atlas-mechanical-engineering/"
     }
    ],
    "scores": [

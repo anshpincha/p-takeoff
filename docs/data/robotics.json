@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-30T07:30:50Z",
+   "since": "2026-12-29T07:31:11Z",
+   "added": 2,
+   "merged": 0,
+   "headlines": 18,
+   "secs": 173,
+   "cut": 0,
+   "failed": [
+    "arXiv"
+   ]
+  },
+  {
    "at": "2026-12-29T07:31:11Z",
    "since": "2026-12-28T09:33:30Z",
    "added": 8,
@@ -72,6 +84,67 @@
   }
  ],
  "items": [
+  {
+   "id": "6e0dd03a32ab",
+   "d": "2026-12-29",
+   "type": "funding",
+   "tier": "main",
+   "stage": "learning",
+   "mat": "product",
+   "head": "Robbyant raises about $840 million Series A for robot foundation models",
+   "facts": "The Shanghai-based company develops AI foundation models for robots, including LingBot-VLA 2.0. It says more than 20 strategic and financial investors joined, and it has partnerships with robot makers Ti5 and Leju Robotics.",
+   "ev": "reported",
+   "cos": [
+    "Robbyant",
+    "Ti5",
+    "Leju Robotics"
+   ],
+   "topics": [
+    "robot foundation models",
+    "robot funding",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/29/robbyant-raises-840-million-to-develop-embodied-ai-foundation-models/109490/"
+    }
+   ],
+   "scores": [],
+   "amt": 840,
+   "round": "Series A",
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "c97a5a9f3aad",
+   "d": "2026-12-29",
+   "type": "company",
+   "tier": "also",
+   "stage": "vehicles",
+   "mat": "product",
+   "head": "Verne, Pony.ai and Uber plan Berlin robotaxi trials for early 2027",
+   "facts": "Verne, Pony.ai and Uber plan autonomous taxi trials in Berlin, with non-commercial road tests expected to begin in early 2027. Verne has a nationwide Level 4 testing permit from the KBA, which covers trials, not paid passenger service.",
+   "ev": "",
+   "cos": [
+    "Verne",
+    "Pony.ai",
+    "Uber"
+   ],
+   "topics": [
+    "robotaxis"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/29/verne-pony-ai-and-uber-prepare-to-test-autonomous-taxis-in-berlin/109433/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
   {
    "id": "85db93dbe9c1",
    "d": "2026-12-28",

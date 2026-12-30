@@ -4,4 +4,4 @@ Bloomberg Terminal's NEWS but for AI. Tracks how AI is advancing in software, re
 
 **[Open the site](https://anshpincha.github.io/p-takeoff/)**
 
-It collects news, papers, launches, funding rounds, incidents and laws from a fixed list of sources. Every entry links to where it came from.
+It collects news, papers, launches, funding rounds, incidents and laws from a fixed list of sources.

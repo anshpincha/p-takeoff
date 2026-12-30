@@ -1,6 +1,22 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-30T07:30:50Z",
+   "since": "2026-12-29T07:31:11Z",
+   "added": 13,
+   "merged": 1,
+   "headlines": 88,
+   "secs": 89,
+   "cut": 0,
+   "failed": [
+    "Plant Engineering",
+    "arXiv"
+   ],
+   "tokens": 466165,
+   "searches": 18,
+   "list_cost": 0.34
+  },
+  {
    "at": "2026-12-29T07:31:11Z",
    "since": "2026-12-28T09:33:30Z",
    "added": 10,
@@ -152,6 +168,98 @@
    "r": "2026-12-29T07:31:11Z"
   },
   {
+   "id": "6686886c05ed",
+   "d": "2026-12-29",
+   "type": "funding",
+   "tier": "main",
+   "stage": "endtoend",
+   "mat": "product",
+   "head": "Robbyant raises 6 billion yuan Series A for robot foundation models",
+   "facts": "The Ant Group spinout builds largely open-source LingBot models for robot perception and action. More than 20 investors joined, including Ant Group. Partners include Ti5 and Leju Robotics. Reports convert the round to $840 million or $890 million.",
+   "ev": "reported",
+   "cos": [
+    "Robbyant",
+    "Ant Group"
+   ],
+   "topics": [
+    "robot manipulation",
+    "world models",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "SiliconANGLE",
+     "u": "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain/"
+    },
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/29/robbyant-raises-840-million-to-develop-embodied-ai-foundation-models/109490/"
+    }
+   ],
+   "scores": [],
+   "amt": 840,
+   "round": "Series A",
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "52dbafd175bc",
+   "d": "2026-12-29",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "production",
+   "mat": "production",
+   "head": "NGK cuts kiln-loading planning from about three hours to 10 minutes",
+   "facts": "The Japanese ceramics maker says a mathematical optimisation model encoding experienced staff's rules proposes product placement in firing kilns. In use since October at its Chita site, it saves planning time, not firing time.",
+   "ev": "company claim",
+   "cos": [
+    "NGK"
+   ],
+   "topics": [
+    "manufacturing",
+    "production planning and scheduling",
+    "process optimisation"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/29/ngk-says-ai-reduces-industrial-kiln-loading-planning-time-by-approximately-95-percent/109434/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "7f332330a80b",
+   "d": "2026-12-29",
+   "type": "launch",
+   "tier": "main",
+   "stage": "production",
+   "mat": "product",
+   "head": "Universal Robots unveils Gen 7 platform and G-Series robot arm",
+   "facts": "The company says the controller is roughly 30% smaller with about 40% more compute. An open API supports third-party teach-pendant apps, PolyScope X software supports physical AI and machine vision, and the arm connects 2D and 3D vision directly.",
+   "ev": "company claim",
+   "cos": [
+    "Universal Robots",
+    "Teradyne Robotics"
+   ],
+   "topics": [
+    "manufacturing",
+    "robot programming",
+    "factory automation"
+   ],
+   "src": [
+    {
+     "n": "Control Design",
+     "u": "https://www.controldesign.com/motion/robotics/video/55426227/universal-robots-gen-7-and-polyscope-x-the-physical-ai-ecosystem-explained"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
    "id": "dd6db1c18d04",
    "d": "2026-12-29",
    "type": "company",
@@ -210,6 +318,170 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "e957e34c28d5",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "also",
+   "stage": "production",
+   "mat": "product",
+   "head": "The Year AI Agents Entered 3D Printing – Part I",
+   "facts": "3DPrint.com reports that AI agents are starting to complete whole 3D printing tasks. Meshy's desktop agent, introduced on November 30, turns plain-language descriptions into printable models with moving parts and prepares them for slicers.",
+   "ev": "",
+   "cos": [
+    "Meshy",
+    "Tripo AI",
+    "Creality",
+    "The Genesys"
+   ],
+   "topics": [
+    "manufacturing",
+    "CAD agents",
+    "additive manufacturing"
+   ],
+   "src": [
+    {
+     "n": "3DPrint.com",
+     "u": "https://3dprint.com/338247/the-year-ai-agents-entered-3d-printing-part-i/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "de5ef56c94f4",
+   "d": "2026-12-29",
+   "type": "launch",
+   "tier": "also",
+   "stage": "process",
+   "mat": "product",
+   "head": "Doosan Robotics develops AI-powered autonomous sanding system",
+   "facts": "Doosan Robotics has developed Agentic Sanding, an AI system that uses 3D vision to pick sanding parameters, sands marked areas of an automotive door panel with its M0617 cobot, and repeats the cycle until inspection passes. It will be shown at CES 2027.",
+   "ev": "",
+   "cos": [
+    "Doosan Robotics",
+    "Nvidia"
+   ],
+   "topics": [
+    "manufacturing",
+    "robot manipulation",
+    "quality inspection"
+   ],
+   "src": [
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/29/doosan-robotics-develops-ai-powered-autonomous-sanding-system/109491/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "d52f8c4fa87d",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+   "facts": "Robota-PD is a privileged distillation method that trains robot-use agents with pure reinforcement learning, using a teacher with extra reasoning effort or simulator ground truth. The authors report Robota-PD-Fast raising LIBERO low-effort success from 13.3% to 46.3%, and Robota-PD-Lite reaching 71.3% on all four suites.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.46308"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 1
+   },
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "3742e18a1cc3",
+   "d": "2026-12-29",
+   "type": "post",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "research",
+   "head": "What Custom Tools have You Built with AI?",
+   "facts": "A McNeel Forum thread shares several small Grasshopper utilities written in Python with AI help, including an undo history list, a panel replacement tool, a group repair tool, and a whole-document word search. The poster invites others to share their own tools.",
+   "ev": "",
+   "cos": [
+    "McNeel"
+   ],
+   "topics": [
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "McNeel Forum",
+     "u": "https://discourse.mcneel.com/t/what-custom-tools-have-you-built-with-ai/226274"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "56fc1b3a1902",
+   "d": "2026-12-29",
+   "type": "post",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "research",
+   "head": "Battuto - kyletools",
+   "facts": "A McNeel Forum post shares Battuto, a Grasshopper toolset the author made with Claude for their own jobs. It works on closed polysurfaces and is installed through Package Manager.",
+   "ev": "",
+   "cos": [
+    "McNeel"
+   ],
+   "topics": [
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "McNeel Forum",
+     "u": "https://discourse.mcneel.com/t/battuto-kyletools/226269"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "f505800191e2",
+   "d": "2026-12-29",
+   "type": "launch",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "MechaStudy: Study and simulate a mechanism in FreeCAD (coming soon)",
+   "facts": "MechaStudy is a free, LGPL-licensed FreeCAD 26.3 workbench, built with AI help, that analyses and simulates mechanisms from Assembly workbench models. The developer says it is not yet public and a release candidate is planned.",
+   "ev": "",
+   "cos": [
+    "MechaFunLab"
+   ],
+   "topics": [
+    "CAD assemblies"
+   ],
+   "src": [
+    {
+     "n": "FreeCAD Forum",
+     "u": "https://forum.freecad.org/t/mechastudy-study-and-simulate-a-mechanism-in-freecad-coming-soon/110454"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
   },
   {
    "id": "333f82cd2cd7",
@@ -406,6 +678,58 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "78d697a745b9",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+   "facts": "PodeRUA is a robot-use agent built on a 2B vision-language model that writes Python code each turn and calls a harness of 9 primitives. The authors say it cuts per-turn latency from 1.17 s to 0.22 s on a single GPU without sacrificing success rate.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.45377"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 3
+   },
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "ccaa92b71a1a",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "facts": "A shared predictive Brain guides separate Action Experts so multiple robots can coordinate manipulation while keeping modular controllers. The authors report average success rates of 86.8% on RoboFactory and 73.5% on RoboTwin 2.0 bimanual tasks, above decentralised and centralised baselines.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.45387"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 33
+   },
+   "r": "2026-12-30T07:30:50Z"
   },
   {
    "id": "7c33b5c8c956",
@@ -653,6 +977,32 @@
    "r": "2026-12-29T07:31:11Z"
   },
   {
+   "id": "7c30a8ba1de8",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "facts": "ManyWorlds re-renders recorded robot demonstrations into many visual variants while keeping the original actions as labels, with a screening step. The authors say screening cut estimated action-incompatible videos from 23.9% to 3.3% and raised mean RoboTwin success from 29.2% to 38.3%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.43752"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 18
+   },
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
    "id": "a204471ac97c",
    "d": "2026-12-26",
    "type": "post",
@@ -704,6 +1054,10 @@
     {
      "n": "Pulse 2.0",
      "u": "https://pulse2.com/foundry-robotics-secures-40-million-debt-financing-from-erebor-bank-for-autonomous-factory/"
+    },
+    {
+     "n": "Robotics & Automation News",
+     "u": "https://roboticsandautomationnews.com/2026/12/29/foundry-robotics-secures-40-million-in-debt-financing-to-expand-autonomous-manufacturing/109493/"
     }
    ],
    "scores": [],
@@ -1214,6 +1568,33 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "caa801f6995f",
+   "d": "2026-12-24",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+   "facts": "GRAM is a Geometric Relational Action Model for robot manipulation that models task-relevant geometry and relations between entities to propose actions. The authors report leading results on RoboCasa GR1 Tabletop, its out-of-distribution variants, and RoboCasa-Geom, plus tests on a real IRON humanoid.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "humanoid robots"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.40603"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 3
+   },
+   "r": "2026-12-30T07:30:50Z"
   },
   {
    "id": "2927d3edbd25",

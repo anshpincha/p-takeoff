@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-30T07:30:50Z",
+   "since": "2026-12-29T07:31:11Z",
+   "added": 4,
+   "merged": 0,
+   "headlines": 46,
+   "secs": 173,
+   "cut": 0,
+   "failed": [
+    "arXiv"
+   ]
+  },
+  {
    "at": "2026-12-29T07:31:11Z",
    "since": "2026-12-28T09:33:30Z",
    "added": 3,
@@ -72,6 +84,116 @@
   }
  ],
  "items": [
+  {
+   "id": "94a260f090e5",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "main",
+   "stage": "markets",
+   "mat": "research",
+   "head": "FCA finds 12% of UK adults comfortable letting AI agents invest unapproved",
+   "facts": "The UK regulator's research asked people to imagine investing £100. It urges consumers to check what agents can access and set limits; 50% would not be comfortable with an agent moving money between their accounts.",
+   "ev": "reported",
+   "cos": [
+    "FCA"
+   ],
+   "topics": [
+    "financial regulation",
+    "agentic payments",
+    "asset management"
+   ],
+   "src": [
+    {
+     "n": "FCA",
+     "u": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "5a88ddb9570f",
+   "d": "2026-12-29",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "accounting",
+   "mat": "production",
+   "head": "Paychex says AI agents ran over 150,000 payrolls without human intervention",
+   "facts": "The company says its WISE engine has completed more than 750,000 payroll fixes. Payrolls that customers send by email are still reviewed and approved by specialists, and Paychex is testing pricing for some AI products.",
+   "ev": "company claim",
+   "cos": [
+    "Paychex"
+   ],
+   "topics": [
+    "accounting"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/back-office/payroll/2026/paychexs-ai-runs-150000-payrolls-without-a-human/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "eba6373f4244",
+   "d": "2026-12-29",
+   "type": "launch",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "Everli develops technology letting AI agents shop and order groceries across retailers",
+   "facts": "Everli, an Italian online grocery and fulfilment platform, says it is developing technology that lets consumers' personal AI agents compare prices, products and offers across retailers and place orders, with its shoppers picking and delivering the goods.",
+   "ev": "",
+   "cos": [
+    "Everli"
+   ],
+   "topics": [
+    "agentic payments",
+    "customer service"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/commerce/ecommerce/2026/everli-opens-online-grocery-network-to-ai-agents/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "fc14ba4c7e3e",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "research",
+   "head": "About 21 million US paycheck-to-paycheck adults use AI to choose which bill to pay",
+   "facts": "A PYMNTS Intelligence report finds about 21 million US paycheck-to-paycheck adults have used AI to decide which bill to pay first when cash runs short. Among AI users facing more bills than cash, 58.5% asked AI which bill to prioritise.",
+   "ev": "",
+   "cos": [
+    "PYMNTS Intelligence"
+   ],
+   "topics": [
+    "credit and lending",
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost-providers-cash/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
   {
    "id": "3cc36cdcec0d",
    "d": "2026-12-28",

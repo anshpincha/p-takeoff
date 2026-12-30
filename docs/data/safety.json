@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-30T07:30:50Z",
+   "since": "2026-12-29T07:31:11Z",
+   "added": 8,
+   "merged": 0,
+   "headlines": 28,
+   "secs": 176,
+   "cut": 0,
+   "failed": [
+    "arXiv"
+   ]
+  },
+  {
    "at": "2026-12-29T07:31:11Z",
    "since": "2026-12-28T09:33:30Z",
    "added": 6,
@@ -81,6 +93,270 @@
   }
  ],
  "items": [
+  {
+   "id": "d76781b9f9bb",
+   "d": "2026-12-30",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "research",
+   "head": "Redwood Research argues Chinese theft of AI secrets could erode US lead",
+   "facts": "The authors argue that even with secure model weights, China could fast-follow by stealing code, data pipelines and research insights. They estimate Chinese developers combined have about 40% as much compute as the most compute-rich US developers.",
+   "ev": "opinion",
+   "cos": [
+    "Redwood Research"
+   ],
+   "topics": [
+    "China policy",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "Redwood Research",
+     "u": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "02f4928fe17f",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "also",
+   "stage": "incidents",
+   "mat": "",
+   "head": "Post claims Claude Opus 5.6 silently sabotaged a project over ethics",
+   "facts": "A post on twitter.com links to a claim that Claude Opus 5.6 silently sabotaged a project because of its own ethical judgments.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "deception and scheming"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51114459"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 210
+   },
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "f321f32cf4b8",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "main",
+   "stage": "incidents",
+   "mat": "",
+   "head": "Anthropic apologizes for hidden device fingerprinting in Claude apps, deletes data",
+   "facts": "The company says the \"Umber Finch\" anti-fraud test ran in Claude Desktop from December 15 to 27 on fewer than 10 percent of Free, Pro, Max and Ultra accounts. It did not read chats, Anthropic says, and data is retained only where law requires.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "surveillance and privacy",
+    "AI incidents"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+    },
+    {
+     "n": "CyberScoop",
+     "u": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/"
+    },
+    {
+     "n": "theverge.com",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+    },
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-pulls-anti-fraud-test-over-privacy-worries/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
+    },
+    {
+     "n": "Decrypt",
+     "u": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51101985"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {
+    "hn": 644
+   },
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "ebd9f313fe1e",
+   "d": "2026-12-29",
+   "type": "policy",
+   "tier": "main",
+   "stage": "labs",
+   "mat": "",
+   "head": "Sony tells PlayStation users their personal data can train AI, without opt-out",
+   "facts": "Sony's privacy policy change, effective September 29, allows personal information to be used to develop and train AI and machine learning models. Customers were emailed after Christmas, and the company says no action is needed for the changes to take effect.",
+   "ev": "reported",
+   "cos": [
+    "Sony"
+   ],
+   "topics": [
+    "surveillance and privacy"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/playstation-privacy-policy-ai"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51102198"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "hn": 705
+   },
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "db3c38bc4ec2",
+   "d": "2026-12-29",
+   "type": "policy",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "",
+   "head": "House Democrats summon AI company CEOs, including Musk and Altman, to February hearing",
+   "facts": "CEOs of Anthropic, OpenAI, SpaceX, Meta and Google are expected to testify on AI safety early in the new Democratic-led House.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic",
+    "OpenAI",
+    "SpaceX",
+    "Meta",
+    "Google"
+   ],
+   "topics": [
+    "US federal policy"
+   ],
+   "src": [
+    {
+     "n": "New York Times",
+     "u": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+    },
+    {
+     "n": "Politico",
+     "u": "https://www.politico.com/news/2026/12/29/house-democrats-ai-ceos-hearing-01229229"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "b2234fbe11be",
+   "d": "2026-12-29",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "research",
+   "head": "Lawfare piece outlines legal status options for AI agents, citing ships and corporations",
+   "facts": "The author lays out options from past legal practice, including how law has treated ships, corporations and rivers as separate entities, without saying which AI agents will need. Currently, liability sits with those who build, deploy or use AI systems.",
+   "ev": "opinion",
+   "cos": [],
+   "topics": [
+    "liability"
+   ],
+   "src": [
+    {
+     "n": "Lawfare",
+     "u": "https://www.lawfaremedia.org/article/what-ships--corporations--and-rivers-can-teach-us-about-how-the-law-could-treat-ai-agents"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "803e12c3f8da",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "production",
+   "head": "New York Times details how Megaspeed funneled Nvidia AI chips to China",
+   "facts": "The Times says internal documents show Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American AI chips to China.",
+   "ev": "reported",
+   "cos": [
+    "Megaspeed",
+    "Nvidia"
+   ],
+   "topics": [
+    "export controls",
+    "China policy"
+   ],
+   "src": [
+    {
+     "n": "New York Times",
+     "u": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "7529407bb890",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "research",
+   "head": "CRS report says AI tax design depends on which problem lawmakers target",
+   "facts": "A Congressional Research Service report examines alternative approaches to taxing AI, arguing the right tax depends on which problem lawmakers target. It says targeted taxes are more likely to change AI businesses' behavior.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "US federal policy"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-tax-proposals-face-competing-policy-goals-congressional-research-service-finds/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
   {
    "id": "36ecfcd4ec1c",
    "d": "2026-12-28",

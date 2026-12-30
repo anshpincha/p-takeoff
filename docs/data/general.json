@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-30T07:30:50Z",
+   "since": "2026-12-29T07:31:11Z",
+   "added": 4,
+   "merged": 0,
+   "headlines": 81,
+   "secs": 172,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-29T07:31:11Z",
    "since": "2026-12-28T09:33:30Z",
    "added": 5,
@@ -81,6 +91,33 @@
  ],
  "items": [
   {
+   "id": "85e86bcddccc",
+   "d": "2026-12-29",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "The Verge writer argues Claude's office suite will blur AI and human work",
+   "facts": "Claude's library tab offers docs, sheets and slides that users can type in or generate by prompt. The Verge writer argues building them into the chatbot will lead to workplace slop and make it easier to lose track of which ideas were one's own.",
+   "ev": "opinion",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "AI and jobs"
+   ],
+   "src": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
    "id": "de83641b4d28",
    "d": "2026-12-28",
    "type": "benchmark",
@@ -133,6 +170,35 @@
    "major": false,
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "54e257814565",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "main",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Study finds GPT-6.3 agents can improve models by directly editing their weights",
+   "facts": "Researchers tested coding agents editing model weights without gradients. Improving reasoning proved difficult, but GPT-6.3 reached 95.6% mean compliance on five output rules and recovered 78.2% of lost score across twelve damaged RL runs, versus 23.5% for a fixed script.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI doing AI research",
+    "agents",
+    "reinforcement learning"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.44245"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {
+    "up": 51
+   },
+   "r": "2026-12-30T07:30:50Z"
   },
   {
    "id": "a43d04d305e7",
@@ -215,6 +281,62 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "c45de0bfa4c6",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "models",
+   "mat": "research",
+   "head": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+   "facts": "Open-source full-duplex speech-to-speech model with a 7.9B mixture-of-experts Thinker and streaming Talker. The paper reports 94.3 on Artificial Analysis Conversational Dynamics and 53 on Full-Duplex-Bench v3.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "voice and audio",
+    "agents",
+    "inference speed and cost"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.44721"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 74
+   },
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "d833918e50ab",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "models",
+   "mat": "research",
+   "head": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+   "facts": "An agent-driven real-time audiovisual world model that pairs an Omni Planner with a streaming renderer. The paper says seam break rate fell from 17.5% to 0.6% across 238 multi-turn sessions.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "world models",
+    "agents",
+    "image and video generation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.45408"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 60
+   },
+   "r": "2026-12-30T07:30:50Z"
   },
   {
    "id": "7e34948dc9f9",

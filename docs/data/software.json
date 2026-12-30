@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-30T07:30:50Z",
+   "since": "2026-12-29T07:31:11Z",
+   "added": 3,
+   "merged": 1,
+   "headlines": 33,
+   "secs": 172,
+   "cut": 0,
+   "failed": [
+    "arXiv"
+   ]
+  },
+  {
    "at": "2026-12-29T07:31:11Z",
    "since": "2026-12-28T09:33:30Z",
    "added": 6,
@@ -73,6 +85,63 @@
  ],
  "items": [
   {
+   "id": "556bd4d7f113",
+   "d": "2026-12-29",
+   "type": "launch",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "product",
+   "head": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
+   "facts": "Users can try an app in the browser or on an iPhone while telling Codex what to change. OpenAI says ChatGPT Plus, Pro and Business subscribers with Codex Cloud access get it; building and installing still needs a Mac with Xcode.",
+   "ev": "company claim",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "app builders",
+    "coding agents"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "0f84a919936a",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "main",
+   "stage": "agents",
+   "mat": "research",
+   "head": "Microsoft tests suggest coding agents do better without a lead agent",
+   "facts": "In Microsoft's tests, AI agents performed better on large coding projects when they decided how many teammates they needed and who did what. In one team, the lead agent failed to assign the missing audio code despite a teammate's warning.",
+   "ev": "reported",
+   "cos": [
+    "Microsoft"
+   ],
+   "topics": [
+    "coding agents",
+    "long-running tasks",
+    "agent failures"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
    "id": "227ef71da21a",
    "d": "2026-12-29",
    "type": "article",
@@ -122,6 +191,34 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "c7aecc3ee483",
+   "d": "2026-12-29",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Anomaly's OpenCode 2.7 adds opencode_api permission for agent API access",
+   "facts": "Anomaly's OpenCode 2.7.0 adds an opencode_api permission that controls which OpenCode API endpoints agents can reach from scripts in Code Mode, even when shell access is disabled. The release notes suggest adding an opencode_api rule to configurations that restrict shell access.",
+   "ev": "",
+   "cos": [
+    "Anomaly"
+   ],
+   "topics": [
+    "coding agents",
+    "agent tools and MCP",
+    "pricing and usage limits"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/opencode-code-mode-api/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
   },
   {
    "id": "b592a7c2b732",
@@ -489,6 +586,10 @@
     {
      "n": "Stack Overflow",
      "u": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/"
+    },
+    {
+     "n": "Stack Overflow",
+     "u": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/"
     }
    ],
    "scores": [],

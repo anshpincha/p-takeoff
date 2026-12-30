@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-30T07:30:50Z",
+   "since": "2026-12-29T07:31:11Z",
+   "added": 24,
+   "merged": 7,
+   "headlines": 107,
+   "secs": 173,
+   "cut": 0,
+   "failed": [
+    "arXiv"
+   ]
+  },
+  {
    "at": "2026-12-29T07:31:11Z",
    "since": "2026-12-28T09:33:30Z",
    "added": 21,
@@ -98,6 +110,61 @@
  ],
  "items": [
   {
+   "id": "bc148b48289b",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Intruder breached Apache Software Foundation systems through public Syncope demo",
+   "facts": "The foundation says an intruder reached some internal systems, backups and stored credentials; the intrusion was identified on December 8. The way in was a public demo of Apache Syncope, its identity management software, which gave visitors administrator credentials.",
+   "ev": "reported",
+   "cos": [
+    "Apache Software Foundation"
+   ],
+   "topics": [
+    "data breaches",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "37347962cdec",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "ezTaxReturn data breach impacts 2.6 million people",
+   "facts": "ezTaxReturn provides online services for preparing and filing federal and state tax returns.",
+   "ev": "reported",
+   "cos": [
+    "ezTaxReturn"
+   ],
+   "topics": [
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
    "id": "731b9fdb98b1",
    "d": "2026-12-29",
    "type": "incident",
@@ -147,12 +214,371 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/citrix-cyberattack-breach-cloud"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+    },
+    {
+     "n": "CyberScoop",
+     "u": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/"
     }
    ],
    "scores": [],
    "major": false,
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "f61c0a3fc280",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "Attacker steals code from two Google Gemini 4 models via testing environment",
+   "facts": "Google told the SEC an attacker used an employee-credential vulnerability to copy code from Gemini 4 Hydrogen and Carbon on December 24 and 25. It reports no signs of model tampering or access to customer, user or training data.",
+   "ev": "company claim",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "data breaches",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+    },
+    {
+     "n": "CyberScoop",
+     "u": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/"
+    },
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/cybersecurity/2026/google-says-hackers-stole-code-from-gemini-models/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/google-gemini-cyberattack-ai"
+    },
+    {
+     "n": "Decrypt",
+     "u": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+     "n": "New York Times",
+     "u": "https://www.nytimes.com/2026/12/29/technology/google-attacker-stole-code-ai-models.html"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "fff60be75b1d",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "CISA adds four exploited flaws in GLPI, CAREL and Nu.Validator",
+   "facts": "The flaws affect Teclib GLPI, pluginsGLPI GenericObject, CAREL boss Supervisors and Validator Nu.Validator, and CISA cites evidence of active exploitation. Federal civilian agencies must prioritise fixes under BOD 26-04; The Hacker News links Nu.Validator to a W3C breach.",
+   "ev": "reported",
+   "cos": [
+    "CISA",
+    "Teclib",
+    "CAREL"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "CISA",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "c6b601991226",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "Hackers exploit maximum-severity flaw in ByteDance's UI-TARS AI agent",
+   "facts": "CVE-2026-81735 lets unauthenticated attackers run shell commands on exposed UI-TARS MCP servers. Pluto Security researchers say ByteDance fixed the code on GitHub but never published the fix to npm, then archived the project.",
+   "ev": "reported",
+   "cos": [
+    "ByteDance",
+    "Pluto Security",
+    "VulnCheck"
+   ],
+   "topics": [
+    "AI agent security",
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "b1ba506852e5",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "PaperCut patches seven flaws, some exploited in zero-day server attacks",
+   "facts": "The NG and MF print management software flaws are fixed in versions 26.0.8 and 25.0.15. PaperCut says attackers chained up to 4 vulnerabilities to obtain remote code execution on public-facing servers.",
+   "ev": "company claim",
+   "cos": [
+    "PaperCut",
+    "Anthropic",
+    "Attack Delta"
+   ],
+   "topics": [
+    "zero-days",
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "7b686290b5fb",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Wyoming declares state of emergency after cyberattacks steal personal information",
+   "facts": "Officials say attacks exploiting web server and application flaws took personal information of state employees and citizens, and the latest were AI-assisted. The governor's order authorises National Guard mobilisation; The Record says Wyoming is the fourth state to declare such an emergency.",
+   "ev": "reported",
+   "cos": [
+    "State of Wyoming",
+    "CGI",
+    "CrowdStrike"
+   ],
+   "topics": [
+    "government systems",
+    "data breaches",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/wyoming-state-government-cyberattacks"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "5f77d71a8f8a",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Phoenix Contact takes IT systems offline after hackers steal data",
+   "facts": "The German industrial automation company was hit by a cyberattack that SecurityWeek says appears to be preparation for a ransomware attack.",
+   "ev": "reported",
+   "cos": [
+    "Phoenix Contact"
+   ],
+   "topics": [
+    "data breaches",
+    "ransomware"
+   ],
+   "src": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "1c0e3f66d6e3",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Laravel Livewire patches critical flaw that could allow remote code execution",
+   "facts": "Livewire is a full-stack framework for Laravel. The flaw, GHSA-cj62-77f8-5j8p, has no CVE identifier and could let unauthenticated attackers execute PHP code if successfully exploited.",
+   "ev": "reported",
+   "cos": [
+    "Laravel Livewire"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "e6de1a5ec130",
+   "d": "2026-12-29",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "Schneier argues AI breaking current cryptography is a lesser worry than software security",
+   "facts": "Schneier argues conventional software security is much worse than any AI cryptanalysis risk. He quotes Peter Gutmann: weak DKIM keys, some 384-bit RSA, saw no evidence of attack because they protected nothing worth attacking.",
+   "ev": "opinion",
+   "cos": [],
+   "topics": [
+    "encryption",
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "Schneier on Security",
+     "u": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "68219c34eb81",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "QEMU VM escape flaw forces netcup customers to power-cycle virtual servers",
+   "facts": "The high-severity flaw in QEMU virtualization software can let an attacker with admin rights inside a virtual machine run code on the host. German hosting provider netcup says a reboot from inside the server does not count.",
+   "ev": "reported",
+   "cos": [
+    "netcup",
+    "QEMU"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "9059dd557df0",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "main",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Initia shuts down its blockchain after exploits cost roughly $6.8 million",
+   "facts": "Initia is ending its blockchain after three exploits cost the network roughly $6.8 million, and is migrating its token to Ethereum.",
+   "ev": "reported",
+   "cos": [
+    "Initia"
+   ],
+   "topics": [
+    "cryptocurrency theft",
+    "smart contract exploits"
+   ],
+   "src": [
+    {
+     "n": "The Block",
+     "u": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
   },
   {
    "id": "8a00564538ff",
@@ -180,6 +606,223 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "7e17d8fdb8fd",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Microsoft says iOS 27 Connectivity Assist bypasses Defender website blocks",
+   "facts": "Microsoft says websites blocked by Defender for Endpoint Web Protection can still open on iOS 27 because Apple's Connectivity Assist switches requests to cellular data. No fix timeline is given; a workaround is to turn the feature off.",
+   "ev": "",
+   "cos": [
+    "Microsoft",
+    "Apple"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "phishing and scams"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "09a2d594bec7",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Ikotas Labs shows Linux kernel flaw bypassing IPv6 firewall rules to reach SSH",
+   "facts": "Ikotas Labs researchers demonstrated a Linux kernel flaw, BunkerBuster, tracked as CVE-2026-157642, that lets public IPv6 traffic reach an SSH service blocked by the server's firewall. It needs a separate fix from an earlier IPv6 firewall bypass patch.",
+   "ev": "",
+   "cos": [
+    "Ikotas Labs"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "zero-days"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "66d5db17d42b",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Rein Security gets Amazon Health AI to flag its own code flaw via prompts",
+   "facts": "Rein Security says it used plain English prompts to get Amazon's Health AI to describe a flaw that could have exposed patient data. Amazon says the claims overstate its findings, but acknowledges the assistant should not have shared that information.",
+   "ev": "",
+   "cos": [
+    "Rein Security",
+    "Amazon"
+   ],
+   "topics": [
+    "jailbreaks and prompt injection",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "02c424ac282c",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Brasil Bitcoin halts operations after suspected $6.7M hack",
+   "facts": "Cointelegraph reports Brazilian crypto exchange Brasil Bitcoin has halted operations after a suspected hack of $6.7M. The exchange had published its first proof-of-reserves report less than three weeks earlier, following a court order.",
+   "ev": "",
+   "cos": [
+    "Brasil Bitcoin"
+   ],
+   "topics": [
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "9040609ec450",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Bitget Wallet denies $100M exploit, says fake Python packages were quarantined",
+   "facts": "Bitget Wallet says its official systems were not compromised and denies losing funds after reports of a $100 million exploit. It says unauthorized parties published four malicious Python packages impersonating its AI developer tools, now quarantined.",
+   "ev": "",
+   "cos": [
+    "Bitget Wallet",
+    "Coinbase"
+   ],
+   "topics": [
+    "supply chain attacks",
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "Protos",
+     "u": "https://protos.com/bitget-wallet-denies-100m-exploit-leaves-other-questions-unanswered/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "63ce2dc5d4fa",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "BitMart liquidators and founder clash over unauthorized crypto transfers",
+   "facts": "Cointelegraph reports that BitMart's customer withdrawals have been suspended since August. Its liquidators and founder are disputing unauthorized crypto transfers ahead of a January court hearing.",
+   "ev": "",
+   "cos": [
+    "BitMart"
+   ],
+   "topics": [
+    "cryptocurrency fraud"
+   ],
+   "src": [
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "546ed33a8810",
+   "d": "2026-12-29",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "FBI told Congress at least 100,000 people's data was compromised by ShinyHunters",
+   "facts": "Nextgov reports that ShinyHunters claimed a September breach of FBI employee records and threatened publication unless a government warning was retracted. The FBI told Congress at least 100,000 people's personal details were compromised, per Rep. Jamie Raskin.",
+   "ev": "",
+   "cos": [
+    "FBI",
+    "ShinyHunters"
+   ],
+   "topics": [
+    "data breaches",
+    "arrests and takedowns"
+   ],
+   "src": [
+    {
+     "n": "Nextgov",
+     "u": "https://www.nextgov.com/cybersecurity/2026/12/new-face-cyber-intruders/418016/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "491f6e4a13da",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Vercel AI SDK bug stalled Node.js health check for eight seconds, now fixed",
+   "facts": "Vercel patched a bug in its open source AI SDK where a single chat request with 6,700 denied tool calls delayed an unrelated health check by over eight seconds. Contributor Nick Oates reports the delay fell to 197 milliseconds after the fix, shipped in SDK versions 7.1.22 and 6.0.355.",
+   "ev": "",
+   "cos": [
+    "Vercel"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/vercel-sdk-event-loop/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
   },
   {
    "id": "463233fd9028",
@@ -236,6 +879,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
     }
    ],
    "scores": [],
@@ -361,6 +1008,10 @@
     {
      "n": "The Record",
      "u": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51097345"
     }
    ],
    "scores": [],
@@ -395,6 +1046,14 @@
     {
      "n": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51090466"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
     }
    ],
    "scores": [],
@@ -460,6 +1119,45 @@
    "major": true,
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "242e55042243",
+   "d": "2026-12-28",
+   "type": "policy",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "CISA says SonicWall SMA1000 authentication bypass is now being exploited",
+   "facts": "CVE-2026-152654 lets remote unprivileged attackers hijack the operating system if SSH is also reachable. CISA added it to its exploited list with Movable Type and Rocket Terminal Emulator flaws; Shadowserver tracks nearly 400 exposed SMA1000 IP addresses, possibly some patched.",
+   "ev": "reported",
+   "cos": [
+    "CISA",
+    "SonicWall",
+    "Six Apart",
+    "Rocket Software"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+    },
+    {
+     "n": "CISA",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
   },
   {
    "id": "59a9b29b5c6f",
@@ -778,11 +1476,69 @@
     {
      "n": "The Register",
      "u": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/starlink-hack-vienna-students"
     }
    ],
    "scores": [],
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "be2220c06dc7",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Norce confirms breach of e-commerce platforms via leaked login credentials",
+   "facts": "Norce says an external actor entered Norce Commerce using valid login credentials that leaked outside the company, affecting Norce Commerce and Norce Checkout, according to a customer email seen by Ehandel.se.",
+   "ev": "",
+   "cos": [
+    "Norce",
+    "Ehandel.se"
+   ],
+   "topics": [
+    "data breaches",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1922/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "7f332d593d2f",
+   "d": "2026-12-28",
+   "type": "incident",
+   "tier": "also",
+   "stage": "outages",
+   "mat": "",
+   "head": "Oklahoma lawmakers urge Allstate to protect policyholders during outage",
+   "facts": "Oklahoma lawmakers Rep. Chris Sneed and Rep. Stacy Jo Adams urge Allstate to ensure Oklahoma policyholders are not penalized or left without coverage during an outage. Source text is cut off.",
+   "ev": "",
+   "cos": [
+    "Allstate"
+   ],
+   "topics": [
+    "cloud outages"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1921/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
   },
   {
    "id": "cddcf812860a",
@@ -1269,6 +2025,14 @@
     {
      "n": "Cointelegraph",
      "u": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "n": "Decrypt",
+     "u": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
+    },
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
     }
    ],
    "scores": [],
@@ -1919,6 +2683,10 @@
     {
      "n": "SecurityWeek",
      "u": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+    },
+    {
+     "n": "CISA",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     }
    ],
    "scores": [],
@@ -4740,6 +5508,35 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-24T06:44:46Z"
+  },
+  {
+   "id": "04b360861b94",
+   "d": "2026-12-22",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "CISA adds ServiceNow and Apple iOS flaws to Known Exploited Vulnerabilities catalog",
+   "facts": "CISA added two vulnerabilities to its Known Exploited Vulnerabilities catalog, a ServiceNow AI Platform unsafe reflection flaw and an Apple iOS and iPadOS SQL injection flaw, based on evidence of active exploitation.",
+   "ev": "",
+   "cos": [
+    "CISA",
+    "ServiceNow",
+    "Apple"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "cyber policy"
+   ],
+   "src": [
+    {
+     "n": "CISA",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
   },
   {
    "id": "26540eb1601c",

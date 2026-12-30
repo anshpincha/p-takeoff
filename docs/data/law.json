@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-30T07:30:50Z",
+   "since": "2026-12-29T07:31:11Z",
+   "added": 2,
+   "merged": 0,
+   "headlines": 7,
+   "secs": 173,
+   "cut": 0,
+   "failed": [
+    "arXiv"
+   ]
+  },
+  {
    "at": "2026-12-29T07:31:11Z",
    "since": "2026-12-28T09:33:30Z",
    "added": 0,
@@ -72,6 +84,64 @@
   }
  ],
  "items": [
+  {
+   "id": "653d839ef8de",
+   "d": "2026-12-29",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Brave seeks dismissal of some New York Times and Chicago Tribune copyright claims",
+   "facts": "Brave says its browser puts user privacy first. Its motion does not cover claims over Ask Brave and the Brave API, or the Section 1201 claim over alleged circumvention of login pop-ups.",
+   "ev": "reported",
+   "cos": [
+    "Brave",
+    "New York Times",
+    "Chicago Tribune"
+   ],
+   "topics": [
+    "copyright",
+    "training data lawsuits"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/29/brave-software-says-new-york-times-copyright-suit-seeks-to-thwart-braves-privacy-for-internet-users-seeks-dismissal-of-some-nyt-claims/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "173975ac4266",
+   "d": "2026-12-29",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "OpenAI moves to strike NYT experts' declarations on 20 million chat logs",
+   "facts": "A court filing dispute in which OpenAI moves to strike New York Times expert declarations from Dr. Emily Wenger and Dr. Tom Goldstein, which OpenAI calls untimely and containing new opinions on the representativeness of analysis of 20 million chat logs. The NYT has filed a response.",
+   "ev": "",
+   "cos": [
+    "OpenAI",
+    "New York Times"
+   ],
+   "topics": [
+    "training data lawsuits",
+    "AI evidence"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/29/new-york-times-openai-battle-over-experts-dr-emily-wenger-dr-tom-goldstein-declarations/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
   {
    "id": "5e7ec490bdad",
    "d": "2026-12-27",

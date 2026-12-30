@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-30T07:30:50Z",
+   "since": "2026-12-29T07:31:11Z",
+   "added": 3,
+   "merged": 0,
+   "headlines": 13,
+   "secs": 173,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-29T07:31:11Z",
    "since": "2026-12-28T09:33:30Z",
    "added": 3,
@@ -88,6 +98,84 @@
   }
  ],
  "items": [
+  {
+   "id": "b496e4c838c2",
+   "d": "2026-12-29",
+   "type": "article",
+   "tier": "main",
+   "stage": "maths",
+   "mat": "research",
+   "head": "Anonymous author posts AI-assisted proof claiming part of Langlands program",
+   "facts": "The GitHub repository holds 18 million lines of code and nearly 100 gigabytes of data, The Decoder reports. MIT mathematician Andrew Sutherland is using AI to check the proof; he has found no errors so far, but the review is unfinished.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "theorem proving",
+    "open maths problems"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "e4ef6a117f2b",
+   "d": "2026-12-29",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "A benchmark of general language models on raw scientific records",
+   "facts": "A benchmark collection, RawSci-Bench, that feeds raw scientific records and questions from specialist benchmarks to general language models and compares scores with published specialist models. The best model reached at least half of specialist scores on 24 of 45 sequence, chemical, peak-list or table benchmarks, but on none of 12 waveform or image ones.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "scientific foundation models",
+    "maths benchmarks"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.18.775015v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "a55db48943c7",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "Correctness signals enable scalable human verification for AI-driven science",
+   "facts": "A framework that ranks LLM outputs by four computable correctness signals so human reviewers check the likeliest errors first. In a long COVID systematic review, the first 164 of 300 GPT-5-ranked abstracts (54.7%) held 35 of 38 screening errors. Review time was not measured.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "research integrity",
+    "peer review"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.15.774295v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
   {
    "id": "7014803a0006",
    "d": "2026-12-28",

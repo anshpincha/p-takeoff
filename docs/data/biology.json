@@ -1,6 +1,18 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-30T07:30:50Z",
+   "since": "2026-12-29T07:31:11Z",
+   "added": 2,
+   "merged": 0,
+   "headlines": 32,
+   "secs": 173,
+   "cut": 0,
+   "failed": [
+    "arXiv"
+   ]
+  },
+  {
    "at": "2026-12-29T07:31:11Z",
    "since": "2026-12-28T09:33:30Z",
    "added": 10,
@@ -98,6 +110,60 @@
   }
  ],
  "items": [
+  {
+   "id": "5a3fa6e9290b",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "main",
+   "stage": "cells",
+   "mat": "research",
+   "head": "Study finds cross-context similarity largely explains top perturbation-prediction models' benchmark performance",
+   "facts": "Preprint authors report existing models recover responses shared across cell lines (r up to 0.95) but predict cell-line-specific effects poorly (partial correlation ≤ 0.18). An eight-parameter similarity-based transfer method matched state-of-the-art models across 13 metrics.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "virtual cells",
+    "single-cell biology",
+    "genomics"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.25.776748v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "f6f8a026eeea",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "How Human is an AI Model of the Brain? In Silico Cortical Dynamics Selectively Converge with In Vivo EEG During Naturalistic Viewing",
+   "facts": "Tests whether Meta's TRIBE v2 model's simulated brain activity matches EEG recorded during movie trailers. The authors report the clearest convergence for visual motion: TRIBE activity was negatively associated with occipital beta in 17 of 18 trailers.",
+   "ev": "preprint",
+   "cos": [
+    "Meta"
+   ],
+   "topics": [
+    "neuroscience",
+    "medical imaging"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.23.776403v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-30T07:30:50Z"
+  },
   {
    "id": "f45677f093c7",
    "d": "2026-12-28",

@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-31T02:53:38Z",
+   "since": "2026-12-30T07:30:50Z",
+   "added": 1,
+   "merged": 0,
+   "headlines": 43,
+   "secs": 124,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-30T07:30:50Z",
    "since": "2026-12-29T07:31:11Z",
    "added": 2,
@@ -264,6 +274,34 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "ba585364ce9f",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "PACT: Learning Perceptive Humanoid Traversal through Contact and Path Composition",
+   "facts": "Presents PACT, which generates reference motions for humanoid traversal of new scenes from a few demonstrations. The paper reports that policies trained on them generalize to unseen scenes and transfer to a real Unitree G1.",
+   "ev": "preprint",
+   "cos": [
+    "Unitree"
+   ],
+   "topics": [
+    "humanoid robots",
+    "locomotion",
+    "robot learning"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44993"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
   },
   {
    "id": "0b21f1b5d4f2",

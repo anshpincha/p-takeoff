@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-31T02:53:38Z",
+   "since": "2026-12-30T07:30:50Z",
+   "added": 1,
+   "merged": 0,
+   "headlines": 12,
+   "secs": 124,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-30T07:30:50Z",
    "since": "2026-12-29T07:31:11Z",
    "added": 2,
@@ -84,6 +94,35 @@
   }
  ],
  "items": [
+  {
+   "id": "a6d0713810e4",
+   "d": "2026-12-30",
+   "type": "policy",
+   "tier": "main",
+   "stage": "courts",
+   "mat": "",
+   "head": "Above the Law writer says Florida's agentic AI ethics opinion goes too far",
+   "facts": "The author argues Florida Bar Proposed Advisory Opinion 27-1, on agentic AI, client disclosure and AI recordings, mostly relies on existing rules but should have stopped there. It is open for comment, with a hearing planned January 21.",
+   "ev": "opinion",
+   "cos": [
+    "Florida Bar"
+   ],
+   "topics": [
+    "legal ethics and privilege",
+    "legal agents",
+    "court rules on AI"
+   ],
+   "src": [
+    {
+     "n": "Above the Law",
+     "u": "https://abovethelaw.com/2026/12/floridas-agentic-ai-ethics-opinion-mostly-right-if-only-it-knew-when-to-stop/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
   {
    "id": "653d839ef8de",
    "d": "2026-12-29",

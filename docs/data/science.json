@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-31T02:53:38Z",
+   "since": "2026-12-30T07:30:50Z",
+   "added": 3,
+   "merged": 0,
+   "headlines": 4,
+   "secs": 124,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-30T07:30:50Z",
    "since": "2026-12-29T07:31:11Z",
    "added": 3,
@@ -98,6 +108,86 @@
   }
  ],
  "items": [
+  {
+   "id": "522dd6f92c6b",
+   "d": "2026-12-31",
+   "type": "article",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "AI audits of scientific papers raise questions over honest errors versus fraud",
+   "facts": "A Science news feature reports that AI audits of published papers are finding many ambiguous study errors. It raises questions about whether these are honest mistakes or fraud, and whether humans can follow up.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "research integrity",
+    "peer review"
+   ],
+   "src": [
+    {
+     "n": "Science",
+     "u": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "e9b8fe983502",
+   "d": "2026-12-30",
+   "type": "policy",
+   "tier": "main",
+   "stage": "method",
+   "mat": "",
+   "head": "NEJM AI will use AI to check manuscripts in peer review from 2027",
+   "facts": "The clinical AI journal is cutting minimum outside reviews from two to one. Editors assess manuscripts first, then consult more than one AI system, which may not make recommendations; human editors decide.",
+   "ev": "reported",
+   "cos": [
+    "NEJM AI"
+   ],
+   "topics": [
+    "peer review",
+    "research integrity"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "ccc725e12877",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "labs",
+   "mat": "research",
+   "head": "MIT builds robotic reconfigurable optics lab that autonomously assembles and tunes laser",
+   "facts": "MIT researchers say their reconfigurable robotic optics lab autonomously assembles standard optical components and tunes mirrors and lenses to micron-scale precision. The team says it built and fine-tuned a tabletop laser cavity.",
+   "ev": "",
+   "cos": [
+    "MIT"
+   ],
+   "topics": [
+    "autonomous labs",
+    "physics"
+   ],
+   "src": [
+    {
+     "n": "Robohub",
+     "u": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
   {
    "id": "b496e4c838c2",
    "d": "2026-12-29",

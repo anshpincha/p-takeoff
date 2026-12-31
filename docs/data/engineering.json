@@ -1,6 +1,21 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-31T02:53:38Z",
+   "since": "2026-12-30T07:30:50Z",
+   "added": 20,
+   "merged": 0,
+   "headlines": 115,
+   "secs": 89,
+   "cut": 1,
+   "failed": [
+    "Plant Engineering"
+   ],
+   "tokens": 461688,
+   "searches": 18,
+   "list_cost": 0.32
+  },
+  {
    "at": "2026-12-30T07:30:50Z",
    "since": "2026-12-29T07:31:11Z",
    "added": 13,
@@ -139,6 +154,327 @@
  ],
  "items": [
   {
+   "id": "b517fa0e1161",
+   "d": "2026-12-31",
+   "type": "post",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "research",
+   "head": "Rhino V9 +Claude for reverse engineering from 3D scans",
+   "facts": "A user with 25-plus years of scan-to-model experience reports trying Claude inside Rhino V9 to import a planetary drive scan from a Revopoint Metro Y Plus 3D scanner and create a STEP file for reverse engineering. The post shares the result and asks for opinions.",
+   "ev": "",
+   "cos": [
+    "McNeel",
+    "Anthropic",
+    "Revopoint"
+   ],
+   "topics": [
+    "scan-to-CAD",
+    "CAD agents"
+   ],
+   "src": [
+    {
+     "n": "McNeel Forum",
+     "u": "https://discourse.mcneel.com/t/rhino-v9-claude-for-reverse-engineering-from-3d-scans/226303"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "f27410718b2b",
+   "d": "2026-12-30",
+   "type": "funding",
+   "tier": "main",
+   "stage": "production",
+   "mat": "product",
+   "head": "Rerun reportedly raises €33 million at €151 million valuation for robotics data",
+   "facts": "Stockholm-based Rerun develops data infrastructure for robotics and physical AI. Breakit first reported the round; EU-Startups could not independently verify the amount, valuation or investors, though filings confirm a capital increase application still under review.",
+   "ev": "reported",
+   "cos": [
+    "Rerun"
+   ],
+   "topics": [
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "EU-Startups",
+     "u": "https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "1bbfc2ad6985",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "production",
+   "mat": "product",
+   "head": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+   "facts": "Anyware Robotics describes a deployment engine that pairs foundation models with Instinct memory and Pixmo robots for industrial work. The company says it turns 90% AI demos into reliable 99.9% industrial labor.",
+   "ev": "",
+   "cos": [
+    "Anyware Robotics"
+   ],
+   "topics": [
+    "manufacturing",
+    "factory automation",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "The Robot Report",
+     "u": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "3a25952627f3",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "German AI Initiative Is Developing ‘Autonomous Factories’",
+   "facts": "The CoRteX-Industrial joint project, funded by Germany's Federal Ministry for Economic Affairs and Energy, aims to build a factory that learns by itself and controls itself autonomously.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "autonomous factory"
+   ],
+   "src": [
+    {
+     "n": "ASSEMBLY",
+     "u": "https://www.assemblymag.com/articles/100689-german-ai-initiative-is-developing-autonomous-factories"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "f80b82e3d2aa",
+   "d": "2026-12-30",
+   "type": "deployment",
+   "tier": "also",
+   "stage": "inspect",
+   "mat": "production",
+   "head": "Why AI Agents Need Permission to Say “I Don’t Know”",
+   "facts": "Arch Systems says roughly 30% of responses from a quality agent it deployed on a production line were 'I don't know' rather than a diagnosis, and it treats that rate as a success metric.",
+   "ev": "",
+   "cos": [
+    "Arch Systems"
+   ],
+   "topics": [
+    "manufacturing",
+    "shop-floor assistants",
+    "quality inspection"
+   ],
+   "src": [
+    {
+     "n": "IIoT World",
+     "u": "https://www.iiot-world.com/smart-manufacturing/why-ai-agents-need-permission-to-say-i-dont-know/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "a69ae1ac8638",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "process",
+   "mat": "production",
+   "head": "How fabricators are using AI to develop software",
+   "facts": "A sheet metal shop with a team of eight full-time developers writing custom code says AI is now producing that code, and that this creates unexpected problems.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "sheet metal and forming"
+   ],
+   "src": [
+    {
+     "n": "The Fabricator",
+     "u": "https://www.thefabricator.com/thefabricator/blog/shopmanagement/how-fabricators-are-using-ai-to-develop-software"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "aed81681285a",
+   "d": "2026-12-30",
+   "type": "company",
+   "tier": "also",
+   "stage": "production",
+   "mat": "production",
+   "head": "German pump maker KSB takes full ownership of Hamburg-based AI startup ai-omatic",
+   "facts": "Pump maker KSB has acquired full ownership of Hamburg startup ai-omatic, whose platform uses sensor data to spot anomalies early across machine fleets and plants. KSB had raised its stake to 47% in April 2026.",
+   "ev": "",
+   "cos": [
+    "KSB",
+    "ai-omatic"
+   ],
+   "topics": [
+    "manufacturing",
+    "predictive maintenance"
+   ],
+   "src": [
+    {
+     "n": "EU-Startups",
+     "u": "https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-hamburg-ai-startup-ai-omatic-to-advance-its-digital-monitoring-capabilities/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "8882e6a2af19",
+   "d": "2026-12-30",
+   "type": "launch",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "product",
+   "head": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+   "facts": "ByteDance launches SeedWorld 1.0 Preview, a programmable world model that generates interactive 4D worlds with physics, long-term memory and sound, available only to invited corporate partners. The developers say training in it helped real robots complete tasks more often.",
+   "ev": "",
+   "cos": [
+    "ByteDance"
+   ],
+   "topics": [
+    "world models",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "59a0512e8889",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "process",
+   "mat": "research",
+   "head": "AI4Plasma IV: Surrogate-Assisted Multiobjective Optimization of Capacitively Coupled Plasma Processing",
+   "facts": "Researchers train a deep ensemble of Geo-FNO models on 2D fluid simulations of capacitively coupled plasma and use multiobjective optimisation to trade off ion flux and radial nonuniformity. They report NSDE reached the highest hypervolume after verification with the fluid solver.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "physics surrogates",
+    "semiconductor manufacturing",
+    "design optimisation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.47605"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "c449112e5d5c",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "An engine that derives its own scientific questions",
+   "facts": "Researchers describe an engine that derives its own next question from the equations it studies, without a language model or training data. For stripe patterns it found a sixth-root law, and the full equations confirmed all 1,804 forecasts.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "autonomous engineer"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.47516"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "b83e2f8e77ee",
+   "d": "2026-12-30",
+   "type": "company",
+   "tier": "also",
+   "stage": "production",
+   "mat": "product",
+   "head": "Wye Power: The Modern Power Equipment Supplier: Critical power infrastructure, delivered in weeks, not years",
+   "facts": "Wye Power is presented as a modern power equipment supplier delivering critical power infrastructure in weeks rather than years. The announcement gives no further product detail.",
+   "ev": "",
+   "cos": [
+    "Wye Power"
+   ],
+   "topics": [
+    "energy and utilities"
+   ],
+   "src": [
+    {
+     "n": "YC Launches",
+     "u": "https://www.ycombinator.com/launches/ax2-wye-power-the-modern-power-equipment-supplier"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "dbfeebedba85",
+   "d": "2026-12-30",
+   "type": "post",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "research",
+   "head": "FreeCAD using claude",
+   "facts": "A user says Claude Pro, working in FreeCAD via Python macros, generated the frame structure of an aircraft from a drawing and then added wings, elevator and rudder in about 6 hours. The user says the code is open source on GitHub under the programs AcDesing and FreeCADWing.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "FreeCAD"
+   ],
+   "topics": [
+    "CAD agents",
+    "text-to-CAD"
+   ],
+   "src": [
+    {
+     "n": "FreeCAD Forum",
+     "u": "https://forum.freecad.org/t/freecad-using-claude/110481"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
    "id": "cf66dbdcbca9",
    "d": "2026-12-29",
    "type": "company",
@@ -258,6 +594,31 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "208b1f464696",
+   "d": "2026-12-29",
+   "type": "benchmark",
+   "tier": "main",
+   "stage": "sim",
+   "mat": "research",
+   "head": "Researchers introduce benchmark for AI agents calculating materials' band structures and phonons",
+   "facts": "The benchmark measures how accurately and efficiently agents run these first-principles calculations, aided by domain skills and workflow recipes. The authors find agents already estimate many properties with high accuracy, but efficiency still needs improvement for frontier materials simulations.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "materials discovery",
+    "engineering benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.47202"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
   },
   {
    "id": "dd6db1c18d04",
@@ -482,6 +843,54 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "d990bbd0e5c2",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "G-Inverse: Generative Neural Inverse Dynamics for Deformable Objects",
+   "facts": "The authors say it generates motion under new physical conditions.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "physics surrogates"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.47370"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "2d158419dcc2",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "research",
+   "head": "Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel",
+   "facts": "A survey of recursive self-improvement for chip design proposes six automation levels, L0 to L5. It finds first-order design-refinement loops relatively mature, while weak second-order loops are emerging and strong second-order RSI is still open.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "autonomous engineer"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.46393"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
   },
   {
    "id": "333f82cd2cd7",
@@ -730,6 +1139,106 @@
     "up": 33
    },
    "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "e866db488628",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "Role Separation in Scientific Computing with Agentic AI: Splitting Human-Verified Baselines from Hardware-Specialized Accelerated Code",
+   "facts": "Researchers propose keeping a human-verified, hardware-agnostic CFD code as baseline while agentic AI rewrites it for specific hardware. Their NVIDIA GPU version, TurboLily.jl, runs 3-10x faster per time step across a standard benchmark suite.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "CFD"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.45032"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "876fffc39098",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "Learning to Orchestrate ISAC Robots for Spatial Digital-Twin Freshness in Smart Factories",
+   "facts": "MetaLore-ISAC is a reinforcement-learning framework in which mobile robots sense and refresh factory zones to keep a digital twin fresh. Simulations show it serves 48% more requests than the best fixed policy below capacity, and cuts service delay 7.7x near capacity.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "digital twins",
+    "factory automation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44924"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "74f3d0093874",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "MagpieBridge: Multi-Topology-Aware Generative Paths for Integer-Step Exploration of Interior Permanent-Magnet Synchronous Motor Designs",
+   "facts": "MAGPIE is an inference-time procedure that steps the magnet-count code in unit increments between two Pareto parents to recover missing IPMSM rotor topologies without retraining. The authors report the missing count in 86–95% of intermediate steps, where straight-line interpolation rarely succeeds.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "generative design",
+    "design optimisation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44819"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "32a967c7bfd5",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "materials",
+   "mat": "research",
+   "head": "Foundation-model knowledge distillation for high-throughput molecular dynamics across materials and interfaces",
+   "facts": "The authors present foundation-model knowledge distillation (FMKD), which trains compact task-specific interatomic potentials from pretrained atomistic foundation models without extra DFT calculations. The distilled potentials reach molecular dynamics throughputs two to five orders of magnitude higher than the teachers, and were used to screen 45 metal-diamond interfaces.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "materials discovery",
+    "finite element analysis"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44716"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
   },
   {
    "id": "7c33b5c8c956",
@@ -1001,6 +1510,33 @@
     "up": 18
    },
    "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "2b0a2d726556",
+   "d": "2026-12-27",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+   "facts": "PointmapVLA is a vision-language-action model pretrained with robot-centric pointmaps for 3D spatial understanding and control. The paper reports 99.0% on LIBERO, 92.4% on LIBERO-Plus and 78.2% on RoboCasa, and says it outperforms all compared baselines on every real-world manipulation task.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot manipulation",
+    "robot training data"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.43639"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 1
+   },
+   "r": "2026-12-31T02:53:38Z"
   },
   {
    "id": "a204471ac97c",

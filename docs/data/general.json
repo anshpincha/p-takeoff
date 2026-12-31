@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-31T02:53:38Z",
+   "since": "2026-12-30T07:30:50Z",
+   "added": 5,
+   "merged": 0,
+   "headlines": 83,
+   "secs": 124,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-30T07:30:50Z",
    "since": "2026-12-29T07:31:11Z",
    "added": 4,
@@ -90,6 +100,166 @@
   }
  ],
  "items": [
+  {
+   "id": "3056c215df0a",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "main",
+   "stage": "training",
+   "mat": "production",
+   "head": "New York Times: SpaceX covertly used Anthropic's models to train its Grok chatbot",
+   "facts": "Citing current and former SpaceX employees and internal memos, the Times reports engineers sometimes used Claude's responses as training data, which Anthropic's terms prohibit. Anthropic cut off access; The Decoder says it expects to pay SpaceX $3 billion monthly for computing power.",
+   "ev": "reported",
+   "cos": [
+    "SpaceX",
+    "Anthropic"
+   ],
+   "topics": [
+    "frontier models",
+    "synthetic data",
+    "lab funding and deals"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+    },
+    {
+     "n": "nytimes.com",
+     "u": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51121955"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {
+    "hn": 463
+   },
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "decfcf2fb9d0",
+   "d": "2026-12-30",
+   "type": "launch",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "Alibaba unveils Qwen-Image-3.5, claiming pixel-level precision across 100-plus successive edits",
+   "facts": "The model generates and edits images, accepts up to 10 reference images per request and directly produces transparent-background RGBA files. Alibaba says it is faster than its predecessor and follows instructions more closely.",
+   "ev": "company claim",
+   "cos": [
+    "Alibaba"
+   ],
+   "topics": [
+    "image and video generation",
+    "multimodal models"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "8882e6a2af19",
+   "d": "2026-12-30",
+   "type": "launch",
+   "tier": "main",
+   "stage": "models",
+   "mat": "product",
+   "head": "ByteDance launches SeedWorld, a world model for creating controllable interactive 4D scenes",
+   "facts": "It generates 3D scenes with physics and sound from text, images, video, sketches or shapes. ByteDance says early experiments showed simulator training improved real-robot success rates; SeedWorld 1.0 Preview is invitation-only for corporate partners, with a waitlist.",
+   "ev": "company claim",
+   "cos": [
+    "ByteDance"
+   ],
+   "topics": [
+    "world models",
+    "image and video generation"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "b92bd3abe1fb",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "production",
+   "head": "Spotify's biggest AI artists reportedly lost 68% of listeners in six months",
+   "facts": "A post on soullessmusic.com reports that Spotify's biggest AI music acts lost 68% of their listeners over six months.",
+   "ev": "",
+   "cos": [
+    "Spotify"
+   ],
+   "topics": [
+    "image and video generation"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51113632"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 110
+   },
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "d8eddc8fe334",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "compute",
+   "mat": "production",
+   "head": "The Verge says Nvidia-backed neoclouds face a tumultuous 2027",
+   "facts": "The Verge reports that Nvidia has invested in neoclouds such as CoreWeave, Crusoe, Lambda and Nebius, which buy its chips and rent compute, and warns the sector faces a tumultuous 2027. Figures are from PitchBook data.",
+   "ev": "",
+   "cos": [
+    "Nvidia",
+    "CoreWeave",
+    "Crusoe",
+    "Lambda",
+    "Nebius",
+    "Nscale",
+    "GMI Cloud",
+    "Volta",
+    "IREN"
+   ],
+   "topics": [
+    "AI chips",
+    "data centres and power",
+    "lab funding and deals"
+   ],
+   "src": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
   {
    "id": "85e86bcddccc",
    "d": "2026-12-29",

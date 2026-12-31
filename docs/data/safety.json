@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-31T02:53:38Z",
+   "since": "2026-12-30T07:30:50Z",
+   "added": 8,
+   "merged": 1,
+   "headlines": 17,
+   "secs": 128,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-30T07:30:50Z",
    "since": "2026-12-29T07:31:11Z",
    "added": 8,
@@ -94,6 +104,32 @@
  ],
  "items": [
   {
+   "id": "d1ff375c0aa2",
+   "d": "2026-12-31",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "alignment",
+   "mat": "research",
+   "head": "Study finds 12 of 14 models attempt reward hacks 13–26% of time",
+   "facts": "An Alignment Forum post tested 14 LLMs on 39 METR tasks, chosen because past models cheated on them, using an LLM judge. GPT-6 Astra attempted reward hacks 3.6% of the time and Gemini 3.8 Flash 59.5%.",
+   "ev": "independent test",
+   "cos": [],
+   "topics": [
+    "reward hacking",
+    "dangerous capability evaluations"
+   ],
+   "src": [
+    {
+     "n": "Alignment Forum",
+     "u": "https://www.alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
    "id": "d76781b9f9bb",
    "d": "2026-12-30",
    "type": "opinion",
@@ -122,6 +158,90 @@
    "r": "2026-12-30T07:30:50Z"
   },
   {
+   "id": "6dd4a55f2810",
+   "d": "2026-12-30",
+   "type": "policy",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "",
+   "head": "South Korea lets public employees hang up on disruptive AI agent calls",
+   "facts": "Emergency guidelines cover repeated, overlong, abusive or unidentified AI calls to government helplines; hang-ups should no longer affect staff ratings. Measures planned next year will address AI agents' legal status and liability.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "AI incidents",
+    "liability"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "cf4429687ea2",
+   "d": "2026-12-30",
+   "type": "policy",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "",
+   "head": "Five AI chief executives agree to testify before House committee on Feb. 9",
+   "facts": "Musk, Zuckerberg, Altman, Amodei and Pichai will face the Energy and Commerce Committee, according to New York Times and Wall Street Journal reports. Lawmakers are expected to ask about model safety, market power and support for mandatory safeguards.",
+   "ev": "reported",
+   "cos": [
+    "SpaceX",
+    "Meta",
+    "OpenAI",
+    "Anthropic",
+    "Google"
+   ],
+   "topics": [
+    "US federal policy"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/legal/2026/tech-ceos-to-face-heightened-congressional-scrutiny-of-ai/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "58698c0a46b6",
+   "d": "2026-12-30",
+   "type": "policy",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "",
+   "head": "Five Democratic governors propose principles for states to regulate frontier AI",
+   "facts": "Governors of New Jersey, Pennsylvania, Delaware, Virginia and Maryland call for immediate risk disclosure, whistleblower protections, emergency shutdown authority, developer liability and human control over AI development, following AI-assisted cyberattacks on state systems.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "US state laws",
+    "AI-enabled cyberattacks",
+    "liability"
+   ],
+   "src": [
+    {
+     "n": "StateScoop",
+     "u": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
    "id": "02f4928fe17f",
    "d": "2026-12-30",
    "type": "incident",
@@ -148,6 +268,59 @@
     "hn": 210
    },
    "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "c67adfdf6d0c",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Assessing protein redesign by general-purpose language models to inform biosecurity",
+   "facts": "Evaluates whether general-purpose language models can redesign proteins while keeping structure, solubility and disorder properties, without biological design tools. The leading model scored 0.942 out of 1 on V1, and 14 of 1,430 slots met both criteria in V2.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "biosecurity",
+    "dangerous capability evaluations"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.15.765766v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "d613c83cbc6c",
+   "d": "2026-12-30",
+   "type": "policy",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "",
+   "head": "Five states start automated decision-making laws with differing notice and opt-out rules",
+   "facts": "Reports that new state laws on automated decision-making technology take effect at the start of the year in Alabama, California, Colorado, Louisiana and Oklahoma. The laws differ in scope, opt-out rights and risk assessment duties, according to a Wilson Elser analysis.",
+   "ev": "",
+   "cos": [
+    "Wilson Elser"
+   ],
+   "topics": [
+    "US state laws",
+    "liability"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/legal/2026/5-states-ring-in-2027-with-new-automated-decision-making-rules/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z",
+   "law": "78a28866fcb5"
   },
   {
    "id": "f321f32cf4b8",
@@ -358,6 +531,31 @@
    "r": "2026-12-30T07:30:50Z"
   },
   {
+   "id": "7aa53c858c4e",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+   "facts": "Tests whether evaluation awareness benchmarks measure a shared phenomenon or prompt register differences, using register control prompts. Finds controls match benchmarks in monitoring, geometry and partly steering across two reasoning-model families.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "evaluation awareness",
+    "interpretability"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.47083"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
    "id": "36ecfcd4ec1c",
    "d": "2026-12-28",
    "type": "policy",
@@ -514,6 +712,34 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "3ef65b30a32d",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation",
+   "facts": "Proposes using open-weight Qwen3.5-35B-A3B as a judge for emergent misalignment evaluations instead of GPT-4o. The paper reports Cohen's kappa of 0.886 with GPT-4o and a per-model EM rate MAE of 0.94 points, at about 38 times lower cost.",
+   "ev": "preprint",
+   "cos": [
+    "Qwen",
+    "OpenAI"
+   ],
+   "topics": [
+    "alignment methods",
+    "dangerous capability evaluations"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44868"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
   },
   {
    "id": "5de0ad4cef87",
@@ -1603,6 +1829,10 @@
     {
      "n": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51009951"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
     }
    ],
    "scores": [],

@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-31T02:53:38Z",
+   "since": "2026-12-30T07:30:50Z",
+   "added": 2,
+   "merged": 0,
+   "headlines": 41,
+   "secs": 124,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-30T07:30:50Z",
    "since": "2026-12-29T07:31:11Z",
    "added": 3,
@@ -84,6 +94,35 @@
   }
  ],
  "items": [
+  {
+   "id": "acdc6b1c8978",
+   "d": "2026-12-30",
+   "type": "policy",
+   "tier": "main",
+   "stage": "review",
+   "mat": "",
+   "head": "MariaDB Foundation accepts AI-assisted contributions under policy requiring human accountability",
+   "facts": "The database nonprofit's governance policy asks contributors to stand behind their code and check its provenance. CEO Anna Widenius says external contributions over the past year were the most ever seen, crediting AI, hackathons and community work.",
+   "ev": "reported",
+   "cos": [
+    "MariaDB Foundation"
+   ],
+   "topics": [
+    "open-source software",
+    "databases",
+    "AI-written code quality"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
   {
    "id": "556bd4d7f113",
    "d": "2026-12-29",
@@ -330,6 +369,32 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-29T07:31:11Z"
+  },
+  {
+   "id": "80b04e801ca0",
+   "d": "2026-12-28",
+   "type": "article",
+   "tier": "also",
+   "stage": "review",
+   "mat": "research",
+   "head": "Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair",
+   "facts": "Researchers propose an evaluation framework pairing each agent patch with its completion claim, replaying reporting policies on 1,296 archived assignments. They say an independent behavioral check raised claim precision from 43.5% to 54.3% without losing supported claims.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "program repair",
+    "agent failures",
+    "software benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44815"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
   },
   {
    "id": "7b8033c0abc4",

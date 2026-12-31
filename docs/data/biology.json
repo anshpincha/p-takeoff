@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-31T02:53:38Z",
+   "since": "2026-12-30T07:30:50Z",
+   "added": 8,
+   "merged": 0,
+   "headlines": 40,
+   "secs": 124,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-30T07:30:50Z",
    "since": "2026-12-29T07:31:11Z",
    "added": 2,
@@ -111,6 +121,191 @@
  ],
  "items": [
   {
+   "id": "bd0aade10b77",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "main",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Preprint reports GPT-6 models designed minibinders against all five protein targets tested",
+   "facts": "The authors say GPT-6 family models design proteins using reasoning and code, without retraining, and retained antibody binding despite substantial substitutions. Models often matched or exceeded specialized baselines computationally but were substantially less accurate in global fold prediction.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein design",
+    "antibodies",
+    "protein structure"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.20.775594v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "24527f6383d8",
+   "d": "2026-12-30",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "care",
+   "mat": "production",
+   "head": "Commure says its AI agents write and send 70% of insurance appeals",
+   "facts": "Commure builds an AI platform to run medical practices, from first phone call to final insurance payment. Co-founder Dhruv Parthasarathy says even well-run practices see insurers reject 15 to 20% of claims on first try.",
+   "ev": "company claim",
+   "cos": [
+    "Commure"
+   ],
+   "topics": [
+    "health insurance and billing"
+   ],
+   "src": [
+    {
+     "n": "Latent Space",
+     "u": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "d97baa70f870",
+   "d": "2026-12-30",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "genomes",
+   "mat": "research",
+   "head": "BioTerm-Bench: A Harbor-Compatible Benchmark for Tracking Open-Model Progress on Terminal Bioinformatics Tasks",
+   "facts": "A benchmark of 55 command-line bioinformatics tasks run by an agent against reference files, testing 45 hosted model configurations. Release date explained more variation in success than model size (82% versus 21%).",
+   "ev": "preprint",
+   "cos": [
+    "Qwen",
+    "Devstral",
+    "Inkling"
+   ],
+   "topics": [
+    "genomics",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.20.775510v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "9f7e1034fca8",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "cells",
+   "mat": "research",
+   "head": "MicroWorld: a world model for live-cell microscopy dynamics",
+   "facts": "MicroWorld is an object-centric world model for live-cell microscopy that segments, tracks and forecasts cell divisions. Averaged over eight benchmarks, it segments cells more accurately than two state-of-the-art foundation models, per the authors.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "single-cell biology",
+    "virtual cells"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.27.776902v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "bb711b29f128",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "neuro",
+   "mat": "research",
+   "head": "JETPAK: Saddling Mice For Untethered Large-Scale Neural Recording",
+   "facts": "JETPAK is an open-source saddlebag-style backpack that carries loads on a mouse's torso, letting it carry up to 9 g. It carried a Neuropixels 2.0 datalogger that recorded putative place cells in hippocampal CA1 across sessions 90 days apart.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "neuroscience",
+    "brain-computer interfaces"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.28.777179v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "02c754a970cc",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Sustained Conversational Pressure Reveals Boundary Instability in Patient-Facing Large Language Models",
+   "facts": "A controlled stress test of six patient-facing LLMs in a prenatal counseling scenario, with 720 chatbot responses. Boundary-breach rates rose from 6% without pressure to 43% under emotional pressure.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "patient-facing chatbots",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371765v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "dfd2774565da",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "drugs",
+   "mat": "research",
+   "head": "Predicting clinical trial outcomes by integrating multiscale biology and protocols with an adapted language model",
+   "facts": "Murshid804 is an AI framework combining multiscale biology, trial protocols and an adapted language model to predict trial outcomes. It reached AUROCs of 0.685, 0.748 and 0.823 in phases I, II and III, above the HINT benchmark.",
+   "ev": "preprint",
+   "cos": [
+    "HINT"
+   ],
+   "topics": [
+    "clinical trials",
+    "drug discovery"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.29.26371704v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
    "id": "5a3fa6e9290b",
    "d": "2026-12-29",
    "type": "paper",
@@ -163,6 +358,31 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "a344e0fb5e8c",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Large language models reflect clinical relatedness and social stigma, not patient-perceived illness control",
+   "facts": "A paper testing whether ten LLMs and five text encoders match clinical relatedness, social stigma and patient illness perceptions. Models matched clinical relatedness best (73.4% to 76.8%), but patient-perception agreement stayed near chance (52.6% to 57.0%).",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "mental health",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.46770"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
   },
   {
    "id": "f45677f093c7",

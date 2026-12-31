@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-31T02:53:38Z",
+   "since": "2026-12-30T07:30:50Z",
+   "added": 34,
+   "merged": 7,
+   "headlines": 125,
+   "secs": 124,
+   "cut": 2,
+   "failed": []
+  },
+  {
    "at": "2026-12-30T07:30:50Z",
    "since": "2026-12-29T07:31:11Z",
    "added": 24,
@@ -110,6 +120,90 @@
  ],
  "items": [
   {
+   "id": "ba7234055dc3",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "AI-assisted operation abused HaloPSA anonymous ticket API before Halo2Shell disclosure",
+   "facts": "The Hacker News reports that Numa, an AI agent harness assessed to be used by a Russian-speaking operator to break into websites, abused HaloPSA's anonymous ticket creation on December 3, 2026, 24 days before Halo2Shell details became public.",
+   "ev": "reported",
+   "cos": [
+    "HaloPSA"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "software vulnerabilities",
+    "zero-days"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "8bae3c7ab7a9",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Zoho says hackers took two employee accounts and copied customer records",
+   "facts": "The business software maker says attackers used social engineering, then copied information from its customer records system. It says no login credentials, payment card or bank account numbers were among the data.",
+   "ev": "company claim",
+   "cos": [
+    "Zoho"
+   ],
+   "topics": [
+    "data breaches",
+    "phishing and scams"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "2f5429b8fee9",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Woolworths reports A$1bn ($647m) in losses this month after cyber-attack",
+   "facts": "The Australian retailer announced a breach of a database on 14 million customers in early December, then shut online operations. It expects Woolworths online shopping restored by the end of January; physical stores stayed open, with some empty shelves.",
+   "ev": "reported",
+   "cos": [
+    "Woolworths"
+   ],
+   "topics": [
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
    "id": "bc148b48289b",
    "d": "2026-12-30",
    "type": "incident",
@@ -130,6 +224,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
     }
    ],
    "scores": [],
@@ -163,6 +261,674 @@
    "major": false,
    "sig": {},
    "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "8dfc151c0504",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "main",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Attacker exploits Bittensor, taking about $36–39 million in TAO; network halted",
+   "facts": "Bittensor, a blockchain rewarding AI service builders, stopped producing blocks after the Dec. 30 exploit. Reports differ on recoveries (about 91,000 TAO, or around $14 million); the founder says affected users will be made whole.",
+   "ev": "reported",
+   "cos": [
+    "Bittensor"
+   ],
+   "topics": [
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/cryptocurrency/2026/hackers-steal-36-million-from-bittensor-as-2026-crypto-losses-hit-record/"
+    },
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "32f871fb6f3d",
+   "d": "2026-12-30",
+   "type": "policy",
+   "tier": "main",
+   "stage": "encryption",
+   "mat": "",
+   "head": "US agencies urge immediate replacement of cryptography weakened by AI lab discoveries",
+   "facts": "NSA, CISA and the National Cyber Director want DSA, deprecated Diffie-Hellman and pairing-based cryptography mitigated immediately. NIST deprecated P-256 and Ed25519, disallowing them for new signatures and key establishment after December 31, 2027.",
+   "ev": "reported",
+   "cos": [
+    "NSA",
+    "CISA",
+    "NIST",
+    "Office of the National Cyber Director",
+    "OpenAI",
+    "Anthropic"
+   ],
+   "topics": [
+    "encryption",
+    "post-quantum cryptography",
+    "cyber policy"
+   ],
+   "src": [
+    {
+     "n": "Nextgov",
+     "u": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/"
+    },
+    {
+     "n": "CyberScoop",
+     "u": "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
+    },
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades"
+    },
+    {
+     "n": "UK NCSC",
+     "u": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration"
+    },
+    {
+     "n": "CISA",
+     "u": "https://www.cisa.gov/news-events/news/usg-follow-joint-statement-post-quantum-cryptography"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51125217"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {
+    "hn": 160
+   },
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "c6d3bf752b56",
+   "d": "2026-12-30",
+   "type": "policy",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "CISA adds eight actively exploited Trellix, PaperCut and VMware flaws to catalog",
+   "facts": "The Known Exploited Vulnerabilities additions cover Trellix HX Console, PaperCut NG/MF and Broadcom VMware vCenter. Binding Operational Directive 26-04 requires federal civilian agencies to prioritize remediation based on risk.",
+   "ev": "reported",
+   "cos": [
+    "CISA",
+    "Trellix",
+    "PaperCut",
+    "Broadcom"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "government systems",
+    "cyber policy"
+   ],
+   "src": [
+    {
+     "n": "CISA",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "cd4502d4a6b3",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "main",
+   "stage": "crypto",
+   "mat": "",
+   "head": "DefiLlama: crypto hack losses hit record $9 billion in 2026",
+   "facts": "The total is more than triple 2025 levels, The Block reports. The largest losses stemmed mainly from failures in key management, infrastructure and processes rather than isolated smart-contract bugs.",
+   "ev": "reported",
+   "cos": [
+    "DefiLlama"
+   ],
+   "topics": [
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "The Block",
+     "u": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "c34ed622f8b0",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Oscar Health data breaches affect 8.1 million people",
+   "facts": "Contact information, Social Security numbers and health insurance details were stolen in three separate incidents, SecurityWeek reports.",
+   "ev": "reported",
+   "cos": [
+    "Oscar Health"
+   ],
+   "topics": [
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "b4fdb03ade5d",
+   "d": "2026-12-30",
+   "type": "opinion",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Helen Toner urges Google to clarify whether its model weights were stolen",
+   "facts": "Toner argues Google's announcement of unauthorized exfiltration from a testing environment is vague and suggests weights might have been taken, which she says would be the first known case at a leading AI company.",
+   "ev": "opinion",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "data breaches",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "Simon Willison",
+     "u": "https://simonwillison.net/2026/Dec/30/helen-toner/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "61033ed6f4d5",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Researchers disclose 26-year-old glibc flaw giving local users root on Linux",
+   "facts": "CVE-2026-136270 affects major distributions with glibc 2.32 or newer (or backported changes) and language translations installed. Wakefield researchers found it using AI agents; their proof-of-concept exploit has not been released.",
+   "ev": "reported",
+   "cos": [
+    "Wakefield"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "vulnerability discovery"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "5ac8bad829fb",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Hacker exploits Citrix NetScaler flaw, obtaining 94 unauthorized sessions in 8 seconds",
+   "facts": "SOCRadar says a December 24 campaign scanned 9,337 NetScaler endpoints in 69 countries for CVE-2026-19490, a now-patched authentication bypass rated CVSS 9.3.",
+   "ev": "reported",
+   "cos": [
+    "Citrix",
+    "SOCRadar"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "425ed0982529",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "{Recovering RSA Private Keys Given Their XOR (Or a Fraction of the Bits of Their XOR)",
+   "facts": "An ePrint paper adapts Heninger and Shacham's algorithm to recover two RSA private keys from a degraded representation of their XOR. It says this can apply to Netscape's NET key format when a passphrase is reused.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3665"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "d7264649d7dc",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Meet-in-the-Middle Preimage and Key-Recovery Attacks on AES",
+   "facts": "An arXiv paper presents meet-in-the-middle preimage and single-key key-recovery attacks on AES and Rijndael-256-256. It reports full 12-round AES-192 hashing at 2^120.4 and full 14-round AES-256 at 2^120.6 in DM/MMO with a 2^72-entry auxiliary table.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.47703"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "9cde1950eed3",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "P7 data stealer infects thousands of iPhones in over 90 countries",
+   "facts": "A The Hacker News report says a campaign uses stolen brand logos to hide command-and-control server addresses for the P7 data stealer. The stealer infected thousands of iPhones across more than 90 countries and territories in late December 2026 and targets passwords, crypto wallet data and WeChat messages.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "malware",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "743e29c6aa13",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Singapore raises cyber threat alert after breaches at Changi Airport and banks",
+   "facts": "A wave of cyberattacks has compromised personal data of millions in Singapore, hitting Changi Airport's operator, banks and the state lottery operator Singapore Pools. The government has raised its national cyber threat alert level in response.",
+   "ev": "",
+   "cos": [
+    "Changi Airport",
+    "Singapore Pools"
+   ],
+   "topics": [
+    "data breaches",
+    "cyber policy"
+   ],
+   "src": [
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/international/2026/12/30/897431.htm"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "8cc71a946208",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Jamf finds RPG Stealer macOS malware posing as Chrome updater",
+   "facts": "Jamf Threat Labs reports a new macOS information stealer, RPG Stealer, that poses as a Google Chrome updater. It can steal browser passwords, cryptocurrency wallet data and credentials for AI coding tools.",
+   "ev": "",
+   "cos": [
+    "Jamf",
+    "Google"
+   ],
+   "topics": [
+    "malware",
+    "identity and passwords",
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "dcd21a45499a",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Slovakia's Government Office takes services offline after cyberattack",
+   "facts": "Slovakia's Government Office says it took some services offline as a precaution after a cyberattack. It says essential public services are unaffected and did not say who was behind the attack.",
+   "ev": "",
+   "cos": [
+    "Slovakia's Government Office"
+   ],
+   "topics": [
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/slovakia-cyberattack-government-office"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "1c878e0107f7",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Africa and Latin America face rising cyber-risk as digital transformation accelerates",
+   "facts": "Dark Reading reports that Africa and Latin America are among the riskiest regions in 2026, with more than 3,400 attacks targeting organizations on average each week.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "Dark Reading",
+     "u": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "4ac27ca6a217",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Ubiquiti patches 10 UniFi OS flaws, including critical authentication bypass",
+   "facts": "UniFi has released security updates for 10 flaws in UniFi OS, including critical bugs that could expose sensitive information and bypass authentication. CVE-2026-162355 has a CVSS score of 9.6.",
+   "ev": "",
+   "cos": [
+    "Ubiquiti",
+    "UniFi"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "926c1a03691e",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Unit 42 reports SynkLoader fake IT support attack stole over 43GB in 80 minutes",
+   "facts": "Unit 42 of Palo Alto Networks reports attackers using SynkLoader malware in fake IT support campaigns. They exfiltrated more than 43GB of data from one organization in about 80 minutes, observed between November 20 and December 10.",
+   "ev": "",
+   "cos": [
+    "Unit 42",
+    "Palo Alto Networks"
+   ],
+   "topics": [
+    "malware",
+    "phishing and scams"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "ff77206da2b2",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Princess Cruises phishing emails use real booking data to target customers",
+   "facts": "BleepingComputer reports a phishing campaign against Princess Cruises customers that uses accurate booking details. The emails claim payment must be updated or trips will be canceled, and began on December 27.",
+   "ev": "",
+   "cos": [
+    "Princess Cruises"
+   ],
+   "topics": [
+    "phishing and scams"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "493ab5c75696",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Singapore HIV nonprofit Action for AIDS reports ransom demand after claimed breach",
+   "facts": "Action for AIDS Singapore says an anonymous email on Monday claimed data was taken from its testing registration systems and demanded a ransom. The nonprofit is working with authorities to assess the claims.",
+   "ev": "",
+   "cos": [
+    "Action for AIDS Singapore"
+   ],
+   "topics": [
+    "ransomware",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/singapore-cyberattacks-hiv-ai"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "916278da0a9e",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "French PM Lecornu says AI-enabled cyberattacks are testing national defenses",
+   "facts": "French Prime Minister Sébastien Lecornu said in a post on X that AI enables attacks on an industrial scale and that some digital services may be restricted. He also said France needs to move to encryption that can resist future quantum computers.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "government systems",
+    "post-quantum cryptography"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/cybersecurity/2026/french-pm-says-country-being-tested-by-cyberattacks/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "f7db8f2e630a",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Rhode Island cancels court dates until January 6 after cyberattack",
+   "facts": "The Rhode Island Judiciary says a cyberattack starting December 27 took down its website, email and e-filing systems. A court executive order suspends court dates until January 6, and no group has claimed responsibility.",
+   "ev": "",
+   "cos": [
+    "Rhode Island Judiciary"
+   ],
+   "topics": [
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/rhode-island-cancels-court-dates-after-incident"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "90fe964e488a",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Microsoft details Storm-3429 abusing Ivanti ITSM integrations in Entra ID tenants",
+   "facts": "Microsoft Defender Experts say since December 18 they have investigated Storm-3429 signing in to Entra ID tenants as Ivanti ITSM integrations. Microsoft assesses the actor used an agentic offensive framework to automate the activity.",
+   "ev": "",
+   "cos": [
+    "Microsoft",
+    "Ivanti"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "Microsoft Security",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "13d15f0f4c3a",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
+   "facts": "He says prompt limits are requests, not hard guardrails.",
+   "ev": "",
+   "cos": [
+    "Unit 42"
+   ],
+   "topics": [
+    "AI agent security",
+    "jailbreaks and prompt injection"
+   ],
+   "src": [
+    {
+     "n": "Unit 42",
+     "u": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
   },
   {
    "id": "731b9fdb98b1",
@@ -298,6 +1064,22 @@
     {
      "n": "BBC",
      "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+    },
+    {
+     "n": "Insurance Journal",
+     "u": "https://www.insurancejournal.com/news/national/2026/12/30/897497.htm"
+    },
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/google-gemini-code-theft/"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     }
    ],
    "scores": [],
@@ -366,6 +1148,14 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+    },
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/"
     }
    ],
    "scores": [],
@@ -435,6 +1225,10 @@
     {
      "n": "The Record",
      "u": "https://therecord.media/wyoming-state-government-cyberattacks"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
     }
    ],
    "scores": [],
@@ -656,6 +1450,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
     }
    ],
    "scores": [],
@@ -823,6 +1621,186 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "9e2c10f16d51",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection",
+   "facts": "Researchers propose CanaryIPI, which uses a lightweight, attack-susceptible auxiliary vision-language model as an early-warning guard with a linear probe to detect visual prompt injection. They say it balances defense effectiveness and task utility better than existing methods.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "jailbreaks and prompt injection",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.46006"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "4ddbb45bbbf4",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Data Poisoning That Accelerates Hardware Fatigue in Data-Centric Robot Learning",
+   "facts": "Researchers introduce Fatigue Injection, a data-poisoning method that adds small perturbations to successful robot demonstrations. Policies trained on poisoned data reach comparable success rates while showing fatigue damage over 100 times that of clean policies.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.46278"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "555693864f8d",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+   "facts": "Researchers describe D2D, an automated pipeline that exploits detect-then-remove prompt injection sanitizers by triggering deletion of task-critical values. They report that in at least half of 140 settings the defense raised the incorrect-action or noncompletion rate by at least 72 percentage points.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "jailbreaks and prompt injection",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.46389"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "4f1944827298",
+   "d": "2026-12-29",
+   "type": "launch",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Trapman honeypot maze tests against ARTEX AI attack agent, author says",
+   "facts": "A project on github.com called Trapman says it is a honeypot maze that generates fake servers and endpoints for AI attack agents without using AI models. The author says in a test that ARTEX consumed 4.1B tokens while cracking 259 passwords on 9 servers.",
+   "ev": "",
+   "cos": [
+    "Trapman",
+    "ARTEX"
+   ],
+   "topics": [
+    "AI agent security",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51102137"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 190
+   },
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "18993dedeb44",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "MCP-TRIDENT: Finding MCP Server Vulnerabilities through Repository-Adaptive Query Synthesis",
+   "facts": "Researchers present MCP-TRIDENT, a repository-adaptive method that combines CodeQL models with generated queries to find vulnerabilities in MCP servers. On a benchmark of 129 disclosed CVEs, it reports a best-observed recall of 91.47% and F1 score of 79.46%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "vulnerability discovery",
+    "software vulnerabilities",
+    "code security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.46434"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "8e25df27296d",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "CAM-Shield: a Selective Weight Protection Scheme for Large Language Models Against Stealthy Bit-Flip Attacks Using a Content Addressable Memory (CAM)",
+   "facts": "Researchers propose CAM-Shield, a hardware primitive that stores critical LLM weights and their correct values in a small content addressable memory to neutralize bit-flip attacks. They report that protecting 66 to 5,589 weights stops three evaluated attacks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "software vulnerabilities",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.47206"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "3bcab8121f74",
+   "d": "2026-12-29",
+   "type": "launch",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
+   "facts": "SLMesh Guard is an open gateway that masks data and checks agent actions with small classifiers and rules. In a live AgentDojo test, the authors report successful attacks fell from 79 of 914 to 11 with the classifier added.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "jailbreaks and prompt injection",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.47444"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
   },
   {
    "id": "463233fd9028",
@@ -1541,6 +2519,31 @@
    "r": "2026-12-30T07:30:50Z"
   },
   {
+   "id": "83a502ace4e3",
+   "d": "2026-12-28",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "AutoArsenal: Automating the Repair and Verification of In-the-Wild RCE Exploits",
+   "facts": "Researchers present AutoArsenal, a multi-agent system that rebuilds vulnerable targets and repairs public RCE exploit scripts. The paper reports 346 verified, functional exploits recovered from 608 scripts.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.44828"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
    "id": "cddcf812860a",
    "d": "2026-12-27",
    "type": "incident",
@@ -2033,6 +3036,14 @@
     {
      "n": "Cointelegraph",
      "u": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+    },
+    {
+     "n": "Decrypt",
+     "u": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug"
     }
    ],
    "scores": [],
@@ -3094,6 +4105,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+    },
+    {
+     "n": "Nextgov",
+     "u": "https://www.nextgov.com/cybersecurity/2026/12/roll-call-and-other-us-websites-infected-code-linked-iphone-hacking-tools-research-says/418019/"
     }
    ],
    "scores": [],

@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2026-12-31T02:53:38Z",
+   "since": "2026-12-30T07:30:50Z",
+   "added": 4,
+   "merged": 0,
+   "headlines": 54,
+   "secs": 124,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-30T07:30:50Z",
    "since": "2026-12-29T07:31:11Z",
    "added": 4,
@@ -114,6 +124,90 @@
    "r": "2026-12-30T07:30:50Z"
   },
   {
+   "id": "a37e683a7741",
+   "d": "2026-12-30",
+   "type": "deployment",
+   "tier": "main",
+   "stage": "payments",
+   "mat": "production",
+   "head": "Ramp and Infinite sell their in-house AI tools to other firms",
+   "facts": "Ramp offers AI Spend Management, built after its own AI costs surged; co-CEO Eric Glyman says its bill fell 30%. Infinite is offering compliance agents it says handle about 83% of its alerts and cut business onboarding from eight days to one.",
+   "ev": "reported",
+   "cos": [
+    "Ramp",
+    "Infinite"
+   ],
+   "topics": [
+    "anti-money laundering",
+    "accounting",
+    "AI spending and bubble risk"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/fintechs-turn-in-house-ai-tools-into-new-products/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "f8f71197778b",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "production",
+   "head": "PYMNTS: 52% of credit-constrained consumers would let AI view transaction history",
+   "facts": "A PYMNTS Intelligence report, \"A Second Look at Origination,\" finds 52% of consumers with credit access issues would let an AI agent continuously view their bank transaction history, versus 40% of those without such issues.",
+   "ev": "",
+   "cos": [
+    "PYMNTS Intelligence"
+   ],
+   "topics": [
+    "credit and lending",
+    "investment research"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/consumer-finance/2026/credit-constrained-consumers-are-more-willing-to-trust-ai-with-their-financial-data/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "89e07d7f217b",
+   "d": "2026-12-30",
+   "type": "company",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "product",
+   "head": "JCB and Google Cloud form agentic commerce pact on AI payments",
+   "facts": "Japanese payment brand JCB says it will work with Google Cloud to combine Google's AI and cloud technologies with its payment network, cardmembers and merchants. The partners also plan proof-of-concept tests to verify transactions match customer intent.",
+   "ev": "",
+   "cos": [
+    "JCB",
+    "Google Cloud"
+   ],
+   "topics": [
+    "agentic payments"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/google-helps-japans-jcb-embrace-agentic-commerce/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
+  },
+  {
    "id": "5a88ddb9570f",
    "d": "2026-12-29",
    "type": "deployment",
@@ -139,6 +233,32 @@
    "major": false,
    "sig": {},
    "r": "2026-12-30T07:30:50Z"
+  },
+  {
+   "id": "63683d52deda",
+   "d": "2026-12-29",
+   "type": "paper",
+   "tier": "main",
+   "stage": "markets",
+   "mat": "research",
+   "head": "Study finds real trading experiences can mislead financial LLM agents",
+   "facts": "Researchers report that across six memory methods, three LLMs and three market datasets, remembered trades can give unreliable or harmful guidance. Stronger reasoning did not consistently improve returns. Source code is available on GitHub.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "trading",
+    "financial benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.45911"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2026-12-31T02:53:38Z"
   },
   {
    "id": "eba6373f4244",

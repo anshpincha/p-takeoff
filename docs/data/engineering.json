@@ -1,6 +1,19 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-01T12:00:12Z",
+   "since": "2026-12-31T02:53:38Z",
+   "added": 14,
+   "merged": 0,
+   "headlines": 113,
+   "secs": 177,
+   "cut": 0,
+   "failed": [],
+   "tokens": 435025,
+   "searches": 18,
+   "list_cost": 0.32
+  },
+  {
    "at": "2026-12-31T02:53:38Z",
    "since": "2026-12-30T07:30:50Z",
    "added": 20,
@@ -154,6 +167,130 @@
  ],
  "items": [
   {
+   "id": "1e8dfa542baa",
+   "d": "2026-12-31",
+   "type": "launch",
+   "tier": "main",
+   "stage": "production",
+   "mat": "product",
+   "head": "ViTrox introduces AI vision system to guide manual assembly and catch errors",
+   "facts": "The system from ViTrox Technologies in Penang, Malaysia, guides workers through manual assembly operations and detects errors before products move on to subsequent steps.",
+   "ev": "company claim",
+   "cos": [
+    "ViTrox"
+   ],
+   "topics": [
+    "manufacturing",
+    "quality inspection",
+    "shop-floor assistants",
+    "electronics assembly"
+   ],
+   "src": [
+    {
+     "n": "ASSEMBLY",
+     "u": "https://www.assemblymag.com/articles/100318-ai-vision-system-guides-workers-through-manual-assembly"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "23fe9dbfe942",
+   "d": "2026-12-31",
+   "type": "launch",
+   "tier": "main",
+   "stage": "endtoend",
+   "mat": "product",
+   "head": "SpaceXSI launches Grok 5 beta, claiming 85.3% on its TeslaBench engineering test",
+   "facts": "SpaceXSI says no public model matches it on engineering benchmarks from SpaceX and Tesla work; it scored 94.8% on the SpaceX control-engineering test. Artificial Analysis independently rates it 60 on its Intelligence Index, behind Anthropic and OpenAI models.",
+   "ev": "company claim",
+   "cos": [
+    "SpaceXSI",
+    "SpaceX",
+    "Tesla"
+   ],
+   "topics": [
+    "engineering benchmarks",
+    "AI progress and forecasting",
+    "aerospace"
+   ],
+   "src": [
+    {
+     "n": "SiliconANGLE",
+     "u": "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/"
+    }
+   ],
+   "scores": [
+    {
+     "benchmark": "TeslaBench",
+     "system": "Grok 5",
+     "value": 85.3,
+     "unit": "%"
+    },
+    {
+     "benchmark": "TeslaBench",
+     "system": "Claude Opus 5.6",
+     "value": 82.7,
+     "unit": "%"
+    }
+   ],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "fb331ad10948",
+   "d": "2026-12-31",
+   "type": "launch",
+   "tier": "main",
+   "stage": "endtoend",
+   "mat": "product",
+   "head": "Xiaomi-Robotics-2 listed as one AI model for 200+ real-world robot tasks",
+   "facts": "A Product Hunt listing describes Xiaomi-Robotics-2 as a single AI model covering more than 200 real-world robot tasks.",
+   "ev": "company claim",
+   "cos": [
+    "Xiaomi"
+   ],
+   "topics": [
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Product Hunt",
+     "u": "https://www.producthunt.com/products/xiaomi"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "fcba1480dc43",
+   "d": "2026-12-31",
+   "type": "launch",
+   "tier": "main",
+   "stage": "electronics",
+   "mat": "product",
+   "head": "Kelvin offers circuit board design by hand or by prompt",
+   "facts": "Kelvin is a tool for designing circuit boards, either manually or through text prompts, according to its Product Hunt listing.",
+   "ev": "company claim",
+   "cos": [
+    "Kelvin"
+   ],
+   "topics": [
+    "PCB design"
+   ],
+   "src": [
+    {
+     "n": "Product Hunt",
+     "u": "https://www.producthunt.com/products/kelvin-2"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
    "id": "b517fa0e1161",
    "d": "2026-12-31",
    "type": "post",
@@ -181,6 +318,163 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "81f5ec812fc5",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+   "facts": "A paper says a physics simulator can be evolved by minimising next-frame prediction error on real robot videos, using agent swarms instead of gradient descent. The evolved simulator and codebase outperform Cosmos 3 Super (64B) on a held-out validation set, per the authors.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "world models",
+    "robot simulation",
+    "autonomous engineer"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.51061"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "e959ac874f14",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "Free a Few, Lock the Rest: Fast Rescheduling under Dense Plant Rules with LLM-Written Selectors",
+   "facts": "Introduces RepairBench, 145 rescheduling tasks on flexible job shops with English plant rules, and Scoped Repair, an LLM-written selector plus CP-SAT method. The authors report valid schedules 7 times faster than CP-SAT on the full model (median 3.8 s against 27.9 s) and 88% repaired runs against 73%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "manufacturing",
+    "production planning and scheduling",
+    "design optimisation"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.50905"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "473ce053f52c",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "materials",
+   "mat": "research",
+   "head": "Machine Learning for Materials Property Prediction: A Critical Survey",
+   "facts": "A survey of machine learning for inorganic materials property prediction, from hand-crafted descriptors to universal foundation models. It argues that random-split evaluations often overestimate performance on unexplored materials.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "materials discovery"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.50460"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "00c019601843",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "Localizing Numerical Failure Modes in Large Language Model-Based Fault Diagnosis for Predictive Maintenance: A Step-Level Evaluation Across Models",
+   "facts": "A study evaluating LLMs on step-level fault diagnosis using the AI4I 2020 dataset. The authors report GPT-4o-mini omitted computation operands in 54.45% of power-failure calculations, and Llama 3.3 70B returned unevaluated expressions in 68.9% of responses.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI",
+    "Google",
+    "Meta"
+   ],
+   "topics": [
+    "manufacturing",
+    "predictive maintenance",
+    "quality inspection"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.50131"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "ddd801da46b7",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "What Can a Robot Teach Itself in Simulation Between Real-World Trials?",
+   "facts": "Language model agents revised a block assembly controller and simulator between physical trials without demonstrations. On unfamiliar at-risk structures, the six frozen programs completed 15/24 builds versus 0/28 for the starting controller. Two programs ran unchanged on a physical robot arm, completing 7/12 at-risk builds.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot simulation",
+    "robot programming",
+    "autonomous engineer"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.49850"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "0e197591c16b",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "materials",
+   "mat": "research",
+   "head": "Operator Thermomechanical Dissipation: A Continuous-Time Thermodynamically Closed Constitutive Neural Operator with Tetrahedral Directional Memory",
+   "facts": "Proposes a continuous-time constitutive neural operator with thermodynamically closed dissipation built into the computational graph, using 6082 trainable parameters. On a synthetic benchmark, the main model reaches 7.750±0.190% mixed-test relative error, against 30.035±0.793% for a parameter-matched DeepONet.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "finite element analysis",
+    "physics surrogates"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.49561"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
   },
   {
    "id": "f27410718b2b",
@@ -473,6 +767,60 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "36bbca999d6a",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "AI Agents for Chemical Process Safety: Incident and Enforcement Analysis",
+   "facts": "A multi-agent system searches chemical incident and enforcement documents and structured data, returning cited answers. On 193 eligible questions, a target source ranked in the top five in 70.6% of cases across three runs, against 31.1% for conventional retrieval-augmented generation.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "engineering benchmarks",
+    "chemical and process engineering"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.49463"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "a9dd1d3d86e7",
+   "d": "2026-12-30",
+   "type": "launch",
+   "tier": "also",
+   "stage": "electronics",
+   "mat": "product",
+   "head": "Show HN: Open-source formal property verification(FPV) for chip design",
+   "facts": "The kepler-formal team says it is adding SVA-based formal property checking to its open-source Apache 2 chip-design verification tool. The tool is early and the team asks for feedback via GitHub issues. It is also installable via pip.",
+   "ev": "",
+   "cos": [
+    "Kepler"
+   ],
+   "topics": [
+    "chip verification",
+    "tool integrations and MCP"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51118465"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 5
+   },
+   "r": "2027-01-01T12:00:12Z"
   },
   {
    "id": "cf66dbdcbca9",
@@ -2675,6 +3023,35 @@
    "r": "2026-12-22T09:35:41Z"
   },
   {
+   "id": "e4c9a875ffd4",
+   "d": "2026-12-23",
+   "type": "post",
+   "tier": "also",
+   "stage": "production",
+   "mat": "production",
+   "head": "CTO ROBOTICS Media 🔜 CES 2027 (@ctorobotics): China has started using robots to help build other robots at a factory in Beijing. The robots, made by…",
+   "facts": "A post from CTO Robotics says Chinese company X-Humanoid's robots were shown assembling parts of TianGong 3.0 humanoid robots at a factory in Beijing, including installing chips, connecting wires and tightening screws.",
+   "ev": "",
+   "cos": [
+    "X-Humanoid",
+    "CTO Robotics"
+   ],
+   "topics": [
+    "manufacturing",
+    "humanoid robots",
+    "factory automation"
+   ],
+   "src": [
+    {
+     "n": "X",
+     "u": "https://x.com/ctorobotics/status/2135861173664751843"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
    "id": "7c8ec02c6b1c",
    "d": "2026-12-22",
    "type": "company",
@@ -4220,6 +4597,31 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-22T09:35:41Z"
+  },
+  {
+   "id": "6bb62ccea00a",
+   "d": "2026-12-21",
+   "type": "paper",
+   "tier": "also",
+   "stage": "sim",
+   "mat": "research",
+   "head": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+   "facts": "Presents a scale-normalised Riemannian metric built from symmetry-invariant descriptors for potential energy surface exploration. On two machine-learned potentials, Riemannian climbing-image NEB certified 52/54 index-1 saddles at 0.56x to 0.71x the Cartesian force calls, against 12/18 for Cartesian bands.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "materials discovery",
+    "chemical and process engineering"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.33914"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
   },
   {
    "id": "ac9ed70fed34",

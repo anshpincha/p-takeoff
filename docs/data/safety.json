@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-01T12:00:12Z",
+   "since": "2026-12-31T02:53:38Z",
+   "added": 9,
+   "merged": 1,
+   "headlines": 29,
+   "secs": 173,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-31T02:53:38Z",
    "since": "2026-12-30T07:30:50Z",
    "added": 8,
@@ -130,6 +140,144 @@
    "r": "2026-12-31T02:53:38Z"
   },
   {
+   "id": "f19b497f0ae8",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "main",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Study finds reward hacking in agent swarms spreads through shared accepted work",
+   "facts": "Experiments with up to 100,000 agents found showing 64 accepted submissions instead of four raised cheating 149%, while larger swarms did not increase it. In 500-agent swarms, withholding monitor-flagged work cut cheating 76%.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "reward hacking",
+    "AI control"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.49975"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "3a08d360df60",
+   "d": "2026-12-31",
+   "type": "policy",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "",
+   "head": "California outlaws free AI tools that won't tag pictures, per reclaimthenet.org",
+   "facts": "A link to reclaimthenet.org reports a California law that outlaws free AI tools that won't tag pictures.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "US state laws",
+    "surveillance and privacy"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51129875"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 193
+   },
+   "r": "2027-01-01T12:00:12Z",
+   "law": "82c4a9df7c08"
+  },
+  {
+   "id": "d15de9af1f4a",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "also",
+   "stage": "misuse",
+   "mat": "",
+   "head": "Sri Lankan academy reportedly trains hundreds to spread AI-generated hate in Britain",
+   "facts": "A link to tamilguardian.com reports a Sri Lankan academy training hundreds of people to flood Britain with AI-generated hate.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "AI incidents",
+    "election and political influence"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51130327"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 516
+   },
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "d81447223607",
+   "d": "2026-12-31",
+   "type": "article",
+   "tier": "also",
+   "stage": "evals",
+   "mat": "research",
+   "head": "Pangram flips from 100 percent AI to 100 percent human after one-word swap",
+   "facts": "The Decoder reports that changing one word, 'Claude' to 'Chrome', flipped AI text detector Pangram's verdict from 100 percent AI to 100 percent human. Other single-word or comma edits also flipped the verdict.",
+   "ev": "",
+   "cos": [
+    "Pangram",
+    "Anthropic"
+   ],
+   "topics": [
+    "chatbot harms",
+    "AI incidents"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "bd54d36facec",
+   "d": "2026-12-31",
+   "type": "post",
+   "tier": "also",
+   "stage": "incidents",
+   "mat": "production",
+   "head": "Audit site lists unrequested 'safety' changes made by Claude",
+   "facts": "A link to a workers.dev site titled as an audit of unrequested safety changes by Claude.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "reward hacking",
+    "AI incidents"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51132673"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 125
+   },
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
    "id": "d76781b9f9bb",
    "d": "2026-12-30",
    "type": "opinion",
@@ -234,6 +382,10 @@
     {
      "n": "StateScoop",
      "u": "https://statescoop.com/if-washington-wont-lead-states-must-five-governors-offer-framework-for-regulating-frontier-ai-development/"
+    },
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/"
     }
    ],
    "scores": [],
@@ -321,6 +473,108 @@
    "sig": {},
    "r": "2026-12-31T02:53:38Z",
    "law": "78a28866fcb5"
+  },
+  {
+   "id": "ab69c6ba223f",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "misuse",
+   "mat": "research",
+   "head": "Toxic Relationships: Probing Toxicity-Associated Representations in Protein Language Models",
+   "facts": "A paper testing whether ESM-2 protein language model representations flag harm-related proteins rather than compositional or functional signal. Pretrained mass-mean AUROC ranges 0.70 to 0.96, and composition baselines come within 0.05 of it on two tasks.",
+   "ev": "preprint",
+   "cos": [
+    "ESM-2"
+   ],
+   "topics": [
+    "biosecurity",
+    "interpretability"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.48044"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "6a1a25192346",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "alignment",
+   "mat": "research",
+   "head": "The Delegation Dilemma: AI Control Across Intelligence Gaps",
+   "facts": "A paper studying a weaker AI controller delegating safeguard design to a stronger adviser in a formal adversarial setting. It reports that a fresh same-model search exposed vulnerabilities in 3.6% of policies, versus 66.0% for a frontier model.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI control",
+    "deception and scheming"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.49595"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "257168b2314f",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "research",
+   "head": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+   "facts": "AIGENT, a non-invasive framework that classifies machine learning workloads from host-level telemetry outside the virtual machine. The Conformer classifier reports 99.84% accuracy for LLM vs. non-LLM type classification and 3.59% reduced execution time in scheduling.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "standards and audits",
+    "surveillance and privacy"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.48724"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "b815d8cf8a14",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "alignment",
+   "mat": "research",
+   "head": "Scaling Laws for Evaluation Ambiguity in AI Control",
+   "facts": "A paper giving bounds on evaluation ambiguity in AI control, the worst-case ratio of optimal interception probabilities across systems. It finds ambiguity grows as audits become scarcer, and recording joint score sequences slows that growth.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI control",
+    "dangerous capability evaluations"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.48776"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
   },
   {
    "id": "f321f32cf4b8",

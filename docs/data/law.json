@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-01T12:00:12Z",
+   "since": "2026-12-31T02:53:38Z",
+   "added": 2,
+   "merged": 0,
+   "headlines": 12,
+   "secs": 170,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-31T02:53:38Z",
    "since": "2026-12-30T07:30:50Z",
    "added": 1,
@@ -94,6 +104,61 @@
   }
  ],
  "items": [
+  {
+   "id": "fdec29c68582",
+   "d": "2026-12-31",
+   "type": "policy",
+   "tier": "main",
+   "stage": "copyright",
+   "mat": "",
+   "head": "Judge Martínez affirms Copyright Office refusal to register Jason Allen's AI-prompted artwork",
+   "facts": "The District of Colorado ruling in Allen v. Perlmutter covers Théâtre D'opéra Spatial and affirms the Office's reliance on \"traditional elements of authorship.\" The court limited its ruling's scope; Allen's attorney plans a Tenth Circuit appeal.",
+   "ev": "reported",
+   "cos": [
+    "U.S. Copyright Office"
+   ],
+   "topics": [
+    "copyright"
+   ],
+   "src": [
+    {
+     "n": "ChatGPT Is Eating the World",
+     "u": "https://chatgptiseatingtheworld.com/2026/12/31/judge-martinez-affirms-copyright-offices-denial-of-registration-to-jason-allens-prompt-engineered-visual-work-theatre-dopera-spatial/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "913b37185407",
+   "d": "2026-12-31",
+   "type": "policy",
+   "tier": "also",
+   "stage": "courts",
+   "mat": "",
+   "head": "Class action complaint raises privacy claims against Anthropic's Claude Desktop",
+   "facts": "A class action complaint about privacy in Anthropic's Claude Desktop app, linked from hallattorneys.com. The link is the only detail available.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "privacy lawsuits"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51129158"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 206
+   },
+   "r": "2027-01-01T12:00:12Z"
+  },
   {
    "id": "a6d0713810e4",
    "d": "2026-12-30",

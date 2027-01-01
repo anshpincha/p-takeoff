@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-01T12:00:12Z",
+   "since": "2026-12-31T02:53:38Z",
+   "added": 3,
+   "merged": 0,
+   "headlines": 47,
+   "secs": 170,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-31T02:53:38Z",
    "since": "2026-12-30T07:30:50Z",
    "added": 4,
@@ -95,6 +105,61 @@
  ],
  "items": [
   {
+   "id": "dfa8e6276350",
+   "d": "2026-12-31",
+   "type": "article",
+   "tier": "also",
+   "stage": "payments",
+   "mat": "research",
+   "head": "PYMNTS and PayPal: 112 million consumers would ask AI to find BNPL for essentials",
+   "facts": "A December PYMNTS Intelligence report, produced with PayPal, surveyed 2,634 U.S. consumers in July. It estimates 112 million consumers (44% of adults) would ask an AI shopping assistant to find BNPL for essentials.",
+   "ev": "",
+   "cos": [
+    "PYMNTS",
+    "PayPal"
+   ],
+   "topics": [
+    "agentic payments",
+    "credit and lending"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/bnpl/2026/112-million-consumers-would-ask-ai-shopping-agents-to-find-bnpl-for-everyday-essentials/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "a7e855d7c0b5",
+   "d": "2026-12-31",
+   "type": "company",
+   "tier": "also",
+   "stage": "banking",
+   "mat": "product",
+   "head": "Loandock launches Clara, an AI loan processor for mortgage brokers and lenders",
+   "facts": "Loandock, a Y Combinator Winter 2027 startup, builds Clara, an AI loan processor for mortgage brokers and lenders. Clara prepares files, collects documents, submits loans and handles lender conditions, while the lender makes the final credit decision.",
+   "ev": "",
+   "cos": [
+    "Loandock"
+   ],
+   "topics": [
+    "credit and lending"
+   ],
+   "src": [
+    {
+     "n": "Y Combinator",
+     "u": "https://www.ycombinator.com/companies/loandock"
+    }
+   ],
+   "scores": [],
+   "acc": "YC",
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
    "id": "94a260f090e5",
    "d": "2026-12-30",
    "type": "article",
@@ -152,6 +217,33 @@
    "major": false,
    "sig": {},
    "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "36c3b4376de3",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "main",
+   "stage": "markets",
+   "mat": "research",
+   "head": "Study finds language models can reverse earnings beat-versus-miss rankings when wording changes",
+   "facts": "Researchers tested six models on 3,600 synthetic sentences; ChronoGPT reversed its news-prompt ranking in all 160 short comparisons when the subject switched from reported earnings to forecast. On a separate numerical panel, the unadjusted score ranked all 100 earnings-per-share comparisons correctly.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "financial benchmarks",
+    "investment research",
+    "trading"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.48760"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
   },
   {
    "id": "f8f71197778b",

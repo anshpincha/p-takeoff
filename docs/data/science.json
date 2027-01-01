@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-01T12:00:12Z",
+   "since": "2026-12-31T02:53:38Z",
+   "added": 4,
+   "merged": 0,
+   "headlines": 4,
+   "secs": 170,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-31T02:53:38Z",
    "since": "2026-12-30T07:30:50Z",
    "added": 3,
@@ -109,6 +119,62 @@
  ],
  "items": [
   {
+   "id": "b9f4d2be6091",
+   "d": "2026-12-31",
+   "type": "article",
+   "tier": "main",
+   "stage": "method",
+   "mat": "research",
+   "head": "Critics say Anthropic's Claude Conjecture #163 overlooks key biological constraints",
+   "facts": "The hypothesis says bacterial enzyme YgiC could alone attach a long chemical chain to protein YgiB. A new analysis argues Claude overlooked constraints, including where the two proteins sit within the cell.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "6b7b55297f97",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "main",
+   "stage": "physics",
+   "mat": "research",
+   "head": "MIT uses reinforcement learning to raise simulated superconductor current density 15-fold",
+   "facts": "The approach simulates defect arrangements in superconducting magnet materials. Using an established modelling technique, researchers showed 15-fold higher maximum current density in thin films than with random defects. The paper appears in the journal Newton.",
+   "ev": "peer reviewed",
+   "cos": [
+    "MIT"
+   ],
+   "topics": [
+    "materials",
+    "fusion",
+    "physics"
+   ],
+   "src": [
+    {
+     "n": "MIT News",
+     "u": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
    "id": "522dd6f92c6b",
    "d": "2026-12-31",
    "type": "article",
@@ -132,6 +198,61 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "c43673dba043",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "method",
+   "mat": "research",
+   "head": "Causal Inference by Large Language Models in Medical Research: Automated Evaluation in Three Paired Simulation Studies",
+   "facts": "A medRxiv preprint tests 23 model versions from 20 families on three paired medical simulations. Of 49 evaluable pairs, 37/49 (75.5%) met primary criteria. The authors say shared grading errors remain possible.",
+   "ev": "preprint",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "AI scientists",
+    "research integrity"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371557v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "da8633cdf6d7",
+   "d": "2026-12-31",
+   "type": "article",
+   "tier": "also",
+   "stage": "maths",
+   "mat": "research",
+   "head": "OpenAI agents reportedly cracked Riemann hypothesis, per New York Times",
+   "facts": "Citing a New York Times piece, TechCrunch reports OpenAI agents used a method called 'tensor geometry' to crack the Riemann hypothesis. An Anthropic researcher earlier announced a different Claude-based proof.",
+   "ev": "",
+   "cos": [
+    "OpenAI",
+    "Anthropic"
+   ],
+   "topics": [
+    "open maths problems",
+    "AI scientists"
+   ],
+   "src": [
+    {
+     "n": "TechCrunch",
+     "u": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
   },
   {
    "id": "e9b8fe983502",

@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-01T12:00:12Z",
+   "since": "2026-12-31T02:53:38Z",
+   "added": 7,
+   "merged": 0,
+   "headlines": 49,
+   "secs": 170,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2026-12-31T02:53:38Z",
    "since": "2026-12-30T07:30:50Z",
    "added": 8,
@@ -121,6 +131,165 @@
  ],
  "items": [
   {
+   "id": "6bf9ec2cdf1c",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "main",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "Failed AI-designed protein binders are as acidic as successful ones, preprint finds",
+   "facts": "The analysis compared 1,435 successful minibinders with 5,036 failed designs: median pI was 5.05 vs. 4.84. The authors argue acidity and low aromatic content reflect design pipelines and dataset composition, not target-binding physics.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein design"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.29.777457v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "56febaea7777",
+   "d": "2026-12-31",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "PepAffBench, a benchmark for peptide-protein binding affinity prediction and candidate selection",
+   "facts": "A bioRxiv preprint presents PepAffBench, a benchmark of 8,023 peptide-protein pairs across 672 protein families for comparing binding affinity prediction methods. The authors say no method beat random selection when picking one peptide per target.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "drug discovery",
+    "protein structure"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.30.777663v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "1945ba51112e",
+   "d": "2026-12-31",
+   "type": "article",
+   "tier": "also",
+   "stage": "drugs",
+   "mat": "research",
+   "head": "Adding a Prostate Cancer Research Agent to General Language Models: No Established Improvement in Three Pre-registered Tests",
+   "facts": "A bioRxiv preprint reports three pre-registered tests of a prostate cancer research agent added to general language models. The authors say no improvement was established for any of the four models tested.",
+   "ev": "preprint",
+   "cos": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [
+    "medical benchmarks",
+    "genomics"
+   ],
+   "src": [
+    {
+     "n": "bioRxiv",
+     "u": "https://www.biorxiv.org/content/10.64898/2026.12.29.777342v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "781c2be58255",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "diagnosis",
+   "mat": "research",
+   "head": "Using Model Disagreement to Guide Adaptive Verification and Uncertainty-Aware Melanoma Assessment",
+   "facts": "A medRxiv preprint tests whether model disagreement can guide adaptive verification of melanoma classification on 1,009 Derm7pt lesions. Binary disagreement captured 47.7% of baseline melanoma errors in 28.1% of lesions; adding mutual uncertainty raised capture to 71.2% in 33.9% of lesions.",
+   "ev": "preprint",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "medical imaging",
+    "clinical decision support",
+    "cancer"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.31.26371825v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "8461880125e0",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "care",
+   "mat": "research",
+   "head": "Surgeon-Assisted Event Recognition in Surgical Video Using Multimodal Language Models",
+   "facts": "A medRxiv preprint tests Claude and Gemini on timing events in five robotic partial nephrectomy videos. The models agreed within 30 seconds on 143 of 169 events, and marked still images raised mean recall from 58.5% to 74.5%.",
+   "ev": "preprint",
+   "cos": [
+    "Anthropic",
+    "Google"
+   ],
+   "topics": [
+    "medical imaging",
+    "clinical decision support"
+   ],
+   "src": [
+    {
+     "n": "medRxiv",
+     "u": "https://www.medrxiv.org/content/10.64898/2026.12.30.26371739v1?rss=1"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "3f24420dbec5",
+   "d": "2026-12-31",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "cells",
+   "mat": "research",
+   "head": "CellExam: Evaluating Large Language Models Across Five Single-Cell Tasks",
+   "facts": "An arXiv preprint presents CellExam, a benchmark of 6,803 questions across five single-cell tasks from 18 public datasets. The authors report that a linear model beats every LLM in 9 of 13 subtasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "single-cell biology",
+    "medical benchmarks"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.49864"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
    "id": "bd0aade10b77",
    "d": "2026-12-30",
    "type": "paper",
@@ -173,6 +342,31 @@
    "major": false,
    "sig": {},
    "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "a7d7ad1ff8ea",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "main",
+   "stage": "proteins",
+   "mat": "research",
+   "head": "GPT-6.3-astra tops specialized predictors on protein circular permutation task in preprint benchmark",
+   "facts": "The authors tested LLMs and specialized predictors at finding where proteins can take new termini while keeping function, using 527 characterized sites in nine proteins. GPT-6.3-astra had the best average rank across four metrics among 210 benchmark entries.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "protein design"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.48402"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
   },
   {
    "id": "d97baa70f870",

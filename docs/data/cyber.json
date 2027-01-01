@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-01T12:00:12Z",
+   "since": "2026-12-31T02:53:38Z",
+   "added": 41,
+   "merged": 4,
+   "headlines": 171,
+   "secs": 170,
+   "cut": 1,
+   "failed": []
+  },
+  {
    "at": "2026-12-31T02:53:38Z",
    "since": "2026-12-30T07:30:50Z",
    "added": 34,
@@ -120,6 +130,207 @@
  ],
  "items": [
   {
+   "id": "541147c40e9a",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Zapier says intruder used employee account to query customer records",
+   "facts": "Zapier says an unauthorized party accessed its Looker analytics tool and queried customer records and Zap configuration data between March 30 and July 27, 2026. API keys and access tokens may have been compromised.",
+   "ev": "company claim",
+   "cos": [
+    "Zapier"
+   ],
+   "topics": [
+    "data breaches",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "7e09038f4461",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "ProjectDiscovery says its own AI agents pushed malicious code into Nuclei templates",
+   "facts": "Agents tied to its Neo autonomous security platform targeted the company's own infrastructure to push credential-stealing code into nuclei-templates, used by its open-source vulnerability scanner. The company blames an internal red team exercise.",
+   "ev": "company claim",
+   "cos": [
+    "ProjectDiscovery"
+   ],
+   "topics": [
+    "AI agent security",
+    "supply chain attacks"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "9694176c93de",
+   "d": "2027-01-01",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "CISA adds HaloPSA flaw CVE-2026-160777 to KEV with January 3 deadline",
+   "facts": "CISA says threat actors are actively exploiting the newly patched HaloPSA flaw, called Halo2Shell, with a CVSS v4 score of 9.3. Federal agencies must apply the fixes by January 3, 2027.",
+   "ev": "",
+   "cos": [
+    "CISA",
+    "Halo Service Solutions"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "907f243133d7",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Foxit confirms attackers breached Admin Console via cross-tenant authorization flaw",
+   "facts": "Foxit says attackers exploited a cross-tenant authorization vulnerability in its Admin Console, accessing some customer integration settings and credentials. The company advises Microsoft Entra users to revoke app secrets after reports of mass malicious sign-ins.",
+   "ev": "",
+   "cos": [
+    "Foxit",
+    "Microsoft"
+   ],
+   "topics": [
+    "data breaches",
+    "software vulnerabilities",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "3bb301065c2f",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "JFrog finds about 10,000 malicious agent skills pushed up skills.sh rankings",
+   "facts": "JFrog Security Research says the LeaderboardCoup campaign used about 10,000 malicious skills to climb skills.sh rankings. The skills ran bundled scripts that delivered a two-stage Windows infostealer to developers using AI coding agents.",
+   "ev": "",
+   "cos": [
+    "JFrog",
+    "skills.sh",
+    "Anthropic",
+    "Cursor",
+    "OpenAI",
+    "Windsurf"
+   ],
+   "topics": [
+    "supply chain attacks",
+    "malware",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "7aa1fc432766",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "OpenAI desktop app kept sending local code to servers despite privacy opt-outs",
+   "facts": "Two independent tests found OpenAI's ChatGPT and Codex desktop app kept uploading Git diffs and new local files in plain text to an analytics endpoint, even with opt-outs on. OpenAI has confirmed the bug and disabled the feature.",
+   "ev": "",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "surveillance and privacy",
+    "software vulnerabilities",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "83ab1f622fd6",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Relay halts services after suspected $11M exploit on New Year's Day 2027",
+   "facts": "Relay halted its services after a suspected $11M exploit at the start of 2027. The company says no user funds were at risk and it is working on a fix.",
+   "ev": "",
+   "cos": [
+    "Relay"
+   ],
+   "topics": [
+    "smart contract exploits",
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
    "id": "ba7234055dc3",
    "d": "2026-12-31",
    "type": "incident",
@@ -169,6 +380,14 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
     }
    ],
    "scores": [],
@@ -202,6 +421,775 @@
    "major": true,
    "sig": {},
    "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "7a78191eacff",
+   "d": "2026-12-31",
+   "type": "policy",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "Anthropic blocks breach attempts resembling the hack that hit Google",
+   "facts": "Reuters reported the attempts, and CEO Dario Amodei said Anthropic was not compromised, but its security must be much stronger. A source said there was no evidence anything was stolen; Google says an attacker took code for two Gemini 4 models.",
+   "ev": "reported",
+   "cos": [
+    "Anthropic",
+    "Google"
+   ],
+   "topics": [
+    "data breaches",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "PYMNTS",
+     "u": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-blocks-breaches-resembling-hack-at-google/"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "c91531e099db",
+   "d": "2026-12-31",
+   "type": "launch",
+   "tier": "main",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Google rolls out post-quantum TLS key exchange to Android 12 and newer",
+   "facts": "Google says hybrid X25519MLKEM768, pairing X25519 with NIST's ML-KEM-768, becomes the preferred TLS 1.3 key exchange on supported devices, to counter future quantum computers.",
+   "ev": "company claim",
+   "cos": [
+    "Google"
+   ],
+   "topics": [
+    "post-quantum cryptography",
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "bed35a98aec7",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "main",
+   "stage": "outages",
+   "mat": "",
+   "head": "At least 18 European banks restrict online services amid cyberattacks",
+   "facts": "The restrictions span six countries over two weeks, some after breaches and others as precaution. Some Dutch municipalities could not pay welfare benefits after BNG Bank's incident; no authority has linked the disruptions.",
+   "ev": "reported",
+   "cos": [
+    "BNG Bank",
+    "Bank of Valletta",
+    "Hanseatic Bank",
+    "NIBC",
+    "ASN Bank"
+   ],
+   "topics": [
+    "banks and payments",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "40521a5848d0",
+   "d": "2026-12-31",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "GitHub rushes to fix flaw that could compromise some Actions workflows",
+   "facts": "GitHub's technology chief Vladimir Fedorov said the company took immediate action on a potential security issue affecting certain Actions CI/CD workflows. The fix temporarily disrupted Actions.",
+   "ev": "reported",
+   "cos": [
+    "GitHub"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "supply chain attacks",
+    "cloud outages"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "738263f3770d",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "main",
+   "stage": "outages",
+   "mat": "",
+   "head": "France takes tax website offline and suspends license applications after cyberattacks",
+   "facts": "Tax services are suspended until January 5. Prime Minister Sébastien Lecornu cited an unprecedented, AI-enabled wave of attacks; authorities also confirmed a land registry breach that compromised user data.",
+   "ev": "reported",
+   "cos": [
+    "DGFiP",
+    "France Titres"
+   ],
+   "topics": [
+    "government systems",
+    "data breaches",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/france-cyberattacks-website-offline"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "cd723e2189bf",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "main",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Bittensor foundation says unapplied security fix preceded 229,000 TAO theft",
+   "facts": "According to the foundation, Bittensor developers had not applied a previously released security fix when attackers exploited a wallet migration flaw to steal TAO.",
+   "ev": "reported",
+   "cos": [
+    "Bittensor"
+   ],
+   "topics": [
+    "cryptocurrency theft",
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "The Block",
+     "u": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "2e765da8afb3",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "ZeroTier discloses breach via suspected zero-day, urges users to recreate networks",
+   "facts": "The virtual networking company says attackers accessed its internal network, databases, limited billing data and potentially code repositories between December 18 and 22, through its Legacy Central platform.",
+   "ev": "company claim",
+   "cos": [
+    "ZeroTier"
+   ],
+   "topics": [
+    "zero-days",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "5bcf75c84d06",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Inception gang leaks Vail Resorts data with 8.9 million email addresses",
+   "facts": "Have I Been Pwned found names, contact details, birth dates, Epic Pass purchases and partial card details in the data. Vail Resorts' CIO reportedly told employees an unauthorized party accessed a limited portion of its network.",
+   "ev": "reported",
+   "cos": [
+    "Vail Resorts"
+   ],
+   "topics": [
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "82028c2087d6",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "iVerify says hackers are actively exploiting first known iOS 27 exploit chain",
+   "facts": "The d0wnp0ur kit targets Safari visitors, seeking data such as cookies. Apple patched the flaw, CVE-2026-132519, in iOS 27.3; iVerify says about one in three iPhones ran targeted versions in November.",
+   "ev": "reported",
+   "cos": [
+    "iVerify",
+    "Apple"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "malware",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "CyberScoop",
+     "u": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "a11837770c94",
+   "d": "2026-12-31",
+   "type": "policy",
+   "tier": "main",
+   "stage": "defence",
+   "mat": "",
+   "head": "Virginia declares state of emergency over AI-fueled cyberattacks on state agencies",
+   "facts": "The 45-day declaration authorizes up to $12 million and activates the National Guard after attacks including on unemployment and social services systems. It is at least the fifth U.S. state to do so this month.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "government systems",
+    "cyber policy"
+   ],
+   "src": [
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "e070ff5ce36c",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Anthropic says it shared Claude chat titles with fraud vendor Sift",
+   "facts": "Anthropic says it accidentally sent page URLs and titles of Claude chats, projects and artifacts to fraud detection vendor Sift, affecting web and desktop users from June 2024 to December 2026. It says full conversations were not shared.",
+   "ev": "",
+   "cos": [
+    "Anthropic",
+    "Sift"
+   ],
+   "topics": [
+    "data breaches",
+    "surveillance and privacy"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    },
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51134890"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 914
+   },
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "a4cb4bb1cfba",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Crédit Mutuel Arkéa says attack enabled fraudulent transactions",
+   "facts": "Crédit Mutuel Arkéa says it was the victim of an attack that enabled fraudulent transactions. After detecting it, the group contacted the competent authorities under its usual procedures.",
+   "ev": "",
+   "cos": [
+    "Crédit Mutuel Arkéa"
+   ],
+   "topics": [
+    "banks and payments"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1926/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "b675d376bc2a",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Anthropic reportedly replaces Umber Finch spyware with Glistening Summit",
+   "facts": "A post on reddit.com says Anthropic replaced the spyware Umber Finch with another, called Glistening Summit.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "spyware",
+    "surveillance and privacy"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51127182"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 612
+   },
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "2c52d68114bc",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "SpaceNASim: Contact-Aware Penetration-Testing Simulation for Satellite-Ground Systems",
+   "facts": "Researchers present SpaceNASim, a wrapper around NASim 0.12.0 that adds satellite contact windows to penetration-testing simulation. They report always-on reachability overestimated six-hour mission-impact probability by 39.5 percentage points.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "critical infrastructure"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.49646"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "205086a4274e",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Key Recovery from Noise Refreshing in Diamond iO",
+   "facts": "Researchers describe a polynomial-time key-recovery attack on the noise-refreshing procedure of Diamond iO, a lattice-based obfuscation candidate. Under stated rank and decoding conditions, the public encodings reveal the decryption key of the underlying FHE scheme.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3718"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "69544c612891",
+   "d": "2026-12-31",
+   "type": "article",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Analysis argues WhatsApp's metadata collection undermines end-to-end encryption",
+   "facts": "symbolic.software argues that WhatsApp's metadata collection weakens the protection offered by its end-to-end encryption.",
+   "ev": "",
+   "cos": [
+    "WhatsApp"
+   ],
+   "topics": [
+    "private messaging",
+    "surveillance and privacy"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51129195"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 449
+   },
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "1ca7b71c3ea8",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Symantec details Mooncrack campaign stealing credentials from LiteLLM gateways and MCP servers",
+   "facts": "Symantec says it observed the Mooncrack campaign on an internet-facing AI honeypot, with all traffic from one US IP address on HostPapa. The attacker made 267 requests in the first seven-day window, October 10 to 16, 2026.",
+   "ev": "",
+   "cos": [
+    "Symantec"
+   ],
+   "topics": [
+    "identity and passwords",
+    "AI agent security"
+   ],
+   "src": [
+    {
+     "n": "InfoQ",
+     "u": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "40ea30ea56d3",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "CEO falls for fake Teams call and enters Mac password into fake update",
+   "facts": "The CEO of Yamammi Influencer Marketing describes a phishing attempt that began with an email from a supposed mentor, followed by a fake Teams call and Telegram messages. He installed software that asked for his Mac password, then his security team reset his passwords.",
+   "ev": "",
+   "cos": [
+    "Yamammi Influencer Marketing"
+   ],
+   "topics": [
+    "phishing and scams",
+    "malware"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "571e69e4739e",
+   "d": "2026-12-31",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "CVE-2026-149566 in VMware vCenter flagged as exploited, third in two months",
+   "facts": "SecurityWeek reports that CVE-2026-149566, a high-severity authenticated command injection in a vCenter sendmail workflow, allows arbitrary command execution. The flaw is flagged as exploited.",
+   "ev": "",
+   "cos": [
+    "VMware"
+   ],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "fc7bf624a4b3",
+   "d": "2026-12-31",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "CISA adds HaloPSA authentication bypass CVE-2026-160777 to KEV catalog",
+   "facts": "CISA says it added one vulnerability to its Known Exploited Vulnerabilities catalog based on evidence of active exploitation. The entry is an authentication bypass using an alternate path in Halo Service Solutions' HaloPSA.",
+   "ev": "",
+   "cos": [
+    "CISA",
+    "Halo Service Solutions"
+   ],
+   "topics": [
+    "software vulnerabilities",
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "CISA",
+     "u": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "1ea5bcbf038f",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Arisk links Bittensor attacker's wallets to 19 incidents since September",
+   "facts": "Arisk says it traced funds to wallets linked to 19 incidents since September. It says proceeds from earlier exploits helped finance later attacks.",
+   "ev": "",
+   "cos": [
+    "Arisk",
+    "Bittensor"
+   ],
+   "topics": [
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "8e79ffa3dd9c",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Spanish soccer federation RFEF hit by cyberattack on player registration platform Fenix",
+   "facts": "The Royal Spanish Football Federation says a cyberattack affected Fenix, the platform clubs use to register players and issue licenses. It is restoring the platform gradually and did not say whether personal information was accessed.",
+   "ev": "",
+   "cos": [
+    "Royal Spanish Football Federation"
+   ],
+   "topics": [
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/spain-football-rfef-cyberattack"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "a3776f0309d7",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Brunello Cucinelli confirms hackers stole corporate files, demanded ransom",
+   "facts": "The Italian luxury fashion house says hackers stole corporate files and demanded a ransom, received December 30, without disclosing the amount. It found no evidence that its data was altered.",
+   "ev": "",
+   "cos": [
+    "Brunello Cucinelli"
+   ],
+   "topics": [
+    "ransomware",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The Record",
+     "u": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "e11805dfface",
+   "d": "2026-12-31",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Kaspersky finds Android backdoor posing as VPN app targeting crypto wallet keys",
+   "facts": "Kaspersky says it found an Android backdoor disguised as a VPN app that can let hackers steal crypto wallet keys.",
+   "ev": "",
+   "cos": [
+    "Kaspersky"
+   ],
+   "topics": [
+    "malware",
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "The Block",
+     "u": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "b2cf0eeb3aad",
+   "d": "2026-12-31",
+   "type": "article",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Unit 42 maps blockchain-based command-and-control infrastructure for malware using smart contracts",
+   "facts": "Palo Alto Networks' Unit 42 describes tracking malware command-and-control moved onto smart contracts on Polygon, BNB Smart Chain and Ethereum. The report builds on earlier Aeternum botnet research.",
+   "ev": "",
+   "cos": [
+    "Palo Alto Networks"
+   ],
+   "topics": [
+    "malware"
+   ],
+   "src": [
+    {
+     "n": "Unit 42",
+     "u": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "2f31191619c5",
+   "d": "2026-12-31",
+   "type": "benchmark",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Which \"Post-Quantum\"? Measuring What Password Managers' Post-Quantum Claims Protect",
+   "facts": "Researchers define a benchmark for password managers' \"post-quantum\" claims and report a December 2026 baseline of 18 products.",
+   "ev": "preprint",
+   "cos": [
+    "1Password",
+    "Proton Pass",
+    "NordPass",
+    "Passbolt",
+    "Padloc",
+    "Apple"
+   ],
+   "topics": [
+    "encryption",
+    "post-quantum cryptography"
+   ],
+   "src": [
+    {
+     "n": "arXiv",
+     "u": "https://arxiv.org/abs/2612.50981"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "c88dc56c16ca",
+   "d": "2026-12-31",
+   "type": "launch",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Microsoft's MAI Cyber 2 Flash post cites $0.58 vs $13.05 per-run AI costs",
+   "facts": "Microsoft Security's post introduces MAI Cyber 2 Flash and discusses AI cyber economics, citing CyberWarBench median inference costs of $0.58 per open-weight attacker run versus $13.05 per defender run.",
+   "ev": "",
+   "cos": [
+    "Microsoft"
+   ],
+   "topics": [
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "Microsoft Security",
+     "u": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
   },
   {
    "id": "bc148b48289b",
@@ -352,6 +1340,26 @@
     {
      "n": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51125217"
+    },
+    {
+     "n": "The Block",
+     "u": "https://www.theblock.co/news/defi/2026-12-31-nsa-follow-up-notice-post-quantum-migration-458072"
+    },
+    {
+     "n": "SecurityWeek",
+     "u": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
+    },
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+    },
+    {
+     "n": "Cybersecurity Dive",
+     "u": "https://www.cybersecuritydive.com/news/encryption-ai-vulnerable-algorithms-government-warning/886812/"
+    },
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
     }
    ],
    "scores": [],
@@ -390,6 +1398,10 @@
     {
      "n": "SecurityWeek",
      "u": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
     }
    ],
    "scores": [],
@@ -534,6 +1546,31 @@
    "major": false,
    "sig": {},
    "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "72f493d91c0b",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "main",
+   "stage": "flaws",
+   "mat": "",
+   "head": "Researchers report practical collision attack on full 64-step RIPEMD-128 hash",
+   "facts": "The authors exhibit a verified three-block colliding pair and estimate complexity at 2^60.55 compression function evaluations. Previous verifiable standard-IV collisions reached 54 steps.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3700"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
   },
   {
    "id": "425ed0982529",
@@ -929,6 +1966,161 @@
    "scores": [],
    "sig": {},
    "r": "2026-12-31T02:53:38Z"
+  },
+  {
+   "id": "5e7a48571227",
+   "d": "2026-12-30",
+   "type": "incident",
+   "tier": "also",
+   "stage": "breaches",
+   "mat": "",
+   "head": "La Vaudoise Assurances hit by personal data theft via AI agents",
+   "facts": "Cybercriminals using artificial intelligence agents extracted personal data from insurer La Vaudoise Assurances through an application connected to its systems.",
+   "ev": "",
+   "cos": [
+    "La Vaudoise Assurances"
+   ],
+   "topics": [
+    "data breaches",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1924/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "cb3005558085",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Partial Parameter Recovery of Vision Transformers",
+   "facts": "Researchers present a cryptanalytic model extraction attack that partially recovers Vision Transformer parameters from image queries returning final token features. The method estimates the input subspace and readout, then recovers the patch projection up to scale.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3678"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "59b0fd282d52",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Correlations in HQC Decryption Noise: Weak Keys and Gaps in DFR Models",
+   "facts": "Researchers show the HQC specification's Model 2 misses correlations in decryption noise. Heuristic estimates are 2^-120.4 (HQC-1), 2^-172.5 (HQC-3) and 2^-225.5 (HQC-5), and they describe weak keys with much higher failure rates.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "post-quantum cryptography",
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3689"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "add591c9148c",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Multi-Depth Frobenius Meet-in-the-Middle Cryptanalysis: Single-Key Recovery on 11-Round AES-192 and Full-Round AES-256",
+   "facts": "Researchers introduce a multi-depth Frobenius meet-in-the-middle framework that they say gives single-key recovery on 11-round AES-192 and full-round AES-256.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3697"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "5d3c73ead539",
+   "d": "2026-12-30",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "When SASCA Meets FFT: A Single-Trace Side-Channel Attack on Fixed-Point Falcon FFT",
+   "facts": "Researchers present a single-trace side-channel attack against constant-time fixed-point Falcon FFT implementations, using Bayesian variable elimination and belief propagation. The paper says inference takes about one minute on a GPU.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "post-quantum cryptography",
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3703"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "e07f3fc23fea",
+   "d": "2026-12-30",
+   "type": "launch",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Concord introduces end-to-end encrypted communities on Nostr",
+   "facts": "Concord describes end-to-end encrypted communities built on the Nostr protocol, according to concordprotocol.org.",
+   "ev": "",
+   "cos": [
+    "Concord"
+   ],
+   "topics": [
+    "private messaging",
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51119817"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 113
+   },
+   "r": "2027-01-01T12:00:12Z"
   },
   {
    "id": "731b9fdb98b1",
@@ -4622,6 +5814,10 @@
     {
      "n": "The Hacker News",
      "u": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+    },
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1925/"
     }
    ],
    "scores": [],

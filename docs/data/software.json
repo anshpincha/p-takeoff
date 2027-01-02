@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-02T11:34:25Z",
+   "since": "2027-01-01T12:00:12Z",
+   "added": 1,
+   "merged": 0,
+   "headlines": 30,
+   "secs": 101,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2027-01-01T12:00:12Z",
    "since": "2026-12-31T02:53:38Z",
    "added": 6,
@@ -104,6 +114,33 @@
   }
  ],
  "items": [
+  {
+   "id": "7b246cb67e23",
+   "d": "2027-01-01",
+   "type": "launch",
+   "tier": "also",
+   "stage": "agents",
+   "mat": "product",
+   "head": "Blood, an agent-first programming language, debuts December 22 with 31,000 GitHub stars",
+   "facts": "Blood is a programming language built for AI agents, created by Kit Langton of Anomaly. The Register reports it debuted December 22 with over 31,000 GitHub stars and 242 listed apps, still in early pre-alpha.",
+   "ev": "",
+   "cos": [
+    "Anomaly"
+   ],
+   "topics": [
+    "coding agents",
+    "app builders"
+   ],
+   "src": [
+    {
+     "n": "The Register",
+     "u": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
   {
    "id": "60443741b1c4",
    "d": "2026-12-31",

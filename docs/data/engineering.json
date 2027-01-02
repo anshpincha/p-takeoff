@@ -1,6 +1,19 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-02T11:34:25Z",
+   "since": "2027-01-01T12:00:12Z",
+   "added": 4,
+   "merged": 1,
+   "headlines": 60,
+   "secs": 54,
+   "cut": 1,
+   "failed": [],
+   "tokens": 437545,
+   "searches": 18,
+   "list_cost": 0.28
+  },
+  {
    "at": "2027-01-01T12:00:12Z",
    "since": "2026-12-31T02:53:38Z",
    "added": 14,
@@ -166,6 +179,33 @@
   }
  ],
  "items": [
+  {
+   "id": "fc0882e2920a",
+   "d": "2027-01-02",
+   "type": "post",
+   "tier": "also",
+   "stage": "cad",
+   "mat": "product",
+   "head": "Osiem dodatków do FreeCAD, które się uzupełniają",
+   "facts": "The add-ons cover boxes, antennas, stands, TPU gaskets, threads, and technical drawings, and work offline in Polish, English and Russian.",
+   "ev": "",
+   "cos": [
+    "FreeCAD"
+   ],
+   "topics": [
+    "engineering drawings",
+    "additive manufacturing"
+   ],
+   "src": [
+    {
+     "n": "FreeCAD Forum",
+     "u": "https://forum.freecad.org/t/osiem-dodatkow-do-freecad-ktore-sie-uzupelniaja/110534"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
   {
    "id": "1e8dfa542baa",
    "d": "2026-12-31",
@@ -475,6 +515,33 @@
    "scores": [],
    "sig": {},
    "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "a0e0fb7cf438",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+   "facts": "RoboITT is a post-training method that replays failed robot trials and adds proactive and reactive takeover segments. The authors report that two rounds raise π_{0.5} success on 50 RoboTwin 2.0 tasks from 70.68% to 83.28% on Clean.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot training data",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.51119"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 6
+   },
+   "r": "2027-01-02T11:34:25Z"
   },
   {
    "id": "f27410718b2b",
@@ -821,6 +888,33 @@
     "hn": 5
    },
    "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "8d0062581127",
+   "d": "2026-12-30",
+   "type": "paper",
+   "tier": "also",
+   "stage": "materials",
+   "mat": "research",
+   "head": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+   "facts": "MatDuet generates executable Blender procedural shader programs from an image or text prompt, using a video generator and a coding agent with differentiable fitting. The authors say it reduces LPIPS by 9.3-26.1% relative to the strongest baseline.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "CAD agents",
+    "materials discovery"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.49288"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 1
+   },
+   "r": "2027-01-02T11:34:25Z"
   },
   {
    "id": "cf66dbdcbca9",
@@ -3954,6 +4048,31 @@
    "r": "2026-12-22T09:35:41Z"
   },
   {
+   "id": "5e54160143fd",
+   "d": "2026-12-22",
+   "type": "paper",
+   "tier": "also",
+   "stage": "production",
+   "mat": "research",
+   "head": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+   "facts": "A policy-free framework stress-tests robot demonstrations under randomized mass and friction to flag fragile successes, then repairs them. The authors report that in-place repair raises behaviour-cloning success under physics perturbations from 58.0% to 80.3% on Square-IIWA.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot training data",
+    "robot simulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.36489"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
    "id": "4aec189971ba",
    "d": "2026-12-21",
    "type": "launch",
@@ -4029,6 +4148,10 @@
     {
      "n": "Beyond PLM",
      "u": "https://beyondplm.com/2026/12/22/claude-3d-build-from-a-prompt-to-bom-in-30-minutes-first-impression/"
+    },
+    {
+     "n": "3D Printing Industry",
+     "u": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761/"
     }
    ],
    "scores": [],

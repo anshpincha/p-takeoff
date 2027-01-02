@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-02T11:34:25Z",
+   "since": "2027-01-01T12:00:12Z",
+   "added": 11,
+   "merged": 1,
+   "headlines": 68,
+   "secs": 101,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2027-01-01T12:00:12Z",
    "since": "2026-12-31T02:53:38Z",
    "added": 41,
@@ -130,6 +140,91 @@
  ],
  "items": [
   {
+   "id": "970c96bc30e9",
+   "d": "2027-01-02",
+   "type": "article",
+   "tier": "also",
+   "stage": "flaws",
+   "mat": "",
+   "head": "OT-ISAC warns of exploited CAREL boss flaw rated 9.3 CVSS",
+   "facts": "OT-ISAC warns CAREL boss supervisory systems are under active exploitation via CVE-2026-149358, rated 9.3 under CVSS v4.0. Predictable credentials for a built-in privileged account let unauthenticated attackers gain administrative control.",
+   "ev": "",
+   "cos": [
+    "OT-ISAC",
+    "CAREL"
+   ],
+   "topics": [
+    "critical infrastructure",
+    "identity and passwords"
+   ],
+   "src": [
+    {
+     "n": "Industrial Cyber",
+     "u": "https://industrialcyber.co/industrial-cyber-attacks/ot-isac-warns-exploited-carel-vulnerability-exposes-hvac-and-refrigeration-systems-to-administrative-takeover/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "c2cbda201d02",
+   "d": "2027-01-02",
+   "type": "policy",
+   "tier": "also",
+   "stage": "defence",
+   "mat": "",
+   "head": "ENISA and Singapore CSA warn of rising AI-assisted cyber threats",
+   "facts": "A Dec. 18 joint statement from ENISA, the EU CSIRTs Network and Europol says incidents and vulnerability exploitation are rising across the EU. Singapore's CSA, in a Dec. 23 open letter, reported a surge in incidents.",
+   "ev": "",
+   "cos": [
+    "ENISA",
+    "CSA",
+    "Europol"
+   ],
+   "topics": [
+    "cyber policy",
+    "AI-enabled cyberattacks",
+    "critical infrastructure"
+   ],
+   "src": [
+    {
+     "n": "Industrial Cyber",
+     "u": "https://industrialcyber.co/regulation-standards-and-compliance/singapore-and-eu-urge-stronger-critical-infrastructure-defenses-as-ai-accelerates-cyber-threats-operational-disruption/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "ddd2d094809f",
+   "d": "2027-01-02",
+   "type": "incident",
+   "tier": "also",
+   "stage": "crypto",
+   "mat": "",
+   "head": "Crypto hack losses fell 25% to $206M in December, PeckShield says",
+   "facts": "PeckShield says December crypto hack losses fell 25% to $206M. It says Coinbase's Christmas Day hack was the month's biggest case at about $80 million, though Coinbase put the loss higher.",
+   "ev": "",
+   "cos": [
+    "PeckShield",
+    "Coinbase"
+   ],
+   "topics": [
+    "cryptocurrency theft"
+   ],
+   "src": [
+    {
+     "n": "Cointelegraph",
+     "u": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss_tag_hacks&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
    "id": "541147c40e9a",
    "d": "2027-01-01",
    "type": "incident",
@@ -184,6 +279,88 @@
    "major": false,
    "sig": {},
    "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "6cd05f8fa9f1",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "main",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Dozens of cyberattacks hit businesses and governments over holidays, The Decoder reports",
+   "facts": "AI's role in most incidents remains unclear. In one chat log, an agent coordinated 14 others seeking top administrative privileges on a website, with only one of 20 messages marked as user input.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "a021f936df14",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "main",
+   "stage": "ai",
+   "mat": "",
+   "head": "OpenAI deletes code changes Codex collected from users who disabled analytics",
+   "facts": "A bug introduced in June let the Codex desktop app send raw Git diffs to OpenAI. In a developer's test, all seven planted fictitious credentials were transmitted. OpenAI says the data was stored without processing.",
+   "ev": "reported",
+   "cos": [
+    "OpenAI"
+   ],
+   "topics": [
+    "surveillance and privacy",
+    "AI agent security",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "The New Stack",
+     "u": "https://thenewstack.io/openai-codex-analytics-bug/"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "4ec0f3e5eba8",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "main",
+   "stage": "breaches",
+   "mat": "",
+   "head": "Plaud says hacker accessed some customers' recordings, transcripts and AI summaries",
+   "facts": "Plaud makes AI voice recorders and says it has over 3 million users. It detected the incident December 15, has not said how many are affected, and says the unauthorized access to its AWS cloud storage is remediated.",
+   "ev": "reported",
+   "cos": [
+    "Plaud"
+   ],
+   "topics": [
+    "data breaches",
+    "surveillance and privacy"
+   ],
+   "src": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
   },
   {
    "id": "9694176c93de",
@@ -329,6 +506,108 @@
    "scores": [],
    "sig": {},
    "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "c378700ff303",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "DWP restores most public-facing services after November cyber-attack",
+   "facts": "The Department for Work and Pensions says its Tell Us Once service is back online and most public-facing services are restored following a cyber-attack on 26 November 2026.",
+   "ev": "",
+   "cos": [
+    "DWP"
+   ],
+   "topics": [
+    "government systems"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1931/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "e57a10826189",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "Company reports suspected AI-assisted attack on its system, access blocked",
+   "facts": "A company says it found a suspected AI-assisted attack on its system, stopped the unauthorised access and closed the exploited security gap, working with external security experts.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "AI-enabled cyberattacks",
+    "data breaches"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1934/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "002fc65c57df",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "also",
+   "stage": "ai",
+   "mat": "",
+   "head": "HelloFresh says attackers used AI methods to access some customer information",
+   "facts": "HelloFresh Group says unauthorised actors used AI-powered methods to gain access to some customer information across its brands.",
+   "ev": "",
+   "cos": [
+    "HelloFresh"
+   ],
+   "topics": [
+    "data breaches",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1935/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "cfc181da103e",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "also",
+   "stage": "attacks",
+   "mat": "",
+   "head": "Czech Technical University says it stopped active cyber-attack on IT systems",
+   "facts": "ČVUT says it is dealing with a cyberattack on its IT infrastructure, part of worldwide attempts to hit websites running PHP. It says the active attack was stopped and recovery work is under way.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "software vulnerabilities"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1936/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
   },
   {
    "id": "ba7234055dc3",
@@ -688,6 +967,14 @@
     {
      "n": "CyberScoop",
      "u": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/"
+    },
+    {
+     "n": "BleepingComputer",
+     "u": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+     "n": "The Hacker News",
+     "u": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
     }
    ],
    "scores": [],
@@ -752,6 +1039,10 @@
     {
      "n": "Hacker News",
      "u": "https://news.ycombinator.com/item?id=51134890"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
     }
    ],
    "scores": [],
@@ -1190,6 +1481,31 @@
    "scores": [],
    "sig": {},
    "r": "2027-01-01T12:00:12Z"
+  },
+  {
+   "id": "e38505dcedf8",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "encryption",
+   "mat": "",
+   "head": "Improved Algebraic Collision Attack on 2-Round Ascon-Hash256",
+   "facts": "An IACR ePrint paper says it improves an algebraic collision attack on 2-round Ascon-Hash256, lowering theoretical complexity to 2^56.65 calls to f^2. It reports the first practical collision, from two 48-byte messages reaching the same 320-bit internal state.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "vulnerability discovery",
+    "encryption"
+   ],
+   "src": [
+    {
+     "n": "IACR ePrint",
+     "u": "https://eprint.iacr.org/2026/3723"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
   },
   {
    "id": "bc148b48289b",

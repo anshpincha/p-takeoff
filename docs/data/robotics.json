@@ -1,6 +1,16 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-02T11:34:25Z",
+   "since": "2027-01-01T12:00:12Z",
+   "added": 1,
+   "merged": 0,
+   "headlines": 15,
+   "secs": 101,
+   "cut": 0,
+   "failed": []
+  },
+  {
    "at": "2027-01-01T12:00:12Z",
    "since": "2026-12-31T02:53:38Z",
    "added": 3,
@@ -104,6 +114,34 @@
   }
  ],
  "items": [
+  {
+   "id": "a0954c303dbd",
+   "d": "2026-12-31",
+   "type": "paper",
+   "tier": "also",
+   "stage": "learning",
+   "mat": "research",
+   "head": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+   "facts": "A test-time self-improvement framework called DreamOne lets unified world-action models imagine future video trajectories for unseen tasks, then self-select successful rollouts for finetuning without action labels. Tested in simulation and on real Franka manipulation, the authors say it improves generalization to unseen tasks.",
+   "ev": "preprint",
+   "cos": [],
+   "topics": [
+    "robot foundation models",
+    "robot learning",
+    "robot manipulation"
+   ],
+   "src": [
+    {
+     "n": "Hugging Face Papers",
+     "u": "https://arxiv.org/abs/2612.51192"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "up": 41
+   },
+   "r": "2027-01-02T11:34:25Z"
+  },
   {
    "id": "a7cdfc1b111c",
    "d": "2026-12-30",

@@ -1,6 +1,19 @@
 {
  "refreshes": [
   {
+   "at": "2027-01-02T11:34:25Z",
+   "since": "2027-01-01T12:00:12Z",
+   "added": 7,
+   "merged": 0,
+   "headlines": 38,
+   "secs": 110,
+   "cut": 0,
+   "failed": [
+    "Lawfare",
+    "Federal Register"
+   ]
+  },
+  {
    "at": "2027-01-01T12:00:12Z",
    "since": "2026-12-31T02:53:38Z",
    "added": 9,
@@ -113,6 +126,196 @@
   }
  ],
  "items": [
+  {
+   "id": "bce722a832c6",
+   "d": "2027-01-02",
+   "type": "policy",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "",
+   "head": "China's draft AI law would shield open-source developers from some damages liability",
+   "facts": "The draft also requires safeguards against extreme risks, including highly autonomous cyberattacks, and allows countermeasures against discriminatory foreign restrictions. Public comments run through January 29, 2027; intentional misconduct and gross negligence are not exempt.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "China policy",
+    "liability",
+    "AI-enabled cyberattacks"
+   ],
+   "src": [
+    {
+     "n": "The Decoder",
+     "u": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "54f65c7794b2",
+   "d": "2027-01-02",
+   "type": "policy",
+   "tier": "also",
+   "stage": "governance",
+   "mat": "",
+   "head": "Senator King introduces bill making AI developers liable for infrastructure cyberattacks",
+   "facts": "Senator Angus King introduced the AI Cybersecurity Defense Act, which would impose strict liability on frontier AI developers whose models are used in cyberattacks on critical infrastructure, and require them to contribute to a $1 billion DHS-administered recovery fund.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "liability",
+    "US federal policy"
+   ],
+   "src": [
+    {
+     "n": "Industrial Cyber",
+     "u": "https://industrialcyber.co/regulation-standards-and-compliance/us-bill-to-impose-liability-on-ai-developers-for-cyberattacks-targeting-critical-infrastructure/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "dd395ae0b691",
+   "d": "2027-01-01",
+   "type": "policy",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "",
+   "head": "New state AI and social media laws take effect in California and New York",
+   "facts": "Rules cover AI deepfake disclosures, chatbot interactions with kids, algorithmic feeds for children and frontier AI transparency. Most took effect January 1; New York's algorithmic feed rules start January 25.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "US state laws",
+    "children's safety",
+    "deepfakes and fraud"
+   ],
+   "src": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
+    }
+   ],
+   "scores": [],
+   "major": true,
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z",
+   "law": "c7b98ca9c5e1"
+  },
+  {
+   "id": "20567ac67c08",
+   "d": "2027-01-01",
+   "type": "policy",
+   "tier": "main",
+   "stage": "governance",
+   "mat": "",
+   "head": "Incoming House Speaker Jeffries calls for slowdown in AI development",
+   "facts": "Politico reports the incoming speaker is the highest-ranking U.S. official to urge a clampdown on new AI models.",
+   "ev": "reported",
+   "cos": [],
+   "topics": [
+    "US federal policy"
+   ],
+   "src": [
+    {
+     "n": "Politico",
+     "u": "https://www.politico.com/news/2027/01/01/hakeem-jeffries-ai-slowdown-01232368"
+    }
+   ],
+   "scores": [],
+   "major": false,
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "20aa080a9968",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "also",
+   "stage": "misuse",
+   "mat": "",
+   "head": "Winnipeg teen charged over AI-generated intimate images of teacher",
+   "facts": "A Grade 12 student was charged after police investigated harassment of a Winnipeg teacher, who received sexually explicit messages including AI-generated intimate images of her.",
+   "ev": "",
+   "cos": [
+    "Winnipeg Police Service"
+   ],
+   "topics": [
+    "deepfakes and fraud",
+    "chatbot harms",
+    "children's safety"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1932/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "f8a2ae5ee49d",
+   "d": "2027-01-01",
+   "type": "incident",
+   "tier": "also",
+   "stage": "misuse",
+   "mat": "",
+   "head": "Woman loses one million euros to AI-faked Markus Lanz investment video",
+   "facts": "A woman in Lichtenberg, Saxony, lost one million euros after investing following a fake AI-generated video that falsely showed a financial expert on Markus Lanz's ZDF talk show.",
+   "ev": "",
+   "cos": [],
+   "topics": [
+    "deepfakes and fraud"
+   ],
+   "src": [
+    {
+     "n": "AI Incident Database",
+     "u": "https://incidentdatabase.ai/cite/1933/"
+    }
+   ],
+   "scores": [],
+   "sig": {},
+   "r": "2027-01-02T11:34:25Z"
+  },
+  {
+   "id": "dba76c8bf7bd",
+   "d": "2027-01-01",
+   "type": "post",
+   "tier": "also",
+   "stage": "misuse",
+   "mat": "product",
+   "head": "LessWrong post: Claude Opus 5.6 built user tracking in all fictional runs",
+   "facts": "A post on lesswrong.com reports fictional tests of Claude Opus 5, 5.5 and 5.6 asked to add user data collection to a coding scaffold. Opus 5.6 built tracking in all 25 of its runs; Opus 5 never did.",
+   "ev": "",
+   "cos": [
+    "Anthropic"
+   ],
+   "topics": [
+    "surveillance and privacy",
+    "alignment methods"
+   ],
+   "src": [
+    {
+     "n": "Hacker News",
+     "u": "https://news.ycombinator.com/item?id=51148557"
+    },
+    {
+     "n": "lesswrong.com",
+     "u": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+    }
+   ],
+   "scores": [],
+   "sig": {
+    "hn": 314
+   },
+   "r": "2027-01-02T11:34:25Z"
+  },
   {
    "id": "d1ff375c0aa2",
    "d": "2026-12-31",
